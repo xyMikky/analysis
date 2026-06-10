@@ -1,0 +1,609 @@
+{
+  "input": "E:\\智能体备份\\AI设计师助手（6.8）\\生成结果输出\\test\\B0DSQ5DKFF_reviews_US.json",
+  "scope": "all_variants",
+  "distinct_asin_count": 3,
+  "distinct_asin": {
+    "B0DSQ5DKFF": 360,
+    "B0GSV9LX2J": 23,
+    "UNKNOWN": 14
+  },
+  "raw_distinct_asin_count": 3,
+  "raw_distinct_asin": {
+    "B0DSQ5DKFF": 360,
+    "B0GSV9LX2J": 23,
+    "UNKNOWN": 14
+  },
+  "global": {
+    "available": true,
+    "rating": 4.2,
+    "rating_count": 3414,
+    "histogram": [
+      {
+        "star": 5,
+        "percent": 70.0
+      },
+      {
+        "star": 4,
+        "percent": 9.0
+      },
+      {
+        "star": 3,
+        "percent": 8.0
+      },
+      {
+        "star": 2,
+        "percent": 3.0
+      },
+      {
+        "star": 1,
+        "percent": 10.0
+      }
+    ],
+    "avg": 4.2,
+    "avg_from_histogram": 4.26,
+    "low_star_ratio_percent": 13.0,
+    "source": "amazon_page_global_ratings"
+  },
+  "sample": {
+    "scope": "all_variants",
+    "total": 397,
+    "avg": 2.99,
+    "low_star_ratio_percent": 42.6,
+    "caveat": "样本均分/低星比受抓取星级配额影响（每星级上限 100 条，常按正/负配额抓取），会系统性放大低星占比，可能显著低于全局综合评分，仅用于挖掘抱怨主题。"
+  },
+  "total": 397,
+  "avg": 2.99,
+  "star_counts": {
+    "5": 100,
+    "4": 66,
+    "3": 62,
+    "2": 69,
+    "1": 100
+  },
+  "histogram": [
+    {
+      "star": 5,
+      "percent": 25.2
+    },
+    {
+      "star": 4,
+      "percent": 16.6
+    },
+    {
+      "star": 3,
+      "percent": 15.6
+    },
+    {
+      "star": 2,
+      "percent": 17.4
+    },
+    {
+      "star": 1,
+      "percent": 25.2
+    }
+  ],
+  "low_star_count": 169,
+  "low_star_ratio_percent": 42.6,
+  "theme_summary": {},
+  "positive_keywords": [
+    {
+      "text": "mount",
+      "count": 54
+    },
+    {
+      "text": "phone mount",
+      "count": 42
+    },
+    {
+      "text": "great",
+      "count": 37
+    },
+    {
+      "text": "good",
+      "count": 33
+    },
+    {
+      "text": "works",
+      "count": 28
+    },
+    {
+      "text": "sturdy",
+      "count": 23
+    },
+    {
+      "text": "dashboard",
+      "count": 22
+    },
+    {
+      "text": "magnet",
+      "count": 22
+    },
+    {
+      "text": "car",
+      "count": 21
+    },
+    {
+      "text": "adhesive",
+      "count": 21
+    },
+    {
+      "text": "driving",
+      "count": 21
+    },
+    {
+      "text": "suction cup",
+      "count": 21
+    },
+    {
+      "text": "phone holder",
+      "count": 20
+    },
+    {
+      "text": "strong",
+      "count": 19
+    },
+    {
+      "text": "arm",
+      "count": 19
+    },
+    {
+      "text": "car phone",
+      "count": 19
+    },
+    {
+      "text": "holds phone",
+      "count": 19
+    },
+    {
+      "text": "love",
+      "count": 18
+    },
+    {
+      "text": "magnet strong",
+      "count": 18
+    },
+    {
+      "text": "place",
+      "count": 17
+    }
+  ],
+  "critical_keywords": [
+    {
+      "text": "not stick",
+      "count": 49
+    },
+    {
+      "text": "phone",
+      "count": 43
+    },
+    {
+      "text": "suction",
+      "count": 31
+    },
+    {
+      "text": "car",
+      "count": 28
+    },
+    {
+      "text": "not work",
+      "count": 28
+    },
+    {
+      "text": "magnet",
+      "count": 25
+    },
+    {
+      "text": "dash",
+      "count": 23
+    },
+    {
+      "text": "surface",
+      "count": 21
+    },
+    {
+      "text": "not hold",
+      "count": 21
+    },
+    {
+      "text": "months",
+      "count": 19
+    },
+    {
+      "text": "adhesive",
+      "count": 16
+    },
+    {
+      "text": "mount",
+      "count": 16
+    },
+    {
+      "text": "great",
+      "count": 16
+    },
+    {
+      "text": "dashboard",
+      "count": 16
+    },
+    {
+      "text": "fell",
+      "count": 14
+    },
+    {
+      "text": "not strong",
+      "count": 13
+    },
+    {
+      "text": "not stay",
+      "count": 13
+    },
+    {
+      "text": "falls",
+      "count": 12
+    },
+    {
+      "text": "good",
+      "count": 12
+    },
+    {
+      "text": "magnetic",
+      "count": 12
+    }
+  ],
+  "word_cloud": [
+    {
+      "text": "mount",
+      "count": 54,
+      "sentiment": "pos",
+      "level": 3
+    },
+    {
+      "text": "not stick",
+      "count": 49,
+      "sentiment": "neg",
+      "level": 3
+    },
+    {
+      "text": "phone",
+      "count": 43,
+      "sentiment": "neg",
+      "level": 3
+    },
+    {
+      "text": "phone mount",
+      "count": 42,
+      "sentiment": "pos",
+      "level": 3
+    },
+    {
+      "text": "great",
+      "count": 37,
+      "sentiment": "pos",
+      "level": 3
+    },
+    {
+      "text": "good",
+      "count": 33,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "suction",
+      "count": 31,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "works",
+      "count": 28,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "car",
+      "count": 28,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "not work",
+      "count": 28,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "magnet",
+      "count": 25,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "sturdy",
+      "count": 23,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "dash",
+      "count": 23,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "dashboard",
+      "count": 22,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "magnet",
+      "count": 22,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "car",
+      "count": 21,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "adhesive",
+      "count": 21,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "driving",
+      "count": 21,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "suction cup",
+      "count": 21,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "surface",
+      "count": 21,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "not hold",
+      "count": 21,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "phone holder",
+      "count": 20,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "strong",
+      "count": 19,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "arm",
+      "count": 19,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "car phone",
+      "count": 19,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "holds phone",
+      "count": 19,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "months",
+      "count": 19,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "love",
+      "count": 18,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "adhesive",
+      "count": 16,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "mount",
+      "count": 16,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "great",
+      "count": 16,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "dashboard",
+      "count": 16,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "fell",
+      "count": 14,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "not strong",
+      "count": 13,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "not stay",
+      "count": 13,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "falls",
+      "count": 12,
+      "sentiment": "neg",
+      "level": 1
+    }
+  ],
+  "variant_breakdown": [
+    {
+      "label": "B0DSQ5DKFF",
+      "count": 360,
+      "avg": 2.92,
+      "low_star_pct": 44.2
+    },
+    {
+      "label": "B0GSV9LX2J",
+      "count": 23,
+      "avg": 4.61,
+      "low_star_pct": 4.3
+    },
+    {
+      "label": "UNKNOWN",
+      "count": 14,
+      "avg": 2.14,
+      "low_star_pct": 64.3
+    }
+  ],
+  "variation_breakdown": [
+    {
+      "label": "（未知）",
+      "count": 397,
+      "avg": 2.99,
+      "low_star_pct": 42.6
+    }
+  ],
+  "country_breakdown": [
+    {
+      "label": "us",
+      "count": 397,
+      "avg": 2.99,
+      "low_star_pct": 42.6
+    }
+  ],
+  "vp_breakdown": [
+    {
+      "label": "Verified Purchase",
+      "count": 361,
+      "avg": 2.88,
+      "low_star_pct": 45.7
+    },
+    {
+      "label": "非 VP",
+      "count": 36,
+      "avg": 4.11,
+      "low_star_pct": 11.1
+    }
+  ],
+  "trend": {
+    "window_days": 90,
+    "max_date": "2026-06-04",
+    "recent_label": "近 90 天",
+    "recent_count": 182,
+    "recent_avg": 3.75,
+    "recent_low_pct": 26.9,
+    "hist_label": "90 天前",
+    "hist_count": 215,
+    "hist_avg": 2.35,
+    "hist_low_pct": 55.8,
+    "delta_low_pct": -28.9,
+    "verdict": "近期低星比下降，口碑趋于改善"
+  },
+  "real_voice_candidates": [
+    {
+      "stars": 1,
+      "variation": "",
+      "asin": "B0DSQ5DKFF",
+      "text": "It is okay, holds phone nice and strong..  Barely holds on to the surface, it completely sucks in that category."
+    },
+    {
+      "stars": 1,
+      "variation": "",
+      "asin": "B0DSQ5DKFF",
+      "text": "No se puede dejar estable, se despega"
+    },
+    {
+      "stars": 1,
+      "variation": "",
+      "asin": "B0DSQ5DKFF",
+      "text": "Relies more on adhesive than suction, will not last if used vertically. best used for a desk, fails very quickly in a car."
+    },
+    {
+      "stars": 2,
+      "variation": "",
+      "asin": "B0DSQ5DKFF",
+      "text": "Stays for a time or 2 but next time you get in it’s fallen. That’s even after letting it stick for 24 hours before using it, and put it on a flat clean surface."
+    },
+    {
+      "stars": 2,
+      "variation": "",
+      "asin": "B0DSQ5DKFF",
+      "text": "Initially I thought this was a great product but the last couple of months the suction stopped working and I tried it on three different cars, same result. Needless to say, I am very disappointed in this product."
+    },
+    {
+      "stars": 2,
+      "variation": "",
+      "asin": "UNKNOWN",
+      "text": "It stopped working after 3 months . I tried to fix it but I ended up throwing it away"
+    },
+    {
+      "stars": 3,
+      "variation": "",
+      "asin": "B0DSQ5DKFF",
+      "text": "Magnet not strong enough.  Phone would fall off if a hit a bump and fall under my feet as I drove."
+    },
+    {
+      "stars": 3,
+      "variation": "",
+      "asin": "UNKNOWN",
+      "text": "I am not pleased with this purchase. My phone will not stick to the bar.  I keep trying to make it work but magnet is just not working.  Maybe it is the weight of my phone."
+    },
+    {
+      "stars": 3,
+      "variation": "",
+      "asin": "B0DSQ5DKFF",
+      "text": "Lasted about 6 months. Pretty sturdy. But when summer time came around the stickiness either melted or wore off. Kept falling to ground now it isn’t sticky anymore. I’d keep it otherwise it was a good phone holder"
+    },
+    {
+      "stars": 5,
+      "variation": "",
+      "asin": "B0GSV9LX2J",
+      "text": "Holds my phone securely even on bumpy roads. Easy one-handed mounting and removal. The magnetic connection is surprisingly strong. Highly recommend for anyone who needs hands-free navigation."
+    },
+    {
+      "stars": 5,
+      "variation": "",
+      "asin": "B0DSQ5DKFF",
+      "text": "Un producto muy útil y de muy buena calidad"
+    },
+    {
+      "stars": 5,
+      "variation": "",
+      "asin": "B0DSQ5DKFF",
+      "text": "Easy to install, affordable"
+    }
+  ],
+  "note": "【双口径】global=全局综合评分（覆盖全部评论，产品真实口碑主口径）；顶层 total/avg/histogram/low_star_* 与 sample 块均为抓取样本口径。样本受星级配额抓取放大低星，样本均分**不等同于** Amazon 页面全局评分，撰写报告/评分时综合分一律取 global，样本仅用于挖抱怨主题与真实原话。scope=all_variants 时样本覆盖文件内全部 ASIN（同系列不同款式/颜色）；关键词/主题均为数据驱动，可泛化任意品类。"
+}

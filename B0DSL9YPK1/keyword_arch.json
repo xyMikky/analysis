@@ -1,0 +1,208 @@
+{
+  "asin": "B0DSL9YPK1",
+  "country": "US",
+  "returned": 100,
+  "top_kw_sv": 52606,
+  "top_keywords": [
+    {
+      "kw": "magsafe car mount",
+      "kw_zh": "magsafe汽车座",
+      "nat_rank": null,
+      "ad_rank": null,
+      "search_vol": 51478,
+      "traffic_share_pct": 13.98,
+      "positions": [],
+      "markers": [
+        "主词"
+      ]
+    },
+    {
+      "kw": "magnetic phone holder for car",
+      "kw_zh": "磁性手机车载支架",
+      "nat_rank": 34,
+      "ad_rank": null,
+      "search_vol": 24737,
+      "traffic_share_pct": 4.39,
+      "positions": [
+        "自然位",
+        "视频广告"
+      ],
+      "markers": []
+    },
+    {
+      "kw": "car phone mount",
+      "kw_zh": "汽车手机支架",
+      "nat_rank": null,
+      "ad_rank": null,
+      "search_vol": 52606,
+      "traffic_share_pct": 3.92,
+      "positions": [
+        "视频广告"
+      ],
+      "markers": []
+    },
+    {
+      "kw": "mag safe car mount",
+      "kw_zh": "磁吸车载支架",
+      "nat_rank": 35,
+      "ad_rank": null,
+      "search_vol": 4626,
+      "traffic_share_pct": 3.06,
+      "positions": [
+        "自然位"
+      ],
+      "markers": [
+        "长尾词"
+      ]
+    },
+    {
+      "kw": "phone mount for car",
+      "kw_zh": "车载手机支架",
+      "nat_rank": null,
+      "ad_rank": null,
+      "search_vol": 34782,
+      "traffic_share_pct": 2.61,
+      "positions": [
+        "视频广告"
+      ],
+      "markers": []
+    },
+    {
+      "kw": "iman para celular en el carro",
+      "kw_zh": "车载手机磁铁",
+      "nat_rank": 32,
+      "ad_rank": null,
+      "search_vol": 1191,
+      "traffic_share_pct": 1.95,
+      "positions": [
+        "自然位",
+        "视频广告"
+      ],
+      "markers": []
+    },
+    {
+      "kw": "soporte de telefono para carro",
+      "kw_zh": "车用电话支架",
+      "nat_rank": null,
+      "ad_rank": null,
+      "search_vol": 13186,
+      "traffic_share_pct": 1.82,
+      "positions": [
+        "视频广告"
+      ],
+      "markers": []
+    },
+    {
+      "kw": "magnetic car phone mount",
+      "kw_zh": "磁性汽车手机支架",
+      "nat_rank": 21,
+      "ad_rank": null,
+      "search_vol": 5969,
+      "traffic_share_pct": 1.76,
+      "positions": [
+        "自然位",
+        "视频广告"
+      ],
+      "markers": []
+    },
+    {
+      "kw": "magsafe phone mount",
+      "kw_zh": "magsafe手机安装支架",
+      "nat_rank": null,
+      "ad_rank": null,
+      "search_vol": 2156,
+      "traffic_share_pct": 1.53,
+      "positions": [],
+      "markers": []
+    },
+    {
+      "kw": "car magnetic phone holder",
+      "kw_zh": "汽车磁性手机支架",
+      "nat_rank": 18,
+      "ad_rank": null,
+      "search_vol": 1409,
+      "traffic_share_pct": 1.46,
+      "positions": [
+        "自然位",
+        "视频广告"
+      ],
+      "markers": [
+        "长尾词"
+      ]
+    },
+    {
+      "kw": "car accessories for men",
+      "kw_zh": "男士汽车配件",
+      "nat_rank": 93,
+      "ad_rank": null,
+      "search_vol": 12505,
+      "traffic_share_pct": 1.24,
+      "positions": [
+        "自然位"
+      ],
+      "markers": [
+        "精准词"
+      ]
+    },
+    {
+      "kw": "car phone mount magnetic",
+      "kw_zh": "汽车手机磁性支架",
+      "nat_rank": 37,
+      "ad_rank": null,
+      "search_vol": 1994,
+      "traffic_share_pct": 1.24,
+      "positions": [
+        "自然位",
+        "视频广告"
+      ],
+      "markers": [
+        "长尾词"
+      ]
+    },
+    {
+      "kw": "car phone holder mount",
+      "kw_zh": "汽车手机支架",
+      "nat_rank": null,
+      "ad_rank": null,
+      "search_vol": 17499,
+      "traffic_share_pct": 1.18,
+      "positions": [
+        "视频广告"
+      ],
+      "markers": []
+    },
+    {
+      "kw": "mag safe phone mount",
+      "kw_zh": "MagSafe 手机支架",
+      "nat_rank": 40,
+      "ad_rank": null,
+      "search_vol": 1217,
+      "traffic_share_pct": 1.15,
+      "positions": [
+        "自然位"
+      ],
+      "markers": [
+        "长尾词"
+      ]
+    },
+    {
+      "kw": "mag safe phone holder",
+      "kw_zh": "MagSafe 手机持有器",
+      "nat_rank": 47,
+      "ad_rank": null,
+      "search_vol": 1570,
+      "traffic_share_pct": 1.09,
+      "positions": [
+        "自然位"
+      ],
+      "markers": [
+        "长尾词"
+      ]
+    }
+  ],
+  "organic_share": 0.3342,
+  "paid_share": 0.6608,
+  "total_kw": 700,
+  "nf_count": 529,
+  "ad_count": 255.0
+}

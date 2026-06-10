@@ -1,0 +1,1893 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>competitor_analysis</title>
+  <style>
+:root {
+  --bg: #f3f4f8;
+  --card: #ffffff;
+  --text: #101828;
+  --muted: #667085;
+  --line: #e4e7ec;
+  --brand: #2563eb;
+  --accent: #e11d48;
+  --ok: #16a34a;
+  --shadow: 0 8px 24px rgba(16, 24, 40, 0.06);
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: radial-gradient(circle at top left, #eef2ff 0, #f3f4f8 36%, #f8fafc 100%);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+}
+.page {
+  width: calc(100vw - 16px);
+  max-width: none;
+  margin: 8px auto 20px;
+  padding: 0 4px;
+}
+.layout {
+  display: grid;
+  grid-template-columns: 560px minmax(0, 1fr);
+  gap: 12px;
+}
+.panel {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+}
+.left-wrap {
+  position: sticky;
+  top: 12px;
+  align-self: start;
+  padding: 10px;
+  max-height: calc(100vh - 24px);
+  overflow: auto;
+}
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #344054;
+  margin: 8px 2px 10px;
+}
+.icon-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 99px;
+  background: linear-gradient(135deg, var(--brand), var(--accent));
+}
+.gallery-preview {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+  background: #f8fafc;
+}
+.gallery-main {
+  width: 100%;
+  max-height: 760px;
+  object-fit: contain;
+  background: #f8fafc;
+  display: block;
+}
+.thumbs {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;
+  padding: 8px;
+  border-top: 1px solid var(--line);
+}
+.thumbs img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 2px solid transparent;
+  cursor: pointer;
+}
+.thumbs img.active {
+  border-color: var(--brand);
+}
+.aplus-stream {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+}
+.aplus-card {
+  border: 0;
+  border-radius: 0;
+  overflow: hidden;
+  margin: 0;
+  background: #fff;
+}
+.aplus-head {
+  display: none;
+}
+.aplus-stage {
+  position: relative;
+  min-height: 0;
+  background: transparent;
+}
+.aplus-slide {
+  display: none;
+  position: relative;
+}
+.aplus-slide.active {
+  display: block;
+}
+.aplus-slide img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.aplus-tag {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  padding: 4px 10px;
+  background: rgba(15, 23, 42, 0.82);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  border-radius: 6px;
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  pointer-events: none;
+  z-index: 2;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
+  -webkit-backdrop-filter: blur(3px);
+  backdrop-filter: blur(3px);
+}
+.aplus-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 30px;
+  height: 30px;
+  border-radius: 99px;
+  border: 0;
+  background: rgba(15, 23, 42, 0.65);
+  color: #fff;
+  cursor: pointer;
+}
+.aplus-prev { left: 8px; }
+.aplus-next { right: 8px; }
+.aplus-dots {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 8px;
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  padding: 0;
+  pointer-events: auto;
+}
+.aplus-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 99px;
+  background: #cbd5e1;
+  cursor: pointer;
+}
+.aplus-dot.active {
+  width: 20px;
+  border-radius: 12px;
+  background: #2563eb;
+}
+.right-wrap {
+  padding: 12px;
+}
+.hero {
+  padding: 14px;
+  margin-bottom: 12px;
+  background: linear-gradient(135deg, #111827, #1f2937 46%, #334155);
+  color: #fff;
+  border-radius: 14px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.hero-text { flex: 1 1 360px; min-width: 0; }
+.hero h1 {
+  margin: 0;
+  font-size: 24px;
+  line-height: 1.35;
+}
+.hero p {
+  margin: 8px 0 0;
+  color: #cbd5e1;
+  font-size: 13px;
+}
+.hero-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: linear-gradient(135deg, #ff9900 0%, #ff6f00 100%);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  white-space: nowrap;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(255, 111, 0, 0.25);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+  align-self: center;
+}
+.hero-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(255, 111, 0, 0.45);
+  filter: brightness(1.05);
+}
+.hero-link .hl-arrow {
+  font-size: 14px;
+  font-weight: 800;
+  margin-left: 2px;
+}
+/* 浮动悬浮按钮：仅在滚动出 hero 区域后才出现，避免与 hero 内按钮在顶部重复 */
+.amazon-fab {
+  position: fixed;
+  top: 14px;
+  right: 16px;
+  z-index: 1000;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  background: rgba(15, 23, 42, 0.92);
+  color: #fff;
+  border: 1px solid rgba(255, 153, 0, 0.55);
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.22);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-6px);
+  transition: opacity 0.25s ease, transform 0.25s ease, background 0.15s ease, border-color 0.15s ease;
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}
+.amazon-fab.is-visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+.amazon-fab:hover {
+  background: rgba(255, 111, 0, 0.96);
+  border-color: rgba(255, 255, 255, 0.6);
+}
+.amazon-fab .fab-icon { font-size: 14px; }
+/* 交互式评论看板入口：紫色变体，与 Amazon 橙形成区分 */
+.hero-link.hero-dash {
+  background: linear-gradient(135deg, #7c3aed 0%, #4f46e5 100%);
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.28);
+}
+.hero-link.hero-dash:hover {
+  box-shadow: 0 8px 18px rgba(79, 70, 229, 0.45);
+}
+.amazon-fab.dash-fab {
+  top: 54px;
+  border-color: rgba(124, 58, 237, 0.6);
+}
+.amazon-fab.dash-fab:hover {
+  background: rgba(79, 70, 229, 0.96);
+}
+/* KV-table 内 ASIN 等可点击值的链接样式 */
+.kv-link {
+  color: #1d4ed8;
+  text-decoration: none;
+  font-weight: 700;
+  border-bottom: 1px dashed rgba(29, 78, 216, 0.4);
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+.kv-link:hover {
+  color: #ea580c;
+  border-color: #ea580c;
+}
+.kv-link-arrow {
+  display: inline-block;
+  margin-left: 4px;
+  font-size: 11px;
+  color: #ea580c;
+  font-weight: 800;
+}
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 12px;
+}
+.summary {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px 12px;
+  background: #fff;
+}
+.summary .k {
+  font-size: 12px;
+  color: var(--muted);
+}
+.summary .v {
+  margin-top: 4px;
+  font-size: 18px;
+  font-weight: 700;
+}
+.visual-board {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.visual-block {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  padding: 14px;
+}
+.visual-block h2 {
+  margin: 0 0 10px;
+  font-size: 18px;
+  line-height: 1.35;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.visual-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+.mini-card {
+  min-height: 118px;
+  border: 1px solid #eceff3;
+  border-radius: 14px;
+  background: #f8f8fb;
+  padding: 12px;
+}
+.mini-card-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 8px;
+  font-weight: 800;
+  color: #111827;
+}
+.mini-card-title .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #111827;
+}
+.pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 2px solid #111827;
+  background: #fff;
+  color: #b91c1c;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.pill.dark {
+  background: #050505;
+  color: #fff;
+}
+.mini-card p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.65;
+  color: #344054;
+}
+.swatches {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+.swatch {
+  width: 22px;
+  height: 22px;
+  border-radius: 2px;
+  border: 1px solid #9ca3af;
+}
+.score-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.score-card {
+  border-radius: 14px;
+  border: 1px solid #eceff3;
+  background: #fbfcff;
+  padding: 10px 12px;
+}
+.score-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 800;
+}
+.score-num {
+  color: #2563eb;
+  white-space: nowrap;
+}
+.bar {
+  height: 8px;
+  background: #e5e7eb;
+  border-radius: 999px;
+  overflow: hidden;
+  margin: 9px 0 7px;
+}
+.bar span {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, #2563eb, #e11d48);
+  border-radius: 999px;
+}
+.score-card p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.55;
+  color: #475467;
+}
+.action-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.action-card {
+  border-radius: 14px;
+  padding: 12px;
+  border: 1px solid #eceff3;
+  background: #fff;
+}
+.action-card.good { background: #f0fdf4; }
+.action-card.bad { background: #fff1f2; }
+.action-card.borrow { background: #eff6ff; }
+.action-card.avoid { background: #fff7ed; }
+.action-card h3 {
+  margin: 0 0 8px;
+  font-size: 15px;
+}
+.action-card ul {
+  margin: 0 0 0 18px;
+  padding: 0;
+  font-size: 13px;
+  line-height: 1.65;
+}
+.kv-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 13px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.kv-table tr + tr td { border-top: 1px solid var(--line); }
+.kv-table td {
+  padding: 10px 14px;
+  vertical-align: top;
+}
+.kv-table .kv-k {
+  width: 28%;
+  background: #f8fafc;
+  color: var(--muted);
+  font-weight: 600;
+}
+.kv-table .kv-v {
+  color: var(--text);
+}
+.kv-table .kv-sub td {
+  background: #eef2f7;
+  color: var(--muted);
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: .02em;
+  padding: 7px 14px;
+}
+.info-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.info-list li {
+  display: flex;
+  gap: 10px;
+  padding: 8px 0;
+  border-bottom: 1px dashed var(--line);
+  font-size: 13px;
+  line-height: 1.65;
+}
+.info-list li:last-child { border-bottom: none; }
+.info-list .li-icon {
+  flex: 0 0 22px;
+  color: var(--brand);
+}
+.visual-quote {
+  margin: 0;
+  padding: 14px 16px;
+  border-left: 4px solid var(--brand);
+  background: #eff6ff;
+  border-radius: 10px;
+  font-size: 14px;
+  color: var(--text);
+  line-height: 1.7;
+}
+.visual-warn {
+  padding: 12px 14px;
+  background: #fff7ed;
+  border: 1px dashed #fb923c;
+  border-radius: 10px;
+  font-size: 13px;
+  color: #b45309;
+}
+.visual-warn code {
+  background: #fde68a;
+  padding: 1px 6px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+.step-ladder {
+  display: grid;
+  gap: 10px;
+}
+.step-card {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 14px;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: linear-gradient(135deg, #f8fafc 0%, #ffffff 100%);
+  align-items: center;
+}
+.step-num {
+  min-width: 50px;
+  height: 50px;
+  padding: 0 14px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 800;
+  background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+  color: #fff;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.step-num.is-long {
+  font-size: 13px;
+  letter-spacing: 0.3px;
+}
+.step-body p {
+  margin: 6px 0 0;
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+.step-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text);
+}
+.layer-stack {
+  display: grid;
+  gap: 8px;
+}
+.layer-row {
+  display: grid;
+  grid-template-columns: 130px 1fr;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: #f8fafc;
+  border-left: 4px solid var(--layer-color, var(--brand));
+}
+.layer-pill {
+  background: var(--layer-color, var(--brand));
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: 999px;
+  padding: 4px 10px;
+  align-self: start;
+  width: fit-content;
+}
+.layer-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text);
+}
+.layer-body p {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.two-col-card {
+  padding: 14px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: #fff;
+}
+.two-col-card.seller { background: #f0f9ff; border-color: #bae6fd; }
+.two-col-card.buyer  { background: #fef3f2; border-color: #fecdd3; }
+.two-col-card.good   { background: #f0fdf4; border-color: #bbf7d0; }
+.two-col-card.bad    { background: #fef2f2; border-color: #fecaca; }
+.two-col-card h3 {
+  margin: 0 0 8px;
+  font-size: 14px;
+  color: var(--text);
+}
+.two-col-card ul {
+  margin: 0 0 0 18px;
+  padding: 0;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.metric-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 10px;
+}
+.metric-card {
+  position: relative;
+  padding: 14px 14px 14px 18px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.metric-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: var(--metric-color, var(--brand));
+}
+.metric-label {
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+.metric-value {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.45;
+}
+.metric-hint {
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+.keyword-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.kw-pill {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--text);
+}
+.kw-pill.kw-l1 {
+  background: #f1f5f9;
+  color: #475569;
+  font-size: 11px;
+}
+.kw-pill.kw-l2 {
+  background: #eff6ff;
+  border-color: #bfdbfe;
+  color: #1d4ed8;
+}
+.kw-pill.kw-l3 {
+  background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+  border-color: transparent;
+  color: #fff;
+  font-weight: 700;
+  font-size: 13px;
+}
+/* 重点强化 ================================================================ */
+.hl {
+  font-weight: 700;
+  color: #0f172a;
+  background: linear-gradient(180deg, transparent 60%, #fde68a 60%);
+  padding: 0 2px;
+  border-radius: 2px;
+}
+.hl-mark {
+  background: #fef08a;
+  color: #78350f;
+  padding: 0 4px;
+  border-radius: 4px;
+  font-weight: 700;
+}
+.num-pct {
+  color: #1d4ed8;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.num-rank {
+  color: #b91c1c;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.num-star {
+  color: #b45309;
+  font-weight: 700;
+  background: #fef3c7;
+  padding: 0 6px;
+  border-radius: 999px;
+  font-variant-numeric: tabular-nums;
+}
+.verdict-good {
+  color: #15803d;
+  font-weight: 700;
+}
+.verdict-warn {
+  color: #b45309;
+  font-weight: 700;
+}
+.verdict-bad {
+  color: #b91c1c;
+  font-weight: 700;
+}
+/* verdict-headline 「问题本质 punchline」开门见山大字卡 */
+.verdict-host {
+  border-left: 6px solid var(--vh-accent, #b91c1c);
+  background: linear-gradient(135deg, #fff 0%, #fef2f2 100%);
+}
+.verdict-headline {
+  padding: 4px 0;
+}
+.vh-tag {
+  display: inline-block;
+  background: var(--vh-accent, #b91c1c);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+  padding: 4px 12px;
+  border-radius: 999px;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+.vh-text {
+  font-size: 22px;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1.6;
+  letter-spacing: 0.3px;
+}
+.vh-text .hl {
+  background: linear-gradient(180deg, transparent 55%, #fde68a 55%);
+}
+/* best-for-grid 适合谁 / 不适合谁 */
+.best-for-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.bf-card {
+  border-radius: 14px;
+  padding: 14px;
+  border: 1px solid var(--line);
+}
+.bf-card.best { background: #f0fdf4; border-color: #86efac; }
+.bf-card.avoid { background: #fef2f2; border-color: #fca5a5; }
+.bf-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.bf-badge {
+  font-size: 11px;
+  font-weight: 800;
+  padding: 3px 10px;
+  border-radius: 999px;
+  letter-spacing: 0.5px;
+}
+.bf-card.best .bf-badge { background: #16a34a; color: #fff; }
+.bf-card.avoid .bf-badge { background: #dc2626; color: #fff; }
+.bf-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text);
+}
+.bf-card ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.bf-item {
+  padding: 8px 0;
+  border-bottom: 1px dashed rgba(0, 0, 0, 0.06);
+}
+.bf-item:last-child { border-bottom: none; }
+.bf-label {
+  font-size: 13px;
+  color: var(--text);
+  font-weight: 600;
+}
+.bf-hint {
+  margin-top: 4px;
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+.bf-note {
+  margin-top: 10px;
+  padding: 10px 14px;
+  background: #f1f5f9;
+  border-radius: 10px;
+  font-size: 13px;
+  color: var(--muted);
+  border-left: 3px solid #94a3b8;
+}
+/* feature-breakdown 结构解释三段式 */
+.feature-breakdown {
+  display: grid;
+  gap: 10px;
+}
+.fb-card {
+  padding: 14px 16px;
+  background: linear-gradient(135deg, #eff6ff 0%, #fff 100%);
+  border: 1px solid #bfdbfe;
+  border-radius: 14px;
+}
+.fb-part {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1e3a8a;
+  margin-bottom: 8px;
+}
+.fb-flow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 13px;
+}
+.fb-step {
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: #fff;
+  border: 1px solid var(--line);
+  color: var(--text);
+  font-weight: 600;
+}
+.fb-step.mech { border-color: #93c5fd; color: #1d4ed8; }
+.fb-step.feel { border-color: #86efac; color: #15803d; background: #f0fdf4; }
+.fb-arrow {
+  color: #6b7280;
+  font-weight: 800;
+  font-size: 16px;
+}
+.fb-en {
+  margin-top: 8px;
+  padding: 6px 10px;
+  background: #0f172a;
+  color: #e2e8f0;
+  border-radius: 8px;
+  font-size: 12px;
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  letter-spacing: 0.3px;
+}
+/* look-suite 场景图 Look 命名 */
+.look-suite {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 10px;
+}
+.ls-card {
+  padding: 14px 12px;
+  border-radius: 14px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--ls-accent, var(--brand));
+  text-align: center;
+}
+.ls-icon {
+  font-size: 24px;
+  margin-bottom: 6px;
+}
+.ls-name {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--text);
+}
+.ls-en {
+  margin-top: 4px;
+  font-size: 11px;
+  color: var(--ls-accent, var(--muted));
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  letter-spacing: 0.5px;
+}
+.ls-card p {
+  margin: 6px 0 0;
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+/* review-sentiment 评论情感解析 */
+.rs-hist {
+  display: grid;
+  gap: 6px;
+  margin-bottom: 14px;
+  padding: 12px 14px;
+  background: #f8fafc;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+}
+.rs-hist-row {
+  display: grid;
+  grid-template-columns: 36px 1fr 48px;
+  gap: 10px;
+  align-items: center;
+  font-size: 12px;
+}
+.rs-hist-label {
+  font-weight: 700;
+  color: var(--text);
+}
+.rs-hist-bar {
+  height: 10px;
+  background: #e2e8f0;
+  border-radius: 999px;
+  overflow: hidden;
+}
+.rs-hist-bar span {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.5s ease;
+}
+.rs-hist-pct {
+  font-weight: 700;
+  color: var(--muted);
+  text-align: right;
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+.rs-kw-wrap {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.rs-kw-title {
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--text);
+}
+.rs-kw-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.rs-kw {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  border: 1px solid;
+}
+.rs-kw.pos {
+  background: #f0fdf4;
+  color: #15803d;
+  border-color: #86efac;
+}
+.rs-kw.neg {
+  background: #fef2f2;
+  color: #b91c1c;
+  border-color: #fca5a5;
+}
+.rs-kw-count {
+  font-size: 10px;
+  font-weight: 800;
+  padding: 1px 5px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.08);
+}
+/* review-sentiment 内嵌加权词云 */
+.rs-cloud-title {
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--text);
+}
+.rs-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+  background: #f8fafc;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  line-height: 1.5;
+}
+.rs-cloud-pill {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 4px;
+  font-weight: 700;
+  border-radius: 999px;
+  padding: 2px 10px;
+  line-height: 1.4;
+}
+.rs-cloud-pill.lv1 { font-size: 12px; opacity: 0.78; }
+.rs-cloud-pill.lv2 { font-size: 16px; }
+.rs-cloud-pill.lv3 { font-size: 22px; }
+.rs-cloud-pill.pos {
+  background: #f0fdf4;
+  color: #15803d;
+  border: 1px solid #bbf7d0;
+}
+.rs-cloud-pill.neg {
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+}
+.rs-cloud-count {
+  font-size: 0.62em;
+  font-weight: 800;
+  opacity: 0.7;
+}
+.rs-cloud-legend {
+  display: flex;
+  gap: 14px;
+  margin: -6px 0 14px;
+  font-size: 11px;
+  color: var(--muted);
+}
+.rs-cloud-legend .pos b { color: #15803d; }
+.rs-cloud-legend .neg b { color: #b91c1c; }
+.rs-voice-list {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.rs-voice {
+  margin: 0;
+  padding: 12px 14px;
+  background: #fffbeb;
+  border-left: 4px solid #f59e0b;
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--text);
+}
+.rs-voice p {
+  margin: 0;
+}
+.rs-voice-stars {
+  font-size: 13px;
+  color: #f59e0b;
+  margin-bottom: 6px;
+  letter-spacing: 1px;
+}
+.rs-voice-dim {
+  color: #fde68a;
+}
+.rs-voice-meta {
+  margin-top: 6px;
+  font-size: 11px;
+  color: var(--muted);
+}
+.rs-gap-wrap {
+  margin-bottom: 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.rs-gap-header {
+  padding: 10px 14px;
+  background: linear-gradient(135deg, #fef2f2, #fff);
+  font-weight: 700;
+  font-size: 13px;
+  color: #b91c1c;
+  border-bottom: 1px solid var(--line);
+}
+.rs-gap-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+.rs-gap-table th {
+  background: #f8fafc;
+  padding: 8px 10px;
+  text-align: left;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid var(--line);
+}
+.rs-gap-table td {
+  padding: 10px;
+  border-bottom: 1px dashed rgba(0, 0, 0, 0.06);
+  vertical-align: top;
+  line-height: 1.6;
+}
+.rs-gap-table tr:last-child td { border-bottom: none; }
+.rs-gap-page { background: #f0f9ff; color: #0369a1; width: 45%; }
+.rs-gap-arrow {
+  text-align: center;
+  font-weight: 800;
+  color: #94a3b8;
+  width: 30px;
+}
+.rs-gap-review { background: #fef2f2; color: #b91c1c; width: 45%; }
+.rs-summary {
+  padding: 10px 14px;
+  background: #f1f5f9;
+  border-radius: 10px;
+  font-size: 13px;
+  color: var(--muted);
+  border-left: 3px solid #94a3b8;
+  line-height: 1.7;
+}
+.content-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  padding: 18px 20px;
+}
+.content-card h1,
+.content-card h2,
+.content-card h3 {
+  line-height: 1.35;
+}
+.content-card h1 {
+  margin-top: 0;
+  border-bottom: 2px solid var(--line);
+  padding-bottom: 10px;
+}
+.content-card h2 {
+  border-left: 4px solid var(--brand);
+  padding-left: 10px;
+  margin-top: 24px;
+}
+.content-card table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 10px 0 14px;
+  font-size: 14px;
+}
+.content-card th,
+.content-card td {
+  border: 1px solid var(--line);
+  padding: 9px 10px;
+  vertical-align: top;
+}
+.content-card th {
+  background: #f9fafb;
+  text-align: left;
+}
+.meta {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 12px;
+}
+.meta-card {
+  margin-top: 10px;
+  padding: 10px 14px;
+  background: #fff;
+  border: 1px dashed var(--line);
+  border-radius: 10px;
+  color: var(--muted);
+  font-size: 12px;
+  text-align: right;
+}
+/* w5h2-grid 5W2H 购买行为分析 ======================================== */
+.w5h2-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+}
+.w5h2-card {
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: linear-gradient(135deg, #f8fafc 0%, #fff 100%);
+  border-top: 3px solid var(--w-accent, #2563eb);
+}
+.w5h2-key {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: #fff;
+  background: var(--w-accent, #2563eb);
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+.w5h2-zh { font-size: 14px; font-weight: 700; color: var(--text); margin-bottom: 2px; }
+.w5h2-q { font-size: 12px; color: var(--muted); margin-bottom: 8px; line-height: 1.5; }
+.w5h2-finding { font-size: 13px; color: #344054; line-height: 1.65; }
+.w5h2-ev {
+  margin-top: 8px;
+  font-size: 11px;
+  color: var(--muted);
+  border-top: 1px dashed var(--line);
+  padding-top: 6px;
+  line-height: 1.5;
+}
+/* persona-cards 客户画像 ============================================= */
+.persona-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 12px;
+}
+.persona-card {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #fff;
+  overflow: hidden;
+}
+.persona-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  background: linear-gradient(135deg, #eef2ff 0%, #f8fafc 100%);
+  border-bottom: 1px solid var(--line);
+}
+.persona-avatar {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid var(--brand);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  flex-shrink: 0;
+}
+.persona-name { font-size: 15px; font-weight: 800; color: var(--text); }
+.persona-tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
+.persona-tag {
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #e0e7ff;
+  color: #4338ca;
+  font-weight: 600;
+}
+.persona-body { padding: 6px 14px; }
+.persona-row {
+  display: flex;
+  gap: 8px;
+  padding: 7px 0;
+  border-bottom: 1px dashed var(--line);
+  font-size: 13px;
+  line-height: 1.6;
+}
+.persona-row:last-of-type { border-bottom: none; }
+.persona-row-k { flex: 0 0 56px; color: var(--muted); font-weight: 700; }
+.persona-row-v { color: #344054; }
+.persona-quote {
+  margin: 8px 14px 14px;
+  padding: 10px 12px;
+  background: #fffbeb;
+  border-left: 3px solid #f59e0b;
+  border-radius: 8px;
+  font-size: 12px;
+  color: #92400e;
+  line-height: 1.6;
+}
+.persona-quote p { margin: 0; }
+/* kano-model Kano 模型真实需求 ======================================= */
+.kano-stack { display: grid; gap: 10px; }
+.kano-group {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+  border-left: 5px solid var(--kano-color, #2563eb);
+}
+.kano-group-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  background: var(--kano-bg, #f8fafc);
+  flex-wrap: wrap;
+}
+.kano-cat { font-size: 14px; font-weight: 800; color: var(--kano-color, #2563eb); }
+.kano-cat-en {
+  font-size: 11px;
+  color: var(--muted);
+  font-weight: 600;
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+.kano-desc { font-size: 11px; color: var(--muted); }
+.kano-list { list-style: none; margin: 0; padding: 8px 14px 12px; }
+.kano-item {
+  padding: 7px 0;
+  border-bottom: 1px dashed var(--line);
+  font-size: 13px;
+  line-height: 1.6;
+}
+.kano-item:last-child { border-bottom: none; }
+.kano-need { font-weight: 600; color: var(--text); }
+.kano-ev { margin-top: 3px; font-size: 11px; color: var(--muted); line-height: 1.5; }
+/* dev-watchpoints 产品开发注意点 ===================================== */
+.dev-list { display: grid; gap: 10px; }
+.dev-card {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+  align-items: start;
+}
+.dev-pri {
+  font-size: 12px;
+  font-weight: 800;
+  color: #fff;
+  padding: 4px 10px;
+  border-radius: 8px;
+  white-space: nowrap;
+  align-self: start;
+  background: var(--dev-color, #2563eb);
+}
+.dev-point { font-size: 14px; font-weight: 700; color: var(--text); line-height: 1.5; }
+.dev-rationale { margin-top: 4px; font-size: 12px; color: var(--muted); line-height: 1.6; }
+.dev-cat {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #f1f5f9;
+  color: #475569;
+  font-weight: 600;
+}
+@media (max-width: 1200px) {
+  .layout { grid-template-columns: 1fr; }
+  .left-wrap { position: static; max-height: none; }
+  .summary-grid { grid-template-columns: repeat(2, 1fr); }
+  .visual-grid,
+  .score-grid,
+  .action-grid { grid-template-columns: 1fr; }
+  .w5h2-grid,
+  .persona-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+  <a class="amazon-fab dash-fab" href="review_dashboard.html" title="打开交互式评论分析看板"><span class="fab-icon">📊</span><span>评论看板</span><span>→</span></a><a class="amazon-fab" href="https://www.amazon.com/dp/B0FB9BYGSJ" target="_blank" rel="noopener" title="在 Amazon 打开当前商品页"><span class="fab-icon">🛒</span><span>查看原网址</span><span>↗</span></a>
+  <div class="page">
+    <div class="layout">
+      
+  <aside class="panel left-wrap">
+    <div class="section-title"><span class="icon-dot"></span>套图侧栏预览</div>
+    <div class="gallery-preview">
+      <img class="gallery-main" src="gallery/01_5613bdc54b.jpg" alt="gallery-main" />
+      <div class="thumbs">
+        <img src="gallery/01_5613bdc54b.jpg" data-full="gallery/01_5613bdc54b.jpg" class="active" alt="gallery-1" />
+<img src="gallery/02_9e5244f839.jpg" data-full="gallery/02_9e5244f839.jpg" class="" alt="gallery-2" />
+<img src="gallery/03_2a5e6659e8.jpg" data-full="gallery/03_2a5e6659e8.jpg" class="" alt="gallery-3" />
+<img src="gallery/04_f872386bcb.jpg" data-full="gallery/04_f872386bcb.jpg" class="" alt="gallery-4" />
+<img src="gallery/05_01fb112536.jpg" data-full="gallery/05_01fb112536.jpg" class="" alt="gallery-5" />
+<img src="gallery/06_939b4fd5bf.jpg" data-full="gallery/06_939b4fd5bf.jpg" class="" alt="gallery-6" />
+      </div>
+    </div>
+    <div class="section-title"><span class="icon-dot"></span>A+ 模块预览（含横向切换）</div>
+    <div class="aplus-stream">
+      
+      <div class="aplus-card" data-slider="1">
+        <div class="aplus-stage">
+          <div class="aplus-slide active"><img src="aplus/g01_01_3efdb763dd.jpg" alt="aplus-g1-1" /><span class="aplus-tag">g01-1</span></div><div class="aplus-slide "><img src="aplus/g01_02_068f76b550.jpg" alt="aplus-g1-2" /><span class="aplus-tag">g01-2</span></div>
+          <button class="aplus-nav aplus-prev" aria-label="prev">‹</button><button class="aplus-nav aplus-next" aria-label="next">›</button>
+          <div class="aplus-dots"><span class="aplus-dot active"></span><span class="aplus-dot "></span></div>
+        </div>
+      </div>
+      
+      <div class="aplus-card" data-slider="1">
+        <div class="aplus-stage">
+          <div class="aplus-slide active"><img src="aplus/g02_01_4ea77328ad.jpg" alt="aplus-g2-1" /><span class="aplus-tag">g02-1</span></div><div class="aplus-slide "><img src="aplus/g02_02_bb2f1868a1.jpg" alt="aplus-g2-2" /><span class="aplus-tag">g02-2</span></div>
+          <button class="aplus-nav aplus-prev" aria-label="prev">‹</button><button class="aplus-nav aplus-next" aria-label="next">›</button>
+          <div class="aplus-dots"><span class="aplus-dot active"></span><span class="aplus-dot "></span></div>
+        </div>
+      </div>
+      
+      <div class="aplus-card" data-slider="1">
+        <div class="aplus-stage">
+          <div class="aplus-slide active"><img src="aplus/g03_01_331d50cce9.jpg" alt="aplus-g3-1" /><span class="aplus-tag">g03-1</span></div><div class="aplus-slide "><img src="aplus/g03_02_0cb3568051.jpg" alt="aplus-g3-2" /><span class="aplus-tag">g03-2</span></div>
+          <button class="aplus-nav aplus-prev" aria-label="prev">‹</button><button class="aplus-nav aplus-next" aria-label="next">›</button>
+          <div class="aplus-dots"><span class="aplus-dot active"></span><span class="aplus-dot "></span></div>
+        </div>
+      </div>
+      
+      <div class="aplus-card" data-slider="0">
+        <div class="aplus-stage">
+          <div class="aplus-slide active"><img src="aplus/g04_01_ee2779fd0c.jpg" alt="aplus-g4-1" /><span class="aplus-tag">g04</span></div>
+          
+          
+        </div>
+      </div>
+      
+      <div class="aplus-card" data-slider="1">
+        <div class="aplus-stage">
+          <div class="aplus-slide active"><img src="aplus/g05_01_c260597378.jpg" alt="aplus-g5-1" /><span class="aplus-tag">g05-1</span></div><div class="aplus-slide "><img src="aplus/g05_02_95f0589ad3.jpg" alt="aplus-g5-2" /><span class="aplus-tag">g05-2</span></div><div class="aplus-slide "><img src="aplus/g05_03_f3d3b660fa.jpg" alt="aplus-g5-3" /><span class="aplus-tag">g05-3</span></div>
+          <button class="aplus-nav aplus-prev" aria-label="prev">‹</button><button class="aplus-nav aplus-next" aria-label="next">›</button>
+          <div class="aplus-dots"><span class="aplus-dot active"></span><span class="aplus-dot "></span><span class="aplus-dot "></span></div>
+        </div>
+      </div>
+      
+      <div class="aplus-card" data-slider="1">
+        <div class="aplus-stage">
+          <div class="aplus-slide active"><img src="aplus/g06_01_4466481edb.jpg" alt="aplus-g6-1" /><span class="aplus-tag">g06-1</span></div><div class="aplus-slide "><img src="aplus/g06_02_7486fb6161.jpg" alt="aplus-g6-2" /><span class="aplus-tag">g06-2</span></div><div class="aplus-slide "><img src="aplus/g06_03_ef10415cf7.jpg" alt="aplus-g6-3" /><span class="aplus-tag">g06-3</span></div>
+          <button class="aplus-nav aplus-prev" aria-label="prev">‹</button><button class="aplus-nav aplus-next" aria-label="next">›</button>
+          <div class="aplus-dots"><span class="aplus-dot active"></span><span class="aplus-dot "></span><span class="aplus-dot "></span></div>
+        </div>
+      </div>
+      
+    </div>
+  </aside>
+  
+      
+  <main class="right-wrap">
+    
+  <section class="hero">
+    <div class="hero-text">
+      <h1>📊 Amazon 竞品分析看板</h1>
+      <p>CARMOUNT · 车载 MagSafe 真空吸盘手机支架 · B0FB9BYGSJ</p>
+    </div>
+    <a class="hero-link hero-dash" href="review_dashboard.html" title="打开交互式评论分析看板（多维图表 + 时间范围框选联动）"><span>📊 交互式评论看板</span><span class="hl-arrow">→</span></a>
+    <a class="hero-link" href="https://www.amazon.com/dp/B0FB9BYGSJ" target="_blank" rel="noopener" title="在 Amazon 打开当前商品页"><span>🛒 在 Amazon 打开</span><span class="hl-arrow">↗</span></a>
+  </section>
+  <section class="summary-grid">
+    <div class="summary"><div class="k">🏷 品牌</div><div class="v">CARMOUNT</div></div><div class="summary"><div class="k">⭐ 星级 / 评价</div><div class="v">4.2 ★ / 628</div></div><div class="summary"><div class="k">💲 主报价</div><div class="v">$39.99（本组最高）</div></div><div class="summary"><div class="k">📉 加权总分</div><div class="v">3.1 / 5.0</div></div>
+  </section>
+  
+  
+    <section class="visual-board"><div class="visual-block verdict-host"><h2>〇 · 问题本质</h2>
+  <div class="verdict-headline" style="--vh-accent:#b91c1c">
+    <div class="vh-tag">预期管理失守</div>
+    <div class="vh-text">页面用 &#x27;ONE MOUNT, EVERY SURFACE / 极强吸力 / 免胶&#x27; 把预期拉到天花板，真实吸附却高度依赖光滑面——<mark class="hl-mark">$39.99 本组最高价叠加全局 <span class="num-pct">11%</span> 一星，是过度承诺反噬的结构性预期错配</mark>。</div>
+  </div>
+  </div><div class="visual-block"><h2>一 · 基础信息卡</h2><table class="kv-table"><tr><td class="kv-k">ASIN</td><td class="kv-v"><a class="kv-link" href="https://www.amazon.com/dp/B0FB9BYGSJ" target="_blank" rel="noopener" title="在 Amazon 打开">B0FB9BYGSJ<span class="kv-link-arrow">↗</span></a></td></tr><tr><td class="kv-k">品牌 / 星级</td><td class="kv-v">CARMOUNT / <span class="num-star">4.2 ★</span>（628 评价）</td></tr><tr><td class="kv-k">类目排名</td><td class="kv-v"><span class="num-rank">#38</span> in Cell Phone Automobile Cradles</td></tr><tr><td class="kv-k">主报价</td><td class="kv-v">$39.99 USD（available）· <strong class="hl">本组价格最高</strong></td></tr><tr><td class="kv-k">变体起售价</td><td class="kv-v">$36.37 USD</td></tr><tr><td class="kv-k">变体（色 / 码）</td><td class="kv-v">2 色（Black / White）/ 无尺码</td></tr><tr><td class="kv-k">套图数 / A+ 模块数</td><td class="kv-v">6 / 6（顶层 7）</td></tr><tr class="kv-sub"><td colspan="2">产品参数（自 Amazon 参数表自动提取）</td></tr><tr><td class="kv-k">品牌</td><td class="kv-v">CARMOUNT</td></tr><tr><td class="kv-k">颜色</td><td class="kv-v">Black</td></tr><tr><td class="kv-k">Compatible Devices</td><td class="kv-v">Smartphones</td></tr><tr><td class="kv-k">Mounting Type</td><td class="kv-v">Dashboard</td></tr><tr><td class="kv-k">Additional Features</td><td class="kv-v">Adjustable, Foldable, Magnetic, Vacuum Suction Base</td></tr><tr><td class="kv-k">Water Resistance Level</td><td class="kv-v">Waterproof</td></tr><tr><td class="kv-k">Compatible with Vehicle Type</td><td class="kv-v">Car</td></tr><tr><td class="kv-k">Unit Count</td><td class="kv-v">1.0 Count</td></tr><tr><td class="kv-k">整机重量</td><td class="kv-v">94 Grams</td></tr><tr><td class="kv-k">Shape</td><td class="kv-v">Round</td></tr><tr><td class="kv-k">型号名称</td><td class="kv-v">One</td></tr><tr><td class="kv-k">型号</td><td class="kv-v">One</td></tr><tr><td class="kv-k">Warranty Description</td><td class="kv-v">1 year</td></tr><tr><td class="kv-k">Built-In Media</td><td class="kv-v">Clutch-X One Phone Mount(x1), Ring Sticker for Phone(x1), Surface Cleaning Wipe Kits (x1) and User Manual (x1).</td></tr><tr><td class="kv-k">Enclosure Material</td><td class="kv-v">Acrylonitrile Butadiene Styrene, Zinc</td></tr></table></div><div class="visual-block"><h2>二 · 风格五标签 · 视觉摘要</h2><div class="visual-grid">
+      <div class="mini-card">
+        <div class="mini-card-title"><span class="dot"></span>色彩应用</div>
+        <div class="pill-row"><span class="pill dark">近黑深色</span><span class="pill ">青绿霓虹 teal</span><span class="pill ">白色粗体</span></div>
+        <p>冷调科技感，主色高度统一</p>
+        <div class="swatches"><span class="swatch" style="background:#0d1014"></span><span class="swatch" style="background:#19d3c5"></span><span class="swatch" style="background:#ffffff"></span></div>
+      </div>
+      
+      <div class="mini-card">
+        <div class="mini-card-title"><span class="dot"></span>模特 / 受众</div>
+        <div class="pill-row"><span class="pill dark">无固定模特</span><span class="pill ">车主 UGC</span></div>
+        <p>车内实拍 + 手部操作 + 真实车主网格，面向美国男女车主 / 司机</p>
+        
+      </div>
+      
+      <div class="mini-card">
+        <div class="mini-card-title"><span class="dot"></span>摄影风格</div>
+        <div class="pill-row"><span class="pill dark">棚拍特写</span><span class="pill ">车内实拍</span><span class="pill ">豪车 lifestyle</span></div>
+        <p>3D 渲染产品 + 真实场景 + Instagram 感准买家秀混合</p>
+        
+      </div>
+      
+      <div class="mini-card">
+        <div class="mini-card-title"><span class="dot"></span>整体调性</div>
+        <div class="pill-row"><span class="pill dark">硬核强力</span><span class="pill ">驾驶神器</span></div>
+        <p>The King of Car Mounts，<strong class="hl">500K+ drivers</strong> 信任状驱动</p>
+        
+      </div>
+      
+      <div class="mini-card">
+        <div class="mini-card-title"><span class="dot"></span>拍摄方式</div>
+        <div class="pill-row"><span class="pill dark">渲染+实拍</span><span class="pill ">准买家秀拼贴</span></div>
+        <p>棚拍 + 场景实拍 + UGC 网格收尾</p>
+        
+      </div>
+      </div></div><div class="visual-block"><h2>三-1 · 卖点排序 · 三层递进</h2><div class="step-ladder">
+      <div class="step-card">
+        <div class="step-num">1</div>
+        <div class="step-body">
+          <div class="step-title">极强吸力 / 真空锁定</div>
+          <p>Extreme holding power · vacuum nano-tech，主打颠簸不掉</p>
+        </div>
+      </div>
+      
+      <div class="step-card">
+        <div class="step-num">2</div>
+        <div class="step-body">
+          <div class="step-title">磁吸便捷 / MagSafe</div>
+          <p>24 颗 N55 磁铁，秒上秒下、免夹</p>
+        </div>
+      </div>
+      
+      <div class="step-card">
+        <div class="step-num">3</div>
+        <div class="step-body">
+          <div class="step-title">任意表面 / 免胶</div>
+          <p>One Mount, Every Surface · No adhesives —— <mark class="hl-mark">正是过宽承诺的隐患源</mark></p>
+        </div>
+      </div>
+      </div></div><div class="visual-block"><h2>三-2 · 信息层级 · A+ 分层拆解</h2><div class="layer-stack">
+      <div class="layer-row" style="--layer-color:#19d3c5">
+        <div class="layer-pill">第一层</div>
+        <div class="layer-body">
+          <div class="layer-name">主体写真 / 视觉风格</div>
+          <p>Hero 产品特写 + &#x27;UPGRADED&#x27; 红徽章 + 真空吸盘与磁吸环结构</p>
+        </div>
+      </div>
+      
+      <div class="layer-row" style="--layer-color:#3b82f6">
+        <div class="layer-pill">第二层</div>
+        <div class="layer-body">
+          <div class="layer-name">信任状 / 多场景</div>
+          <p>500K drivers vs 山寨复刻对比表 + 多表面 / 多场景网格 + 四步安装指南</p>
+        </div>
+      </div>
+      
+      <div class="layer-row" style="--layer-color:#8b5cf6">
+        <div class="layer-pill">第三层</div>
+        <div class="layer-body">
+          <div class="layer-name">兼容 / 细节 / 收尾</div>
+          <p>非 MagSafe 磁环兼容 + 工程细节特写 + 豪车 lifestyle / &#x27;500K+ 客户&#x27; 准买家秀</p>
+        </div>
+      </div>
+      </div></div><div class="visual-block"><h2>四 · 用户视角 · 卖家话术 vs 消费者关注</h2><div class="two-col"><div class="two-col-card seller"><h3>卖家强化词（页面诉求）</h3><ul><li>&quot;Extreme holding power&quot; / &quot;EVERY SURFACE&quot;</li><li>&quot;nano-tech just works&quot; / &quot;No adhesives&quot;</li><li>&quot;500K+ drivers&quot; / &quot;<span class="num-rank">#1</span> driving buddy&quot;</li></ul></div><div class="two-col-card buyer"><h3>消费者真正在意（多未被回答）</h3><ul><li>我的仪表台材质（纹理 / 软包 / 磨砂）到底吸不吸得住？</li><li>用 2-3 周后吸力会不会衰减、sticky ring 会不会失效？</li><li><mark class="hl-mark">掉了会不会摔坏我的贵手机？</mark> —— 焦虑被放大而非化解</li></ul></div></div></div><div class="visual-block"><h2>三-3 · 关键词架构（SIF 流量词反查）</h2><div class="metric-grid"><div class="metric-card" style="--metric-color:#2563eb"><div class="metric-label">流量词总数</div><div class="metric-value">285</div></div><div class="metric-card" style="--metric-color:#2563eb"><div class="metric-label">自然词 / 广告词</div><div class="metric-value">210 / 102</div></div><div class="metric-card" style="--metric-color:#16a34a"><div class="metric-label">自然流量占比</div><div class="metric-value"><span class="num-pct">77.5%</span></div></div><div class="metric-card" style="--metric-color:#2563eb"><div class="metric-label">付费流量占比</div><div class="metric-value"><span class="num-pct">17.1%</span></div></div><div class="metric-card" style="--metric-color:#2563eb"><div class="metric-label">头部词周搜索量</div><div class="metric-value">52,606</div></div></div><style>.ka-table{width:100%;border-collapse:collapse;font-size:13px;margin-top:10px}.ka-table th{background:#f6f7f9;text-align:left;padding:8px 10px;font-weight:700;color:#475569}.ka-table td{padding:7px 10px;border-bottom:1px solid #eef0f3;vertical-align:top}.ka-table td.c{text-align:center}.ka-table td.r{text-align:right}.ka-table td.hl{font-weight:700;color:#2563eb}.ka-zh{color:#999;font-size:12px}.ka-tag{display:inline-block;background:#eef2f7;color:#475569;border-radius:6px;padding:1px 7px;margin:1px 4px 1px 0;font-size:11px}</style><div style="overflow-x:auto"><table class="ka-table"><thead><tr><th>流量词</th><th style="text-align:center">自然排名</th><th style="text-align:center">广告排名</th><th style="text-align:right">周搜索量</th><th style="text-align:right">流量占比</th><th>展示位 / 标记</th></tr></thead><tbody><tr><td><b>carmount</b><br><span class="ka-zh">车载支架</span></td><td class="c">#1</td><td class="c">#1</td><td class="r">4,247</td><td class="r hl">22.76%</td><td><span class="ka-tag">自然位</span><span class="ka-tag">SP广告</span><span class="ka-tag">推荐位</span><span class="ka-tag">AC推荐</span><span class="ka-tag">主词</span><span class="ka-tag">精准词</span></td></tr><tr><td><b>carmount 2.0 magnetic phone mount</b><br><span class="ka-zh">卡尔蒙特2.0磁性手机支架</span></td><td class="c">#1</td><td class="c">#1</td><td class="r">2,090</td><td class="r hl">10.53%</td><td><span class="ka-tag">自然位</span><span class="ka-tag">SP广告</span><span class="ka-tag">推荐位</span><span class="ka-tag">AC推荐</span><span class="ka-tag">主词</span><span class="ka-tag">长尾词</span></td></tr><tr><td><b>car mount</b><br><span class="ka-zh">汽车支架</span></td><td class="c">#3</td><td class="c">#2</td><td class="r">8,333</td><td class="r hl">8.65%</td><td><span class="ka-tag">自然位</span><span class="ka-tag">SP广告</span><span class="ka-tag">推荐位</span><span class="ka-tag">AC推荐</span><span class="ka-tag">主词</span><span class="ka-tag">精准词</span></td></tr><tr><td><b>car mount for iphone</b><br><span class="ka-zh">iphone汽车支架</span></td><td class="c">#12</td><td class="c">—</td><td class="r">15,742</td><td class="r hl">6.91%</td><td><span class="ka-tag">自然位</span><span class="ka-tag">主词</span><span class="ka-tag">精准词</span></td></tr><tr><td><b>phone mount for car</b><br><span class="ka-zh">车载手机支架</span></td><td class="c">#42</td><td class="c">—</td><td class="r">34,782</td><td class="r hl">6.5%</td><td><span class="ka-tag">自然位</span><span class="ka-tag">主词</span><span class="ka-tag">精准词</span></td></tr><tr><td><b>carmount phone mount</b><br><span class="ka-zh">卡尔蒙特手机支架</span></td><td class="c">#1</td><td class="c">#1</td><td class="r">1,126</td><td class="r hl">5.52%</td><td><span class="ka-tag">自然位</span><span class="ka-tag">SP广告</span><span class="ka-tag">推荐位</span><span class="ka-tag">AC推荐</span><span class="ka-tag">主词</span><span class="ka-tag">长尾词</span></td></tr><tr><td><b>clutch x car mount</b><br><span class="ka-zh">离合器x汽车支架</span></td><td class="c">#1</td><td class="c">#8</td><td class="r">924</td><td class="r hl">4.2%</td><td><span class="ka-tag">自然位</span><span class="ka-tag">SP广告</span><span class="ka-tag">推荐位</span><span class="ka-tag">AC推荐</span><span class="ka-tag">长尾词</span></td></tr><tr><td><b>hypermount phone mount</b><br><span class="ka-zh">hypermount手机支架</span></td><td class="c">#12</td><td class="c">—</td><td class="r">11,707</td><td class="r hl">3.42%</td><td><span class="ka-tag">自然位</span><span class="ka-tag">精准词</span></td></tr><tr><td><b>carmount clutch x</b><br><span class="ka-zh">车载离合器x</span></td><td class="c">#1</td><td class="c">#1</td><td class="r">499</td><td class="r hl">3.24%</td><td><span class="ka-tag">自然位</span><span class="ka-tag">SP广告</span><span class="ka-tag">推荐位</span><span class="ka-tag">AC推荐</span><span class="ka-tag">长尾词</span></td></tr><tr><td><b>phone mount</b><br><span class="ka-zh">手机支架</span></td><td class="c">#43</td><td class="c">—</td><td class="r">15,030</td><td class="r hl">2.32%</td><td><span class="ka-tag">自然位</span><span class="ka-tag">精准词</span></td></tr></tbody></table></div><p class="read">该 listing 流量以 <strong class="hl">自然驱动</strong> 为主（自然 <span class="num-pct">77.5%</span> / 付费 <span class="num-pct">17.1%</span>）。流量词表为周搜索量 Top 词，可定位本品应抢占的核心词与广告位空当。</p></div><div class="visual-block"><h2>三-4 · 流量入口结构（SIF 曝光来源）</h2><div style="display:flex;width:100%;height:26px;border-radius:8px;overflow:hidden;border:1px solid #eee"><div title="自然搜索 73.5%" style="width:73.51%;background:#2fae8f;height:100%"></div><div title="SP广告 15.3%" style="width:15.26%;background:#3b82c4;height:100%"></div><div title="品牌广告 0.9%" style="width:0.93%;background:#8b5cf6;height:100%"></div><div title="推荐位 10.3%" style="width:10.30%;background:#f0a539;height:100%"></div></div><div style="margin-top:10px"><span style="display:inline-flex;align-items:center;margin:2px 14px 2px 0;font-size:13px"><i style="width:11px;height:11px;border-radius:3px;background:#2fae8f;display:inline-block;margin-right:5px"></i>自然搜索<b style="margin-left:5px;color:#333">73.5%</b></span><span style="display:inline-flex;align-items:center;margin:2px 14px 2px 0;font-size:13px"><i style="width:11px;height:11px;border-radius:3px;background:#3b82c4;display:inline-block;margin-right:5px"></i>SP广告<b style="margin-left:5px;color:#333">15.3%</b></span><span style="display:inline-flex;align-items:center;margin:2px 14px 2px 0;font-size:13px"><i style="width:11px;height:11px;border-radius:3px;background:#8b5cf6;display:inline-block;margin-right:5px"></i>品牌广告<b style="margin-left:5px;color:#333">0.9%</b></span><span style="display:inline-flex;align-items:center;margin:2px 14px 2px 0;font-size:13px"><i style="width:11px;height:11px;border-radius:3px;background:#d6457f;display:inline-block;margin-right:5px"></i>视频广告<b style="margin-left:5px;color:#333">0.0%</b></span><span style="display:inline-flex;align-items:center;margin:2px 14px 2px 0;font-size:13px"><i style="width:11px;height:11px;border-radius:3px;background:#f0a539;display:inline-block;margin-right:5px"></i>推荐位<b style="margin-left:5px;color:#333">10.3%</b></span></div><div style="margin-top:10px"><span style="display:inline-block;background:#16a34a;color:#fff;border-radius:8px;padding:3px 10px;margin:2px 6px 2px 0;font-size:12px">新进词 + 65</span><span style="display:inline-block;background:#dc2626;color:#fff;border-radius:8px;padding:3px 10px;margin:2px 6px 2px 0;font-size:12px">退出词 - 546</span></div><p class="read">曝光来源以 <strong class="hl">自然搜索（口碑型，抗广告波动）</strong> 为主。</p></div><div class="visual-block"><h2>四-X · 适合谁 / 不适合谁 · 预期管理</h2><div class="best-for-grid">
+  <div class="bf-card best">
+    <div class="bf-head"><span class="bf-badge">✓ Best For</span><span class="bf-title">适合人群</span></div>
+    <ul><li class="bf-item"><div class="bf-label">光滑 / 玻璃 / 烤漆光面仪表台车主</div><div class="bf-hint">吸盘真空锁定的最佳工况</div></li><li class="bf-item"><div class="bf-label">iPhone 12–17 MagSafe 用户</div><div class="bf-hint">或愿意贴磁环的安卓用户</div></li><li class="bf-item"><div class="bf-label">颠簸路面 / 长途自驾 / 租车出行</div><div class="bf-hint">要免夹强力固定</div></li></ul>
+  </div>
+  
+  <div class="bf-card avoid">
+    <div class="bf-head"><span class="bf-badge">✗ Not For</span><span class="bf-title">应规避人群</span></div>
+    <ul><li class="bf-item"><div class="bf-label">纹理 / 软包 / 磨砂 / 橡胶仪表台车主</div><div class="bf-hint">吸盘根本吸不牢，1 星高发</div></li><li class="bf-item"><div class="bf-label">把&#x27;任意表面 / 贴墙&#x27;当真的用户</div><div class="bf-hint">页面承诺与体验落差大</div></li><li class="bf-item"><div class="bf-label">价格敏感者</div><div class="bf-hint">本组最高价 $39.99，山寨更便宜</div></li></ul>
+  </div>
+  </div><div class="bf-note">当前页面筛选：<mark class="hl-mark">未做</mark>——全页无&#x27;仅适合光滑面&#x27;前置提示，反而反复强化 EVERY SURFACE，主动把错配用户拉进来。</div></div><div class="visual-block"><h2>四-Y · 客户购买行为（5W2H）</h2><div class="w5h2-grid">
+      <div class="w5h2-card" style="--w-accent:#2563eb">
+        <span class="w5h2-key">Who</span>
+        <div class="w5h2-zh">谁在买</div>
+        <div class="w5h2-q">目标买家是谁？</div>
+        <div class="w5h2-finding">美国车主 / 司机（轿车/SUV/皮卡/高尔夫球车），<strong class="hl">MagSafe iPhone</strong> + 贴磁环安卓用户</div>
+        <div class="w5h2-ev">📎 评论 &#x27;my Subaru dashboard&#x27; / &#x27;golf cart&#x27; / &#x27;BMW X3&#x27;</div>
+      </div>
+      
+      <div class="w5h2-card" style="--w-accent:#0891b2">
+        <span class="w5h2-key">What</span>
+        <div class="w5h2-zh">买什么</div>
+        <div class="w5h2-q">买产品还是解决方案？</div>
+        <div class="w5h2-finding">买的是「开车时手机稳固、秒上秒下、视线内导航」的<strong class="hl">确定性</strong></div>
+        <div class="w5h2-ev">📎 好评 &#x27;works great&#x27;(21) / &#x27;strong&#x27;(24)</div>
+      </div>
+      
+      <div class="w5h2-card" style="--w-accent:#7c3aed">
+        <span class="w5h2-key">When</span>
+        <div class="w5h2-zh">何时买</div>
+        <div class="w5h2-q">购买时机？</div>
+        <div class="w5h2-finding">日常通勤 + 长途自驾 + 旅行租车的节点性需求</div>
+        <div class="w5h2-ev">📎 评论 &#x27;rental cars when traveling&#x27;</div>
+      </div>
+      
+      <div class="w5h2-card" style="--w-accent:#db2777">
+        <span class="w5h2-key">Where</span>
+        <div class="w5h2-zh">在哪用</div>
+        <div class="w5h2-q">使用场景？</div>
+        <div class="w5h2-finding">主战场车内仪表台 / 挡风玻璃；延伸宣称厨房 / 桌面 / 镜子</div>
+        <div class="w5h2-ev">📎 bullets + 套图多表面网格</div>
+      </div>
+      
+      <div class="w5h2-card" style="--w-accent:#dc2626">
+        <span class="w5h2-key">Why</span>
+        <div class="w5h2-zh">为何买</div>
+        <div class="w5h2-q">核心动机 / 痛点？</div>
+        <div class="w5h2-finding">想要「夹式支架的替代——免夹、磁吸便捷、颠簸不掉」</div>
+        <div class="w5h2-ev">📎 好评 &#x27;much better than clamp-style&#x27;；差评 &#x27;falls off on turns&#x27;</div>
+      </div>
+      
+      <div class="w5h2-card" style="--w-accent:#ea580c">
+        <span class="w5h2-key">How</span>
+        <div class="w5h2-zh">怎么决策</div>
+        <div class="w5h2-q">决策路径 / 顾虑？</div>
+        <div class="w5h2-finding">纠结自己车仪表台材质是否适配、要不要磁环、担心退货</div>
+        <div class="w5h2-ev">📎 差评 &#x27;NOT adhere to anything but glass&#x27;</div>
+      </div>
+      
+      <div class="w5h2-card" style="--w-accent:#16a34a">
+        <span class="w5h2-key">How much</span>
+        <div class="w5h2-zh">花多少</div>
+        <div class="w5h2-q">价格敏感度？</div>
+        <div class="w5h2-finding">$39.99 <strong class="hl">本组最高价</strong>，光滑面觉得值，错配用户骂 &#x27;waste of money&#x27;</div>
+        <div class="w5h2-ev">📎 &#x27;not worth&#x27;(7) / &#x27;pricey...can find similar for less&#x27;</div>
+      </div>
+      </div></div><div class="visual-block"><h2>四-Z · 客户画像</h2><div class="persona-grid">
+      <div class="persona-card">
+        <div class="persona-head">
+          <div class="persona-avatar">🚗</div>
+          <div>
+            <div class="persona-name">通勤司机 Mike</div>
+            <div class="persona-tags"><span class="persona-tag">30-50岁</span><span class="persona-tag">美国男性车主</span><span class="persona-tag">iPhone MagSafe</span><span class="persona-tag">中高价可接受</span></div>
+          </div>
+        </div>
+        <div class="persona-body"><div class="persona-row"><div class="persona-row-k">画像</div><div class="persona-row-v">每天开车通勤、偶尔长途，仪表台是光滑烤漆 / 玻璃面</div></div><div class="persona-row"><div class="persona-row-k">场景</div><div class="persona-row-v">上下班导航、长途自驾，随手把手机磁吸上去</div></div><div class="persona-row"><div class="persona-row-k">动机</div><div class="persona-row-v">颠簸路面不掉、免夹比夹式省事</div></div><div class="persona-row"><div class="persona-row-k">顾虑</div><div class="persona-row-v">自己车的仪表台到底算不算&#x27;光滑面&#x27;</div></div></div>
+        <blockquote class="persona-quote"><p>“Works great and I&#x27;m very pleased... very secure on my Subaru dashboard.”</p></blockquote>
+      </div>
+      
+      <div class="persona-card">
+        <div class="persona-head">
+          <div class="persona-avatar">🧳</div>
+          <div>
+            <div class="persona-name">多场景重度用户 Linda</div>
+            <div class="persona-tags"><span class="persona-tag">旅行/租车/居家多场景</span><span class="persona-tag">价格敏感度中</span></div>
+          </div>
+        </div>
+        <div class="persona-body"><div class="persona-row"><div class="persona-row-k">画像</div><div class="persona-row-v">被 &#x27;any surface / for car, home, travel&#x27; 打动，想一个支架走天下</div></div><div class="persona-row"><div class="persona-row-k">场景</div><div class="persona-row-v">租车出行、高尔夫球车、家里厨房 / 镜子临时贴</div></div><div class="persona-row"><div class="persona-row-k">动机</div><div class="persona-row-v">一只支架覆盖所有平面</div></div><div class="persona-row"><div class="persona-row-k">顾虑</div><div class="persona-row-v">在非玻璃 / 纹理面吸不住、几周后失效</div></div></div>
+        <blockquote class="persona-quote"><p>“this phone mount will NOT adhere to anything but glass, even though it is advertised as multi surface.”</p></blockquote>
+      </div>
+      </div></div><div class="visual-block"><h2>四-K · 客户卡诺模型（Kano）真实需求</h2><div class="kano-stack">
+      <div class="kano-group" style="--kano-color:#dc2626;--kano-bg:#fef2f2">
+        <div class="kano-group-head">
+          <div><span class="kano-cat">基本型需求</span> <span class="kano-cat-en">Must-be</span></div>
+          <div class="kano-desc">缺失即差评、做到也不加分（保命线）</div>
+        </div>
+        <ul class="kano-list"><li class="kano-item"><div class="kano-need">吸盘持续吸住、不在几周内失效、不掉手机</div><div class="kano-ev">📎 &#x27;吸不住/掉落&#x27; 37 条 avg 1.35 / low <span class="num-pct">91.9%</span>；&#x27;退货/浪费钱&#x27; 24 条 avg 1.46</div></li><li class="kano-item"><div class="kano-need">角度结构撑得住、颠簸时手机不旋转下垂</div><div class="kano-ev">📎 &#x27;撑不住角度&#x27; 5 条 avg 1.2；&#x27;phone will rotate after bumps&#x27;</div></li></ul>
+      </div>
+      
+      <div class="kano-group" style="--kano-color:#ea580c;--kano-bg:#fff7ed">
+        <div class="kano-group-head">
+          <div><span class="kano-cat">期望型需求</span> <span class="kano-cat-en">One-dimensional</span></div>
+          <div class="kano-desc">越好越满意、线性正相关（拉开差距）</div>
+        </div>
+        <ul class="kano-list"><li class="kano-item"><div class="kano-need">吸力越强、磁力越牢、适配仪表台材质越多越满意</div><div class="kano-ev">📎 好评 &#x27;strong suction&#x27;(12) / &#x27;holds firm&#x27; vs 差评 &#x27;weak&#x27; / &#x27;falls&#x27;</div></li></ul>
+      </div>
+      
+      <div class="kano-group" style="--kano-color:#16a34a;--kano-bg:#f0fdf4">
+        <div class="kano-group-head">
+          <div><span class="kano-cat">兴奋型需求</span> <span class="kano-cat-en">Attractive</span></div>
+          <div class="kano-desc">超出预期的惊喜、差异化爆点</div>
+        </div>
+        <ul class="kano-list"><li class="kano-item"><div class="kano-need">免夹磁吸秒上秒下、吸盘可水洗复用、360° 调节、随附磁环兼容非 MagSafe</div><div class="kano-ev">📎 好评惊喜 &#x27;snap on and go&#x27; / &#x27;wash and reuse&#x27;；&#x27;安装简便&#x27; 22 条 avg 4.73</div></li></ul>
+      </div>
+      
+      <div class="kano-group" style="--kano-color:#7c3aed;--kano-bg:#f5f3ff">
+        <div class="kano-group-head">
+          <div><span class="kano-cat">反向型需求</span> <span class="kano-cat-en">Reverse</span></div>
+          <div class="kano-desc">做了反而引发反感、需谨慎</div>
+        </div>
+        <ul class="kano-list"><li class="kano-item"><div class="kano-need">把&#x27;ANY surface / 任意表面&#x27;做成无条件核心承诺——纹理面用户买后吸不住，<mark class="hl-mark">做了反招 1 星</mark></div><div class="kano-ev">📎 3 星 &#x27;advertised as multi surface&#x27; 仍只能贴玻璃</div></li></ul>
+      </div>
+      </div></div><div class="visual-block"><h2>四-D · 产品开发注意点</h2><div class="dev-list">
+      <div class="dev-card">
+        <span class="dev-pri" style="--dev-color:#dc2626">P0</span>
+        <div>
+          <div class="dev-point">解决非玻璃 / 纹理仪表台吸附可靠性，并在页面诚实收口&#x27;仅光滑非多孔表面最佳&#x27;</div>
+          <div class="dev-rationale">&#x27;吸不住/掉落&#x27; 全样本 37 条 avg 1.35，是<mark class="hl-mark">差评第一来源</mark>（Kano 基本型<span class="verdict-bad">失守</span>）</div>
+          <div class="dev-cat">必须修复</div>
+        </div>
+      </div>
+      
+      <div class="dev-card">
+        <span class="dev-pri" style="--dev-color:#ea580c">P1</span>
+        <div>
+          <div class="dev-point">提升 sticky ring / 吸盘耐久（多名买家 2 周后失效）+ 磁力分级防颠簸旋转</div>
+          <div class="dev-rationale">&#x27;sticky stuff didn&#x27;t work after 2 weeks&#x27;；&#x27;phone rotates after bumps&#x27;（期望型拉分）</div>
+          <div class="dev-cat">持续改进</div>
+        </div>
+      </div>
+      
+      <div class="dev-card">
+        <span class="dev-pri" style="--dev-color:#2563eb">P2</span>
+        <div>
+          <div class="dev-point">随附不同仪表台材质转接底座 + 把&#x27;吸盘可水洗复用&#x27;做成显性主图卖点</div>
+          <div class="dev-rationale">好评惊喜 &#x27;wash and reuse&#x27;；差评 &#x27;no base adapter for uneven surfaces&#x27;（兴奋型爆点）</div>
+          <div class="dev-cat">创新爆点</div>
+        </div>
+      </div>
+      </div></div><div class="visual-block"><h2>五 · 品牌沉淀现状</h2><div class="metric-grid">
+      <div class="metric-card" style="--metric-color:#f59e0b">
+        <div class="metric-label">Logo 出现位置</div>
+        <div class="metric-value">3 次（Hero 徽章 / 包装盒 / 收尾模块）</div>
+        <div class="metric-hint">中段模块品牌字稀薄</div>
+      </div>
+      
+      <div class="metric-card" style="--metric-color:#f59e0b">
+        <div class="metric-label">视觉锤</div>
+        <div class="metric-value">青绿霓虹 + 真空吸盘剪影（部分建立）</div>
+        <div class="metric-hint"><mark class="hl-mark">换个品牌名也基本成立</mark></div>
+      </div>
+      
+      <div class="metric-card" style="--metric-color:#f59e0b">
+        <div class="metric-label">品牌识别度</div>
+        <div class="metric-value"><span class="verdict-warn">中等偏下</span></div>
+        <div class="metric-hint">CARMOUNT 多集中在包装与收尾</div>
+      </div>
+      
+      <div class="metric-card" style="--metric-color:#16a34a">
+        <div class="metric-label">色彩一致性</div>
+        <div class="metric-value">高（teal + 深色贯穿）</div>
+        
+      </div>
+      </div></div><div class="visual-block"><h2>六 · 评论情感解析 · 数据印证</h2><div class="rs-hist">
+        <div class="rs-hist-row">
+          <span class="rs-hist-label">5★</span>
+          <div class="rs-hist-bar"><span style="width:68.0%;background:#16a34a"></span></div>
+          <span class="rs-hist-pct">68%</span>
+        </div>
+        
+        <div class="rs-hist-row">
+          <span class="rs-hist-label">4★</span>
+          <div class="rs-hist-bar"><span style="width:11.0%;background:#65a30d"></span></div>
+          <span class="rs-hist-pct">11%</span>
+        </div>
+        
+        <div class="rs-hist-row">
+          <span class="rs-hist-label">3★</span>
+          <div class="rs-hist-bar"><span style="width:6.0%;background:#ca8a04"></span></div>
+          <span class="rs-hist-pct">6%</span>
+        </div>
+        
+        <div class="rs-hist-row">
+          <span class="rs-hist-label">2★</span>
+          <div class="rs-hist-bar"><span style="width:4.0%;background:#ea580c"></span></div>
+          <span class="rs-hist-pct">4%</span>
+        </div>
+        
+        <div class="rs-hist-row">
+          <span class="rs-hist-label">1★</span>
+          <div class="rs-hist-bar"><span style="width:11.0%;background:#dc2626"></span></div>
+          <span class="rs-hist-pct">11%</span>
+        </div>
+        </div><div class="rs-kw-wrap"><div class="rs-kw-title">✓ 好评高频词</div><div class="rs-kw-group pos"><span class="rs-kw pos">做工好/物有所值<span class="rs-kw-count">×36</span></span><span class="rs-kw pos">磁吸强/MagSafe<span class="rs-kw-count">×23</span></span><span class="rs-kw pos">安装简便/易用<span class="rs-kw-count">×22</span></span><span class="rs-kw pos">角度可调/便携<span class="rs-kw-count">×18</span></span><span class="rs-kw pos">吸力强/固定稳<span class="rs-kw-count">×12</span></span></div><div class="rs-kw-title">✗ 差评高频词</div><div class="rs-kw-group neg"><span class="rs-kw neg">吸不住/掉落<span class="rs-kw-count">×37</span></span><span class="rs-kw neg">退货/浪费钱<span class="rs-kw-count">×24</span></span><span class="rs-kw neg">易坏/断裂<span class="rs-kw-count">×6</span></span><span class="rs-kw neg">撑不住角度/松垮<span class="rs-kw-count">×5</span></span></div></div><div class="rs-voice-list"><blockquote class="rs-voice"><div class="rs-voice-stars">★★★<span class="rs-voice-dim">☆☆</span></div><p>this phone mount will NOT adhere to anything but glass, even though it is advertised as multi surface.</p><div class="rs-voice-meta">Color: Black</div></blockquote><blockquote class="rs-voice"><div class="rs-voice-stars">★<span class="rs-voice-dim">☆☆☆☆</span></div><p>The sticky rings on these are very weak and don&#x27;t stick to anything. Complete waste of money.</p><div class="rs-voice-meta">Color: Black</div></blockquote><blockquote class="rs-voice"><div class="rs-voice-stars">★★★★★<span class="rs-voice-dim"></span></div><p>Works great and I&#x27;m very pleased... very secure on my Subaru dashboard.</p><div class="rs-voice-meta">Color: Black</div></blockquote></div><div class="rs-gap-wrap"><div class="rs-gap-header">🆚 页面卖点 vs 真实评论 · 预期管理缝隙</div><table class="rs-gap-table"><thead><tr><th>页面是这么说的</th><th></th><th>买家实际反馈</th></tr></thead><tbody><tr><td class='rs-gap-page'>ONE MOUNT. EVERY SURFACE.</td><td class='rs-gap-arrow'>→</td><td class='rs-gap-review'><mark class="hl-mark">NOT adhere to anything but glass</mark>，宣称多表面实则只贴玻璃</td></tr><tr><td class='rs-gap-page'>Extreme holding power / nano-tech just works</td><td class='rs-gap-arrow'>→</td><td class='rs-gap-review'>用了 2 周后 sticky stuff 失效，total waste</td></tr><tr><td class='rs-gap-page'>No adhesives</td><td class='rs-gap-arrow'>→</td><td class='rs-gap-review'>其实重度依赖 sticky ring，且 ring 很弱</td></tr></tbody></table></div><div class="rs-summary">全局主口径 <span class="num-star">4.2 ★</span> / 628 评价（1-<span class="num-star">2★</span> 约 <span class="num-pct">15%</span>），口碑中上；抓取样本 246 条（含同系列 B0FJM3CVZJ 21 条）因星级配额偏置均分 3.36、低星 <span class="num-pct">35%</span>，<mark class="hl-mark">仅用于挖抱怨主题，不代表产品综合分</mark>。近 90 天样本均分回升至 3.74，口碑趋于改善。</div></div><div class="visual-block"><h2>七 · 关键评分（V2 六维 · 加权总分 3.1 / 5.0）</h2><div class="score-grid">
+      <div class="score-card">
+        <div class="score-head"><span>视觉一致性</span><span class="score-num"><span class="num-star">4.0 ★</span></span></div>
+        <div class="bar"><span style="width:80%"></span></div>
+        <p>近黑 + 青绿 + 白粗体贯穿套图与 A+，无 3+ 断裂色系，整体调子统一。</p>
+      </div>
+      
+      <div class="score-card">
+        <div class="score-head"><span>信息层级</span><span class="score-num"><span class="num-star">3.0 ★</span></span></div>
+        <div class="bar"><span style="width:60%"></span></div>
+        <p>顶层模块约 6-7 个有分段标题，但 &#x27;every surface&#x27; 主题重复 3 次，存在<strong class="hl">信息泥潭</strong>。</p>
+      </div>
+      
+      <div class="score-card">
+        <div class="score-head"><span>图文契合度</span><span class="score-num"><span class="num-star">3.5 ★</span></span></div>
+        <div class="bar"><span style="width:70%"></span></div>
+        <p>多数模块画面承接到位；但 &#x27;EVERY SURFACE / just works&#x27; 无诚实承接，<mark class="hl-mark">图说一套、体验另一套</mark>。</p>
+      </div>
+      
+      <div class="score-card">
+        <div class="score-head"><span>连贯叙事效率</span><span class="score-num"><span class="num-star">3.5 ★</span></span></div>
+        <div class="bar"><span style="width:70%"></span></div>
+        <p>问题→方案→证明→lifestyle 串得起故事，模块过渡自然。</p>
+      </div>
+      
+      <div class="score-card">
+        <div class="score-head"><span>品牌沉淀</span><span class="score-num"><span class="num-star">3.0 ★</span></span></div>
+        <div class="bar"><span style="width:60%"></span></div>
+        <p>CARMOUNT 仅 <strong class="hl">3 次出现</strong>（徽章/包装/收尾），中段靠青绿撑场，识别度<span class="verdict-warn">中等偏下</span>。</p>
+      </div>
+      
+      <div class="score-card">
+        <div class="score-head"><span>预期管理 / 用户筛选</span><span class="score-num"><span class="num-star">2.0 ★</span></span></div>
+        <div class="bar"><span style="width:40%"></span></div>
+        <p>全页无 Best For 前置筛选，卖点口号化，表面适配风险完全后置——<mark class="hl-mark">预期管理<span class="verdict-bad">失守</span></mark>，直接对应 1 星集中爆发。</p>
+      </div>
+      </div></div><div class="visual-block"><h2>八 · 行动结论 · 优势 / 失误 / 借鉴 / 规避</h2><div class="action-grid"><div class="action-card good"><h3>✓ 优势亮点</h3><ul><li>视觉系统统一：青绿霓虹 + 深色 + 白粗体，套图与 A+ 调性一致，专业度高于山寨</li><li>信任状打法成熟：500K+ drivers / 对比山寨表 / <span class="num-rank">#1</span> driving buddy，社会证明充分</li><li>核心爽点到位：磁吸秒上秒下、免夹、360° 可调、四步安装指南（好评 22 条印证易用）</li></ul></div><div class="action-card bad"><h3>✗ 不足问题</h3><ul><li><mark class="hl-mark">预期管理失误</mark>：&#x27;EVERY SURFACE / just works&#x27; 做成核心承诺却不提&#x27;仅光滑面最佳&#x27;，纹理面用户买后吸不住，1 星集中在&#x27;吸不住/掉落/浪费钱&#x27;（37+24 条）</li><li>表面适配风险后置：全页 0 处材质限制提示，&#x27;光滑面要求&#x27;埋没在用户实际体验里</li><li>高价缺价值锚定：$39.99 本组最高价，未用耐久/质保/实测说明&#x27;为何更贵&#x27;，错配用户直接归因 not worth</li><li>品牌字密度低：CARMOUNT 仅 3 次，中段全靠青绿撑场</li></ul></div><div class="action-card borrow"><h3>✓ 可借鉴点</h3><ul><li>借鉴信任状结构：复用 &#x27;500K+ drivers + 对比山寨表 + <span class="num-rank">#1</span> driving buddy&#x27; 三件套，强化第二屏信心建立</li><li>借鉴安装指令文案：套用 &#x27;PRESS DOWN &amp; TWIST TO LOCK&#x27; 四步图解 + 强动词，把&#x27;易安装&#x27;变成可视动作</li><li><mark class="hl-mark">（文案级）把过宽承诺改写为带前置筛选的诚实句式</mark>：主视觉副标从 &#x27;ONE MOUNT. EVERY SURFACE.&#x27; 改为 &#x27;Locks Onto Smooth Surfaces — Glass, Windshield &amp; Hard Dashboards&#x27;，配 Best For 4 条（① 光滑/玻璃/烤漆仪表台 ② iPhone 12–17 MagSafe / 磁环兼容安卓 ③ 颠簸/长途 ④ 免夹秒装党）+ 风险化解一行 &#x27;Textured dashboards? Use the included adapter ring for best grip.&#x27;</li></ul></div><div class="action-card avoid"><h3>✗ 规避方向</h3><ul><li>规避 &#x27;ANY surface / holds anywhere / just works&#x27; 无条件承诺——这是 1 星的直接导火索</li><li>规避强调 &#x27;No adhesives&#x27; 却重度依赖 sticky ring 的言行不一表述</li><li>规避把表面适配限制完全藏起来、逼用户买后才发现的&#x27;惊吓式&#x27;预期管理</li></ul></div></div></div></section>
+    <div class="meta-card">🕒 生成时间：2026-06-11 00:02:02</div>
+  </main>
+  
+    </div>
+  </div>
+  <script>
+function initGallery() {
+  const root = document.querySelector('.gallery-preview');
+  if (!root) return;
+  const main = root.querySelector('.gallery-main');
+  const thumbs = Array.from(root.querySelectorAll('.thumbs img'));
+  thumbs.forEach((t) => {
+    t.addEventListener('click', () => {
+      main.src = t.dataset.full;
+      thumbs.forEach((x) => x.classList.remove('active'));
+      t.classList.add('active');
+    });
+  });
+}
+
+function initAplusCarousels() {
+  const cards = Array.from(document.querySelectorAll('.aplus-card[data-slider="1"]'));
+  cards.forEach((card) => {
+    const slides = Array.from(card.querySelectorAll('.aplus-slide'));
+    const dots = Array.from(card.querySelectorAll('.aplus-dot'));
+    const prev = card.querySelector('.aplus-prev');
+    const next = card.querySelector('.aplus-next');
+    let idx = 0;
+    const apply = () => {
+      slides.forEach((s, i) => s.classList.toggle('active', i === idx));
+      dots.forEach((d, i) => d.classList.toggle('active', i === idx));
+    };
+    prev.addEventListener('click', () => {
+      idx = (idx - 1 + slides.length) % slides.length;
+      apply();
+    });
+    next.addEventListener('click', () => {
+      idx = (idx + 1) % slides.length;
+      apply();
+    });
+    dots.forEach((d, i) => d.addEventListener('click', () => {
+      idx = i;
+      apply();
+    }));
+    apply();
+  });
+}
+
+function initFloatingAmazonFab() {
+  const fabs = Array.from(document.querySelectorAll('.amazon-fab'));
+  const hero = document.querySelector('.hero');
+  if (!fabs.length) return;
+  if (!hero || !('IntersectionObserver' in window)) {
+    fabs.forEach((f) => f.classList.add('is-visible'));
+    return;
+  }
+  const obs = new IntersectionObserver(([entry]) => {
+    fabs.forEach((f) => f.classList.toggle('is-visible', !entry.isIntersecting));
+  }, { threshold: 0, rootMargin: '0px 0px -10px 0px' });
+  obs.observe(hero);
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  initGallery();
+  initAplusCarousels();
+  initFloatingAmazonFab();
+});
+</script>
+</body>
+</html>

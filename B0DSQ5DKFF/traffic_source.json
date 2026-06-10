@@ -1,0 +1,27 @@
+{
+  "asin": "B0DSQ5DKFF",
+  "composition": {
+    "nat": 0.7307,
+    "sp": 0.0021,
+    "sb": 0.0,
+    "sbv": 0.2666,
+    "rec": 0.0012
+  },
+  "organic_share": 0.7307,
+  "paid_share": 0.2687,
+  "counts": {
+    "total_kw": 1784,
+    "nf_count": 1118,
+    "sp_count": 19,
+    "sb_count": null,
+    "sbv_count": 1111,
+    "ac_count": 7
+  },
+  "period": {
+    "in": 443,
+    "out": 644,
+    "prev": 1985
+  },
+  "exposure_score": 78699.38609589974,
+  "exposure_score_prev": 98345.59890234012
+}

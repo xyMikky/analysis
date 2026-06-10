@@ -1,0 +1,246 @@
+{
+  "asin": "B0FB9BYGSJ",
+  "country": "US",
+  "returned": 100,
+  "top_kw_sv": 52606,
+  "top_keywords": [
+    {
+      "kw": "carmount",
+      "kw_zh": "车载支架",
+      "nat_rank": 1,
+      "ad_rank": 1,
+      "search_vol": 4247,
+      "traffic_share_pct": 22.76,
+      "positions": [
+        "自然位",
+        "SP广告",
+        "推荐位",
+        "AC推荐"
+      ],
+      "markers": [
+        "主词",
+        "精准词"
+      ]
+    },
+    {
+      "kw": "carmount 2.0 magnetic phone mount",
+      "kw_zh": "卡尔蒙特2.0磁性手机支架",
+      "nat_rank": 1,
+      "ad_rank": 1,
+      "search_vol": 2090,
+      "traffic_share_pct": 10.53,
+      "positions": [
+        "自然位",
+        "SP广告",
+        "推荐位",
+        "AC推荐"
+      ],
+      "markers": [
+        "主词",
+        "长尾词"
+      ]
+    },
+    {
+      "kw": "car mount",
+      "kw_zh": "汽车支架",
+      "nat_rank": 3,
+      "ad_rank": 2,
+      "search_vol": 8333,
+      "traffic_share_pct": 8.65,
+      "positions": [
+        "自然位",
+        "SP广告",
+        "推荐位",
+        "AC推荐"
+      ],
+      "markers": [
+        "主词",
+        "精准词"
+      ]
+    },
+    {
+      "kw": "car mount for iphone",
+      "kw_zh": "iphone汽车支架",
+      "nat_rank": 12,
+      "ad_rank": null,
+      "search_vol": 15742,
+      "traffic_share_pct": 6.91,
+      "positions": [
+        "自然位"
+      ],
+      "markers": [
+        "主词",
+        "精准词"
+      ]
+    },
+    {
+      "kw": "phone mount for car",
+      "kw_zh": "车载手机支架",
+      "nat_rank": 42,
+      "ad_rank": null,
+      "search_vol": 34782,
+      "traffic_share_pct": 6.5,
+      "positions": [
+        "自然位"
+      ],
+      "markers": [
+        "主词",
+        "精准词"
+      ]
+    },
+    {
+      "kw": "carmount phone mount",
+      "kw_zh": "卡尔蒙特手机支架",
+      "nat_rank": 1,
+      "ad_rank": 1,
+      "search_vol": 1126,
+      "traffic_share_pct": 5.52,
+      "positions": [
+        "自然位",
+        "SP广告",
+        "推荐位",
+        "AC推荐"
+      ],
+      "markers": [
+        "主词",
+        "长尾词"
+      ]
+    },
+    {
+      "kw": "clutch x car mount",
+      "kw_zh": "离合器x汽车支架",
+      "nat_rank": 1,
+      "ad_rank": 8,
+      "search_vol": 924,
+      "traffic_share_pct": 4.2,
+      "positions": [
+        "自然位",
+        "SP广告",
+        "推荐位",
+        "AC推荐"
+      ],
+      "markers": [
+        "长尾词"
+      ]
+    },
+    {
+      "kw": "hypermount phone mount",
+      "kw_zh": "hypermount手机支架",
+      "nat_rank": 12,
+      "ad_rank": null,
+      "search_vol": 11707,
+      "traffic_share_pct": 3.42,
+      "positions": [
+        "自然位"
+      ],
+      "markers": [
+        "精准词"
+      ]
+    },
+    {
+      "kw": "carmount clutch x",
+      "kw_zh": "车载离合器x",
+      "nat_rank": 1,
+      "ad_rank": 1,
+      "search_vol": 499,
+      "traffic_share_pct": 3.24,
+      "positions": [
+        "自然位",
+        "SP广告",
+        "推荐位",
+        "AC推荐"
+      ],
+      "markers": [
+        "长尾词"
+      ]
+    },
+    {
+      "kw": "phone mount",
+      "kw_zh": "手机支架",
+      "nat_rank": 43,
+      "ad_rank": null,
+      "search_vol": 15030,
+      "traffic_share_pct": 2.32,
+      "positions": [
+        "自然位"
+      ],
+      "markers": [
+        "精准词"
+      ]
+    },
+    {
+      "kw": "carmount magnetic phone mount",
+      "kw_zh": "卡尔蒙特磁性手机支架",
+      "nat_rank": 1,
+      "ad_rank": 1,
+      "search_vol": 499,
+      "traffic_share_pct": 2.16,
+      "positions": [
+        "自然位",
+        "SP广告",
+        "推荐位",
+        "AC推荐"
+      ],
+      "markers": [
+        "长尾词"
+      ]
+    },
+    {
+      "kw": "cell phone car mount",
+      "kw_zh": "手机车载支架",
+      "nat_rank": 40,
+      "ad_rank": null,
+      "search_vol": 25090,
+      "traffic_share_pct": 1.94,
+      "positions": [
+        "自然位"
+      ],
+      "markers": []
+    },
+    {
+      "kw": "statik phone mount",
+      "kw_zh": "静态电话支架",
+      "nat_rank": 21,
+      "ad_rank": null,
+      "search_vol": 7545,
+      "traffic_share_pct": 1.72,
+      "positions": [
+        "自然位"
+      ],
+      "markers": [
+        "长尾词"
+      ]
+    },
+    {
+      "kw": "car phone holder mount",
+      "kw_zh": "汽车手机支架",
+      "nat_rank": 39,
+      "ad_rank": null,
+      "search_vol": 17499,
+      "traffic_share_pct": 1.41,
+      "positions": [
+        "自然位"
+      ],
+      "markers": []
+    },
+    {
+      "kw": "suction phone mount",
+      "kw_zh": "吸盘手机支架",
+      "nat_rank": 33,
+      "ad_rank": null,
+      "search_vol": 5060,
+      "traffic_share_pct": 0.93,
+      "positions": [
+        "自然位"
+      ],
+      "markers": [
+        "长尾词"
+      ]
+    }
+  ],
+  "organic_share": 0.7749,
+  "paid_share": 0.1708,
+  "total_kw": 285,
+  "nf_count": 210,
+  "ad_count": 102.0
+}

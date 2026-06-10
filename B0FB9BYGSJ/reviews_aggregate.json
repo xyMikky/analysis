@@ -1,0 +1,601 @@
+{
+  "input": "E:\\智能体备份\\AI设计师助手（6.8）\\生成结果输出\\test\\B0FB9BYGSJ_reviews_US.json",
+  "scope": "all_variants",
+  "distinct_asin_count": 2,
+  "distinct_asin": {
+    "B0FB9BYGSJ": 225,
+    "B0FJM3CVZJ": 21
+  },
+  "raw_distinct_asin_count": 2,
+  "raw_distinct_asin": {
+    "B0FB9BYGSJ": 225,
+    "B0FJM3CVZJ": 21
+  },
+  "global": {
+    "available": true,
+    "rating": 4.2,
+    "rating_count": 628,
+    "histogram": [
+      {
+        "star": 5,
+        "percent": 68.0
+      },
+      {
+        "star": 4,
+        "percent": 11.0
+      },
+      {
+        "star": 3,
+        "percent": 6.0
+      },
+      {
+        "star": 2,
+        "percent": 4.0
+      },
+      {
+        "star": 1,
+        "percent": 11.0
+      }
+    ],
+    "avg": 4.2,
+    "avg_from_histogram": 4.21,
+    "low_star_ratio_percent": 15.0,
+    "source": "amazon_page_global_ratings"
+  },
+  "sample": {
+    "scope": "all_variants",
+    "total": 246,
+    "avg": 3.36,
+    "low_star_ratio_percent": 35.0,
+    "caveat": "样本均分/低星比受抓取星级配额影响（每星级上限 100 条，常按正/负配额抓取），会系统性放大低星占比，可能显著低于全局综合评分，仅用于挖掘抱怨主题。"
+  },
+  "total": 246,
+  "avg": 3.36,
+  "star_counts": {
+    "5": 100,
+    "4": 42,
+    "3": 18,
+    "2": 18,
+    "1": 68
+  },
+  "histogram": [
+    {
+      "star": 5,
+      "percent": 40.7
+    },
+    {
+      "star": 4,
+      "percent": 17.1
+    },
+    {
+      "star": 3,
+      "percent": 7.3
+    },
+    {
+      "star": 2,
+      "percent": 7.3
+    },
+    {
+      "star": 1,
+      "percent": 27.6
+    }
+  ],
+  "low_star_count": 86,
+  "low_star_ratio_percent": 35.0,
+  "theme_summary": {},
+  "positive_keywords": [
+    {
+      "text": "phone",
+      "count": 42
+    },
+    {
+      "text": "good",
+      "count": 34
+    },
+    {
+      "text": "easy",
+      "count": 28
+    },
+    {
+      "text": "mount",
+      "count": 28
+    },
+    {
+      "text": "great",
+      "count": 24
+    },
+    {
+      "text": "strong",
+      "count": 24
+    },
+    {
+      "text": "dash",
+      "count": 24
+    },
+    {
+      "text": "phone mount",
+      "count": 22
+    },
+    {
+      "text": "phone holder",
+      "count": 21
+    },
+    {
+      "text": "works great",
+      "count": 21
+    },
+    {
+      "text": "works",
+      "count": 20
+    },
+    {
+      "text": "car",
+      "count": 20
+    },
+    {
+      "text": "carmount",
+      "count": 18
+    },
+    {
+      "text": "suction",
+      "count": 18
+    },
+    {
+      "text": "dashboard",
+      "count": 17
+    },
+    {
+      "text": "surface",
+      "count": 17
+    },
+    {
+      "text": "car mount",
+      "count": 17
+    },
+    {
+      "text": "holds",
+      "count": 16
+    },
+    {
+      "text": "magnet",
+      "count": 16
+    },
+    {
+      "text": "magsafe",
+      "count": 16
+    }
+  ],
+  "critical_keywords": [
+    {
+      "text": "not stick",
+      "count": 36
+    },
+    {
+      "text": "phone",
+      "count": 25
+    },
+    {
+      "text": "mount",
+      "count": 20
+    },
+    {
+      "text": "not work",
+      "count": 19
+    },
+    {
+      "text": "surfaces",
+      "count": 16
+    },
+    {
+      "text": "dash",
+      "count": 15
+    },
+    {
+      "text": "surface",
+      "count": 15
+    },
+    {
+      "text": "magnet",
+      "count": 12
+    },
+    {
+      "text": "not hold",
+      "count": 11
+    },
+    {
+      "text": "car",
+      "count": 9
+    },
+    {
+      "text": "falls",
+      "count": 9
+    },
+    {
+      "text": "great",
+      "count": 8
+    },
+    {
+      "text": "sticky",
+      "count": 8
+    },
+    {
+      "text": "dashboard",
+      "count": 8
+    },
+    {
+      "text": "advertised",
+      "count": 8
+    },
+    {
+      "text": "suction",
+      "count": 7
+    },
+    {
+      "text": "not worth",
+      "count": 7
+    },
+    {
+      "text": "days",
+      "count": 7
+    },
+    {
+      "text": "fell",
+      "count": 7
+    },
+    {
+      "text": "screen",
+      "count": 7
+    }
+  ],
+  "word_cloud": [
+    {
+      "text": "phone",
+      "count": 42,
+      "sentiment": "pos",
+      "level": 3
+    },
+    {
+      "text": "not stick",
+      "count": 36,
+      "sentiment": "neg",
+      "level": 3
+    },
+    {
+      "text": "good",
+      "count": 34,
+      "sentiment": "pos",
+      "level": 3
+    },
+    {
+      "text": "easy",
+      "count": 28,
+      "sentiment": "pos",
+      "level": 3
+    },
+    {
+      "text": "mount",
+      "count": 28,
+      "sentiment": "pos",
+      "level": 3
+    },
+    {
+      "text": "phone",
+      "count": 25,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "great",
+      "count": 24,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "strong",
+      "count": 24,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "dash",
+      "count": 24,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "phone mount",
+      "count": 22,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "phone holder",
+      "count": 21,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "works great",
+      "count": 21,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "works",
+      "count": 20,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "car",
+      "count": 20,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "mount",
+      "count": 20,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "not work",
+      "count": 19,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "carmount",
+      "count": 18,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "suction",
+      "count": 18,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "dashboard",
+      "count": 17,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "surface",
+      "count": 17,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "car mount",
+      "count": 17,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "holds",
+      "count": 16,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "surfaces",
+      "count": 16,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "dash",
+      "count": 15,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "surface",
+      "count": 15,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "magnet",
+      "count": 12,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "not hold",
+      "count": 11,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "car",
+      "count": 9,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "falls",
+      "count": 9,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "great",
+      "count": 8,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "sticky",
+      "count": 8,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "dashboard",
+      "count": 8,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "advertised",
+      "count": 8,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "suction",
+      "count": 7,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "not worth",
+      "count": 7,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "days",
+      "count": 7,
+      "sentiment": "neg",
+      "level": 1
+    }
+  ],
+  "variant_breakdown": [
+    {
+      "label": "B0FB9BYGSJ",
+      "count": 225,
+      "avg": 3.28,
+      "low_star_pct": 37.3
+    },
+    {
+      "label": "B0FJM3CVZJ",
+      "count": 21,
+      "avg": 4.19,
+      "low_star_pct": 9.5
+    }
+  ],
+  "variation_breakdown": [
+    {
+      "label": "（未知）",
+      "count": 246,
+      "avg": 3.36,
+      "low_star_pct": 35.0
+    }
+  ],
+  "country_breakdown": [
+    {
+      "label": "us",
+      "count": 246,
+      "avg": 3.36,
+      "low_star_pct": 35.0
+    }
+  ],
+  "vp_breakdown": [
+    {
+      "label": "Verified Purchase",
+      "count": 212,
+      "avg": 3.36,
+      "low_star_pct": 35.8
+    },
+    {
+      "label": "非 VP",
+      "count": 34,
+      "avg": 3.35,
+      "low_star_pct": 29.4
+    }
+  ],
+  "trend": {
+    "window_days": 90,
+    "max_date": "2026-06-08",
+    "recent_label": "近 90 天",
+    "recent_count": 137,
+    "recent_avg": 3.74,
+    "recent_low_pct": 27.0,
+    "hist_label": "90 天前",
+    "hist_count": 109,
+    "hist_avg": 2.88,
+    "hist_low_pct": 45.0,
+    "delta_low_pct": -18.0,
+    "verdict": "近期低星比下降，口碑趋于改善"
+  },
+  "real_voice_candidates": [
+    {
+      "stars": 1,
+      "variation": "",
+      "asin": "B0FB9BYGSJ",
+      "text": "Magnet falling off unit with light usage. Took my phone off of it and noticed it’s wobbly so I checked it. Great sucktion cup. Poor glue to magnet on arm."
+    },
+    {
+      "stars": 1,
+      "variation": "",
+      "asin": "B0FJM3CVZJ",
+      "text": "It does not stick to anything for longer than 10 mins."
+    },
+    {
+      "stars": 1,
+      "variation": "",
+      "asin": "B0FB9BYGSJ",
+      "text": "Bought these a few months ago on a buy 2 get 1 free deal, either here or direct from carmount. These things don't really use suction as they rely heavily on the sticky ring. Well, suffice to say, the sticky rings on these are very weak and don't stick to anything. Complete waste of money.Went for a alternative and the REOKILY one i purchased has been going strong, even after several relocations of"
+    },
+    {
+      "stars": 2,
+      "variation": "",
+      "asin": "B0FB9BYGSJ",
+      "text": "I had high hopes for this product as it worked well for my husband's Tesla.  I have a new BMW X3 and the only place to fit this mount was on the far left side of the dashboard so I can actually reach it.  It worked fine for about 3 weeks and then one day I was taking a turn and the whole thing fell off the dash and it will not stick back on.  Not sure if it's the material of the dashboard or what."
+    },
+    {
+      "stars": 2,
+      "variation": "",
+      "asin": "B0FB9BYGSJ",
+      "text": "Loved the product for 2 weeks, then the sticky stuff didn’t work anymore.  So a total waste now.  I applied correctly too."
+    },
+    {
+      "stars": 2,
+      "variation": "",
+      "asin": "B0FJM3CVZJ",
+      "text": "You have to be VERY meticulous in making sure the sticky portion is clean and your surface is clean. Even then it falls a lot. I’ve had others where I never clean it and they still have not fallen. I honestly say go with a different brand. This thing is supposed to hold your very expensive phone. If it falls and breaks your phone that would be awful. I actually had it on a very clean glass surface"
+    },
+    {
+      "stars": 3,
+      "variation": "",
+      "asin": "B0FB9BYGSJ",
+      "text": "It is very important that you understand this phone mount will NOT adhere to anything but glass, even though it is advertised as multi surface.  Rating it 3 stars because it adheres well to glass, but I only purchased it for a dash mount, which it is unable to do"
+    },
+    {
+      "stars": 3,
+      "variation": "",
+      "asin": "B0FB9BYGSJ",
+      "text": "The mount works well and sticks - as advertized - however the magnet hold on the phone isn't great and the phone will rotate slightly after you hit bumps in the road."
+    },
+    {
+      "stars": 3,
+      "variation": "",
+      "asin": "B0FB9BYGSJ",
+      "text": "May work for some vehicles, but did not work for mine. I had a textured dash if you would, and it did not hold my phone very well it would fall over."
+    },
+    {
+      "stars": 5,
+      "variation": "",
+      "asin": "B0FB9BYGSJ",
+      "text": "we own other carmount brand phone holders always pleased. Purchased this style and it functions as it should. we'll made, sturdy and attaches itself yo any flat surface regardless of surface texture in my 2010 Ford Expedition. We wanted a 2nd phone holder for additional phones being used in vehicle for our joint road trips. This style from carmount is a great option. very pleased."
+    },
+    {
+      "stars": 5,
+      "variation": "",
+      "asin": "B0FB9BYGSJ",
+      "text": "Works great !! Will get another one !!"
+    },
+    {
+      "stars": 5,
+      "variation": "",
+      "asin": "B0FB9BYGSJ",
+      "text": "I was looking for a strong phone holder for the dash of my golf cart that could withstand turns and bumps without losing my phone.  This holder has the grip needed to hold my phone through golf cart trails and on the course.  While adjustable I wish it was a little taller when extended so that my phone charger wouldn’t bend when the phone is facing me.  I am able to overcome this by adjusting the "
+    }
+  ],
+  "note": "【双口径】global=全局综合评分（覆盖全部评论，产品真实口碑主口径）；顶层 total/avg/histogram/low_star_* 与 sample 块均为抓取样本口径。样本受星级配额抓取放大低星，样本均分**不等同于** Amazon 页面全局评分，撰写报告/评分时综合分一律取 global，样本仅用于挖抱怨主题与真实原话。scope=all_variants 时样本覆盖文件内全部 ASIN（同系列不同款式/颜色）；关键词/主题均为数据驱动，可泛化任意品类。"
+}

@@ -1,0 +1,1983 @@
+{
+  "asin": "",
+  "scope": "all_variants",
+  "overall": {
+    "count": 131,
+    "avg": 4.32,
+    "low_pct": 14.5,
+    "star_dist": {
+      "1": 16,
+      "2": 3,
+      "3": 4,
+      "4": 8,
+      "5": 100
+    }
+  },
+  "groups": [
+    {
+      "source": "keywords",
+      "polarity": "pos",
+      "label": "吸力强 / 固定稳",
+      "terms": [
+        "strong suction",
+        "holds firm",
+        "very sturdy",
+        "stays put",
+        "sticks well",
+        "rock solid",
+        "holds tight",
+        "sturdy"
+      ],
+      "count": 12,
+      "avg": 5.0,
+      "low_pct": 0.0,
+      "star_dist": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 12
+      },
+      "quotes": [
+        {
+          "stars": 5,
+          "date": "2026-05-22",
+          "snippet": "…s mount however is magic. Even on the hottest days it holds firm. I have zero complaints. Seriously buy it."
+        },
+        {
+          "stars": 5,
+          "date": "2026-04-17",
+          "snippet": "…ut issues. The suction cup stand seems strong and sturdy, but I prefer the AC Vent Clip Mount to keep the phone cool during hot weather. I used the AC Vent Clip Mount…"
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-31",
+          "snippet": "Rock solid cell phone car mount：I don't write many reviews. I have used Torras phone cases for years as I like a really,…"
+        },
+        {
+          "stars": 5,
+          "date": "2026-03-23",
+          "snippet": "Torras Car Magsafe mount is \"SAFE & STURDY\"：Extremely easy to mount. Can adjust horizontal or vertically. Comes with attachment magnetic ring if case do…"
+        },
+        {
+          "stars": 5,
+          "date": "2026-03-10",
+          "snippet": "Super Sturdy：So far, this device feels very sturdy. The magnet is super strong! It holds my S24 ultra with zero issues. I have it mounted to my windshield and i…"
+        }
+      ],
+      "reviews": [
+        {
+          "stars": 5,
+          "date": "2026-01-23",
+          "vp": true,
+          "title": "Excellent staying power!",
+          "body": "Works as advertised. Sticks well to the dashboard and to the phone."
+        },
+        {
+          "stars": 5,
+          "date": "2026-01-27",
+          "vp": true,
+          "title": "TORRAS phone mount for F150",
+          "body": "Easy to follow assembly and installation instructions.  Sticks well to F150 dash. Samsumg S24 without case holds securely to the mount."
+        },
+        {
+          "stars": 5,
+          "date": "2026-02-22",
+          "vp": true,
+          "title": "Strong suction",
+          "body": "Excellent strong and secure"
+        },
+        {
+          "stars": 5,
+          "date": "2026-03-10",
+          "vp": true,
+          "title": "Super Sturdy",
+          "body": "So far, this device feels very sturdy. The magnet is super strong! It holds my S24 ultra with zero issues. I have it mounted to my windshield and it's on there pretty strong!"
+        },
+        {
+          "stars": 5,
+          "date": "2026-03-23",
+          "vp": true,
+          "title": "Torras Car Magsafe mount is \"SAFE & STURDY\"",
+          "body": "Extremely easy to mount.  Can adjust horizontal or vertically.  Comes with attachment magnetic ring if case doesn't have one.  So far it has been awesome!  No complaints whatsoever."
+        },
+        {
+          "stars": 5,
+          "date": "2026-03-24",
+          "vp": true,
+          "title": "Great product!",
+          "body": "Great product very sturdy definitely a great purchase."
+        },
+        {
+          "stars": 5,
+          "date": "2026-04-04",
+          "vp": true,
+          "title": "Simple and sturdy",
+          "body": "This is the best!!! So easy to use."
+        },
+        {
+          "stars": 5,
+          "date": "2026-04-06",
+          "vp": true,
+          "title": "Very Nice!",
+          "body": "great quality…. sturdy, strong magnets and sucction. Holds my phone in place, even with a heavyduty case."
+        },
+        {
+          "stars": 5,
+          "date": "2026-04-17",
+          "vp": false,
+          "title": "Strong magnet for heavy phones",
+          "body": "I love this Magnetic Phone Mount for iPhones, and it holds my phone without issues. The suction cup stand seems strong and sturdy, but I prefer the AC Vent Clip Mount to keep the phone cool during hot weather. I used the AC Vent Clip Mount from my previous Torras Phone Mount which was compatible."
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-22",
+          "vp": true,
+          "title": "It’s so good",
+          "body": "10/10. I was skeptical because of course all car mounts that go on the windshield swear that the heat won’t hurt them but then what happens? It gets hot, you open your door and what do you find? Your mount fell and now there’s sticky stuff you’ll never get rid of. This mount however is magic. Even on the hottest days it holds firm. I have zero complaints. Seriously buy it."
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-30",
+          "vp": true,
+          "title": "Strong bond and sturdy with bumpy roads!",
+          "body": "Proved very strong with Torras magnetic case."
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-31",
+          "vp": true,
+          "title": "Rock solid cell phone car mount",
+          "body": "I don't write many reviews. I have used Torras phone cases for years as I like a really, thin grippy case and they have been great. This cell phone holder is rock solid. Very good construction - it seems like it will last for years. Very happy with my purchase."
+        }
+      ]
+    },
+    {
+      "source": "keywords",
+      "polarity": "pos",
+      "label": "磁吸强 / MagSafe",
+      "terms": [
+        "strong magnet",
+        "magsafe",
+        "magnetic hold",
+        "strong hold",
+        "holds my phone",
+        "powerful magnet"
+      ],
+      "count": 19,
+      "avg": 4.89,
+      "low_pct": 0.0,
+      "star_dist": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 2,
+        "5": 17
+      },
+      "quotes": [
+        {
+          "stars": 5,
+          "date": "2026-03-25",
+          "snippet": "…ily routine. The installation was a breeze, and it holds my phone securely in place, even on bumpy roads. The adjustable angles make it easy to find the perfect viewing posit…"
+        },
+        {
+          "stars": 5,
+          "date": "2026-04-28",
+          "snippet": "…ball-joint connector is a so awesome.：Most vacuum MagSafe mounts are surprisingly rigid, but this one stands out because of its integrated ball-joint connector. Unlike…"
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-27",
+          "snippet": "Incredibly strong magnet—works perfectly for both iPhone and Android!：This mount is fantastic! I use it directly with my bare iPhone (…"
+        },
+        {
+          "stars": 5,
+          "date": "2026-04-17",
+          "snippet": "Strong magnet for heavy phones：I love this Magnetic Phone Mount for iPhones, and it holds my phone without issues. The suct…"
+        },
+        {
+          "stars": 5,
+          "date": "2026-02-06",
+          "snippet": "Very strong hold.：This device works great! I have the iphone pro which is heavier and it holds without issues. Recommended eve…"
+        }
+      ],
+      "reviews": [
+        {
+          "stars": 4,
+          "date": "2026-02-02",
+          "vp": true,
+          "title": "Magnetic magsafe car mount",
+          "body": "Magnetic magsafe car mount at first I didn't like it but I had to position it on my windshield in a way that works I wanted it on the dash but the way my dashboard is it wasn't ideal"
+        },
+        {
+          "stars": 4,
+          "date": "2026-03-23",
+          "vp": true,
+          "title": "Great Mount",
+          "body": "Great MagSafe mount, only flaw was the suction holding the unit to the car did not have as strong hold as hoped"
+        },
+        {
+          "stars": 5,
+          "date": "2026-02-03",
+          "vp": true,
+          "title": "GREAT car mount",
+          "body": "Great product, good strong magnet. Very good quality in materials,"
+        },
+        {
+          "stars": 5,
+          "date": "2026-02-06",
+          "vp": true,
+          "title": "Very strong hold.",
+          "body": "This device works great! I have the iphone pro which is heavier and it holds without issues. Recommended even on bumpy roads. The suction cup is strong on flat smooth services, and the magnetic part id also very strong."
+        },
+        {
+          "stars": 5,
+          "date": "2026-02-11",
+          "vp": true,
+          "title": "Very reliable with strong and consistent hold",
+          "body": "Very easy to install and with a strong hold."
+        },
+        {
+          "stars": 5,
+          "date": "2026-02-26",
+          "vp": true,
+          "title": "Best MagSafe car mount",
+          "body": "I have always been a torras products buyer. This has been a great buy as always, great stability strong magnet I will recommend it to everyone. Many position options without blocking air ventsBravo Torras!"
+        },
+        {
+          "stars": 5,
+          "date": "2026-03-23",
+          "vp": true,
+          "title": "Torras Car Magsafe mount is \"SAFE & STURDY\"",
+          "body": "Extremely easy to mount.  Can adjust horizontal or vertically.  Comes with attachment magnetic ring if case doesn't have one.  So far it has been awesome!  No complaints whatsoever."
+        },
+        {
+          "stars": 5,
+          "date": "2026-03-25",
+          "vp": false,
+          "title": "Family Guy",
+          "body": "Absolutely love the Torras Care Mount! It's been a game-changer for my daily routine. The installation was a breeze, and it holds my phone securely in place, even on bumpy roads. The adjustable angles make it easy to find the perfect viewing position, whether I’m using GPS or taking hands-free calls.The sleek design blends seamlessly with my car's interior, and it's made from high-quality materials that feel durable and reliable. I also appreciate how easy it is to remove and reposition if needed.Overall, I highly recommend the Torras Care Mount for anyone looking for a reliable and stylish phone mount. It’s truly enhanced my driving experience!"
+        },
+        {
+          "stars": 5,
+          "date": "2026-04-06",
+          "vp": true,
+          "title": "Very Nice!",
+          "body": "great quality…. sturdy, strong magnets and sucction. Holds my phone in place, even with a heavyduty case."
+        },
+        {
+          "stars": 5,
+          "date": "2026-04-09",
+          "vp": true,
+          "title": "Love this",
+          "body": "Love this product holds my phone well. I have no fear it’ll fall and the magnets include in packaging go my case that doesn’t have one is awsome"
+        },
+        {
+          "stars": 5,
+          "date": "2026-04-17",
+          "vp": false,
+          "title": "Strong magnet for heavy phones",
+          "body": "I love this Magnetic Phone Mount for iPhones, and it holds my phone without issues. The suction cup stand seems strong and sturdy, but I prefer the AC Vent Clip Mount to keep the phone cool during hot weather. I used the AC Vent Clip Mount from my previous Torras Phone Mount which was compatible."
+        },
+        {
+          "stars": 5,
+          "date": "2026-04-21",
+          "vp": true,
+          "title": "Holds phone securely.",
+          "body": "Car mount really has strong hold. So easy to install. Just make sure you get the magnetic phone case from same brand for it to work securely."
+        },
+        {
+          "stars": 5,
+          "date": "2026-04-28",
+          "vp": true,
+          "title": "Integrated ball-joint connector is a so awesome.",
+          "body": "Most vacuum MagSafe mounts are surprisingly rigid, but this one stands out because of its integrated ball-joint connector. Unlike other mounts that either only spin in place or require you to reposition the entire base just to change the viewing angle, this design allows for a few degrees of tilt in any direction. You can fine-tune your phone's position effortlessly without having to break the vacuum seal or move the base at all."
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-18",
+          "vp": true,
+          "title": "good holder",
+          "body": "very good and strong holderI love it"
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-21",
+          "vp": true,
+          "title": "Best Magsafe Car Mount that doesn't break the bank",
+          "body": "Best Magsafe Car Mount that doesn't break the bank"
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-22",
+          "vp": true,
+          "title": "Best one of them all",
+          "body": "This is a very strong magnet phone holder."
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-24",
+          "vp": true,
+          "title": "Torres vacuum MagSafe holder.",
+          "body": "This is a great design for flat surfaces works as intended.  Would definitely recommend. A++++++ rating! Would buy again."
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-27",
+          "vp": true,
+          "title": "Incredibly strong magnet—works perfectly for both iPhone and Android!",
+          "body": "This mount is fantastic! I use it directly with my bare iPhone (no case), and my husband uses it with his Android phone inside a case, and it works flawlessly for both of us. The magnet is incredibly strong and holds both phones securely with zero slipping or issues. It is super easy to use, well-made, and exactly what we were looking for. Highly recommend!"
+        },
+        {
+          "stars": 5,
+          "date": "2026-06-06",
+          "vp": true,
+          "title": "Great choice",
+          "body": "excellent so far, very strong magnet holds position extremely well"
+        }
+      ]
+    },
+    {
+      "source": "keywords",
+      "polarity": "pos",
+      "label": "安装简便 / 易用",
+      "terms": [
+        "easy to install",
+        "easy to use",
+        "easy install",
+        "simple to use",
+        "easy to adjust",
+        "quick"
+      ],
+      "count": 8,
+      "avg": 5.0,
+      "low_pct": 0.0,
+      "star_dist": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 8
+      },
+      "quotes": [
+        {
+          "stars": 5,
+          "date": "2026-05-27",
+          "snippet": "…ecurely with zero slipping or issues. It is super easy to use, well-made, and exactly what we were looking for. Highly recommend!"
+        },
+        {
+          "stars": 5,
+          "date": "2026-03-24",
+          "snippet": "…：This charger works with all types of cars. It is easy to use and fits very comfortably in the vehicle; phones attach securely to it. I personally find it very user-friend…"
+        },
+        {
+          "stars": 5,
+          "date": "2026-04-21",
+          "snippet": "…ne securely.：Car mount really has strong hold. So easy to install. Just make sure you get the magnetic phone case from same brand for it to work securely."
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-11",
+          "snippet": "…ality：Great design magnet strength is very strong easy to install on your dash great price."
+        },
+        {
+          "stars": 5,
+          "date": "2026-02-11",
+          "snippet": "…ery reliable with strong and consistent hold：Very easy to install and with a strong hold."
+        }
+      ],
+      "reviews": [
+        {
+          "stars": 5,
+          "date": "2026-01-23",
+          "vp": true,
+          "title": "Quick tool",
+          "body": "Quick and useful we love it"
+        },
+        {
+          "stars": 5,
+          "date": "2026-02-11",
+          "vp": true,
+          "title": "Very reliable with strong and consistent hold",
+          "body": "Very easy to install and with a strong hold."
+        },
+        {
+          "stars": 5,
+          "date": "2026-03-24",
+          "vp": true,
+          "title": "Soporte para iPhone",
+          "body": "This charger works with all types of cars. It is easy to use and fits very comfortably in the vehicle; phones attach securely to it. I personally find it very user-friendly, and you can even mount it in other locations. I highly recommend it."
+        },
+        {
+          "stars": 5,
+          "date": "2026-04-04",
+          "vp": true,
+          "title": "Simple and sturdy",
+          "body": "This is the best!!! So easy to use."
+        },
+        {
+          "stars": 5,
+          "date": "2026-04-21",
+          "vp": true,
+          "title": "Holds phone securely.",
+          "body": "Car mount really has strong hold. So easy to install. Just make sure you get the magnetic phone case from same brand for it to work securely."
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-02",
+          "vp": true,
+          "title": "Cellphone mount",
+          "body": "Awesoe mount! Doesn’t move and easy to use"
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-11",
+          "vp": true,
+          "title": "Great quality",
+          "body": "Great design magnet strength is very strong easy to install on your  dash great price."
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-27",
+          "vp": true,
+          "title": "Incredibly strong magnet—works perfectly for both iPhone and Android!",
+          "body": "This mount is fantastic! I use it directly with my bare iPhone (no case), and my husband uses it with his Android phone inside a case, and it works flawlessly for both of us. The magnet is incredibly strong and holds both phones securely with zero slipping or issues. It is super easy to use, well-made, and exactly what we were looking for. Highly recommend!"
+        }
+      ]
+    },
+    {
+      "source": "keywords",
+      "polarity": "pos",
+      "label": "角度可调 / 便携",
+      "terms": [
+        "adjustable",
+        "360",
+        "rotate",
+        "compact",
+        "folds",
+        "portable",
+        "versatile"
+      ],
+      "count": 2,
+      "avg": 4.5,
+      "low_pct": 0.0,
+      "star_dist": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 1,
+        "5": 1
+      },
+      "quotes": [
+        {
+          "stars": 5,
+          "date": "2026-03-25",
+          "snippet": "…phone securely in place, even on bumpy roads. The adjustable angles make it easy to find the perfect viewing position, whether I’m using GPS or taking hands-free calls.T…"
+        },
+        {
+          "stars": 4,
+          "date": "2026-01-28",
+          "snippet": "…neración mejoren el diseño para que pueda hacerse compacto y poder guardarlo en cualquier lado, en vez de que haya que desarmarlo. Con eso creo que sería perfecta."
+        }
+      ],
+      "reviews": [
+        {
+          "stars": 4,
+          "date": "2026-01-28",
+          "vp": true,
+          "title": "Muy buena. La recomiendo",
+          "body": "Me gusta mucho, es fácil de instalar y usar, sus imanes son muy fuertes.Me gustaría que en una posible futura generación mejoren el diseño para que pueda hacerse compacto y poder guardarlo en cualquier lado, en vez de que haya que desarmarlo. Con eso creo que sería perfecta."
+        },
+        {
+          "stars": 5,
+          "date": "2026-03-25",
+          "vp": false,
+          "title": "Family Guy",
+          "body": "Absolutely love the Torras Care Mount! It's been a game-changer for my daily routine. The installation was a breeze, and it holds my phone securely in place, even on bumpy roads. The adjustable angles make it easy to find the perfect viewing position, whether I’m using GPS or taking hands-free calls.The sleek design blends seamlessly with my car's interior, and it's made from high-quality materials that feel durable and reliable. I also appreciate how easy it is to remove and reposition if needed.Overall, I highly recommend the Torras Care Mount for anyone looking for a reliable and stylish phone mount. It’s truly enhanced my driving experience!"
+        }
+      ]
+    },
+    {
+      "source": "keywords",
+      "polarity": "pos",
+      "label": "做工好 / 物有所值",
+      "terms": [
+        "well made",
+        "good quality",
+        "worth it",
+        "worth the money",
+        "great value",
+        "love it",
+        "works great",
+        "high quality"
+      ],
+      "count": 14,
+      "avg": 5.0,
+      "low_pct": 0.0,
+      "star_dist": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 14
+      },
+      "quotes": [
+        {
+          "stars": 5,
+          "date": "2026-04-03",
+          "snippet": "…ost never leave a review. Very easy to set up and great value for the money. It would adhere to your dashboard even without the vacuum function. You're welcome!"
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-21",
+          "snippet": "…bumps, that thing sticks and swear to never fail😀👍 love it.I recommend it"
+        },
+        {
+          "stars": 5,
+          "date": "2026-02-06",
+          "snippet": "Very strong hold.：This device works great! I have the iphone pro which is heavier and it holds without issues. Recommended even on bumpy roads. The suc…"
+        },
+        {
+          "stars": 5,
+          "date": "2026-04-19",
+          "snippet": "…I love its function because it's good and made with good quality, very nice."
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-25",
+          "snippet": "…roduct!：I am an uber driver that uses this and it works great even on 2026 gmc yukon xl textured dash."
+        }
+      ],
+      "reviews": [
+        {
+          "stars": 5,
+          "date": "2026-01-12",
+          "vp": true,
+          "title": "Fast shipping",
+          "body": "love it very much!"
+        },
+        {
+          "stars": 5,
+          "date": "2026-01-23",
+          "vp": true,
+          "title": "Quick tool",
+          "body": "Quick and useful we love it"
+        },
+        {
+          "stars": 5,
+          "date": "2026-02-03",
+          "vp": true,
+          "title": "GREAT car mount",
+          "body": "Great product, good strong magnet. Very good quality in materials,"
+        },
+        {
+          "stars": 5,
+          "date": "2026-02-06",
+          "vp": true,
+          "title": "Very strong hold.",
+          "body": "This device works great! I have the iphone pro which is heavier and it holds without issues. Recommended even on bumpy roads. The suction cup is strong on flat smooth services, and the magnetic part id also very strong."
+        },
+        {
+          "stars": 5,
+          "date": "2026-02-16",
+          "vp": true,
+          "title": "Good suction",
+          "body": "Very good qualityGood suction"
+        },
+        {
+          "stars": 5,
+          "date": "2026-02-27",
+          "vp": true,
+          "title": "Good product",
+          "body": "Love it!"
+        },
+        {
+          "stars": 5,
+          "date": "2026-03-03",
+          "vp": true,
+          "title": "Great product",
+          "body": "Best product ever. I always buy Torra products. Good quality and durable."
+        },
+        {
+          "stars": 5,
+          "date": "2026-04-03",
+          "vp": true,
+          "title": "The BEST Vacuum Mobile Phone Mount PERIOD!",
+          "body": "BUY THIS ONE and DO NOT waste your time with other look-alike or work-alike products that seem to be similar to this one! Have purchased and compared with other options, and this is the ONLY one you should consider. Works perfectly in every way and even adheres perfectly on a vinyl dashboard that is not perfectly flat. Love this product in every way - and I almost never leave a review. Very easy to set up and great value for the money. It would adhere to your dashboard even without the vacuum function. You're welcome!"
+        },
+        {
+          "stars": 5,
+          "date": "2026-04-19",
+          "vp": true,
+          "title": "TORRAS",
+          "body": "Very satisfied with this product, it's very durable and I love its function because it's good and made with good quality, very nice."
+        },
+        {
+          "stars": 5,
+          "date": "2026-04-24",
+          "vp": true,
+          "title": "Worth it",
+          "body": "Works as described"
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-18",
+          "vp": true,
+          "title": "good holder",
+          "body": "very good and strong holderI love it"
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-21",
+          "vp": true,
+          "title": "Excellent product",
+          "body": "Excellent product, been a month since I’ve got this and mounted it on the dashboard. It never goes off, as a truck driver I drive a lot and experience a lot of strong shaking and bumps,  that thing sticks and swear to never fail😀👍  love it.I recommend it"
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-25",
+          "vp": true,
+          "title": "Great product!",
+          "body": "I am an uber driver that uses this and it works great even on 2026 gmc yukon xl textured dash."
+        },
+        {
+          "stars": 5,
+          "date": "2026-06-03",
+          "vp": true,
+          "title": "Good quality",
+          "body": "Nice quality"
+        }
+      ]
+    },
+    {
+      "source": "keywords",
+      "polarity": "neg",
+      "label": "吸不住 / 掉落",
+      "terms": [
+        "wont stick",
+        "doesnt stick",
+        "fell off",
+        "falls off",
+        "came off",
+        "not stick",
+        "wont hold",
+        "keeps falling"
+      ],
+      "count": 4,
+      "avg": 1.25,
+      "low_pct": 100.0,
+      "star_dist": {
+        "1": 3,
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "quotes": [
+        {
+          "stars": 2,
+          "date": "2026-03-17",
+          "snippet": "…Torras. First time buying a car mount. It simply won't stick to the surface of my dashboard. Suction is bad. I can tell the magnet is strong so I hope I just bought a du…"
+        },
+        {
+          "stars": 1,
+          "date": "2026-04-06",
+          "snippet": "…roke into pieces when removing it from window and doesn’t stick to anything but glass… junk product"
+        },
+        {
+          "stars": 1,
+          "date": "2026-06-03",
+          "snippet": "Non stick：They dont work. They won't stick to anything. I would like my money back."
+        },
+        {
+          "stars": 1,
+          "date": "2026-04-29",
+          "snippet": "Not good：It keeps falling … I probably going to return it"
+        }
+      ],
+      "reviews": [
+        {
+          "stars": 1,
+          "date": "2026-04-06",
+          "vp": true,
+          "title": "Junk",
+          "body": "Broke into pieces when removing it from window and doesn’t stick to anything but glass… junk product"
+        },
+        {
+          "stars": 1,
+          "date": "2026-04-29",
+          "vp": true,
+          "title": "Not good",
+          "body": "It keeps falling … I probably going to return it"
+        },
+        {
+          "stars": 1,
+          "date": "2026-06-03",
+          "vp": true,
+          "title": "Non stick",
+          "body": "They dont work. They won't stick to anything.  I would like my money back."
+        },
+        {
+          "stars": 2,
+          "date": "2026-03-17",
+          "vp": true,
+          "title": "Great magnet but zero suction",
+          "body": "Always purchase Torras. First time buying a car mount. It simply won't stick to the surface of my dashboard. Suction is bad. I can tell the magnet is strong so I hope I just bought a dud."
+        }
+      ]
+    },
+    {
+      "source": "keywords",
+      "polarity": "neg",
+      "label": "高温融化",
+      "terms": [
+        "melt",
+        "melted",
+        "melting"
+      ],
+      "count": 0,
+      "avg": 0,
+      "low_pct": 0,
+      "star_dist": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "quotes": [],
+      "reviews": []
+    },
+    {
+      "source": "keywords",
+      "polarity": "neg",
+      "label": "磁力弱 / 滑落",
+      "terms": [
+        "weak magnet",
+        "not strong enough",
+        "slides down",
+        "slips",
+        "droops",
+        "sags",
+        "falls while driving"
+      ],
+      "count": 1,
+      "avg": 1.0,
+      "low_pct": 100.0,
+      "star_dist": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "quotes": [
+        {
+          "stars": 1,
+          "date": "2025-12-23",
+          "snippet": "…use reveals its flaws. The magnetic connection is not strong enough to keep the phone firmly in place while driving. The phone often slides or rotates slightly, especially when…"
+        }
+      ],
+      "reviews": [
+        {
+          "stars": 1,
+          "date": "2025-12-23",
+          "vp": true,
+          "title": "Phone Slips While Driving",
+          "body": "he mount looks decent at first, but real-world use reveals its flaws. The magnetic connection is not strong enough to keep the phone firmly in place while driving. The phone often slides or rotates slightly, especially when making turns or braking. This makes it inconvenient and unsafe to use while driving. I expected much better stability from a magnetic mount."
+        }
+      ]
+    },
+    {
+      "source": "keywords",
+      "polarity": "neg",
+      "label": "松动 / 撑不住角度",
+      "terms": [
+        "wont stay",
+        "loose",
+        "wobbly",
+        "tilts down",
+        "wont hold position",
+        "keeps moving"
+      ],
+      "count": 2,
+      "avg": 1.5,
+      "low_pct": 100.0,
+      "star_dist": {
+        "1": 1,
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "quotes": [
+        {
+          "stars": 2,
+          "date": "2025-12-26",
+          "snippet": "…stiff at first. After some use, the joint became loose and no longer holds the phone at a stable viewing angle. It doesn’t feel like a durable product that will las…"
+        },
+        {
+          "stars": 1,
+          "date": "2025-12-22",
+          "snippet": "Arm Joints Become Loose and Wobbly：The ball joints and adjustable arms cannot maintain their position. They gradually sag under the p…"
+        }
+      ],
+      "reviews": [
+        {
+          "stars": 1,
+          "date": "2025-12-22",
+          "vp": true,
+          "title": "Arm Joints Become Loose and Wobbly",
+          "body": "The ball joints and adjustable arms cannot maintain their position. They gradually sag under the phone's weight, requiring constant readjustment."
+        },
+        {
+          "stars": 2,
+          "date": "2025-12-26",
+          "vp": true,
+          "title": "Build Quality Feels Cheap",
+          "body": "The overall build quality is not very impressive. The plastic feels lightweight and somewhat flimsy, and the adjustment joint feels stiff at first. After some use, the joint became loose and no longer holds the phone at a stable viewing angle. It doesn’t feel like a durable product that will last long-term."
+        }
+      ]
+    },
+    {
+      "source": "keywords",
+      "polarity": "neg",
+      "label": "易坏 / 断裂",
+      "terms": [
+        "broke",
+        "broken",
+        "cracked",
+        "fell apart",
+        "stopped working",
+        "flimsy",
+        "cheaply made"
+      ],
+      "count": 2,
+      "avg": 1.5,
+      "low_pct": 100.0,
+      "star_dist": {
+        "1": 1,
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "quotes": [
+        {
+          "stars": 2,
+          "date": "2025-12-26",
+          "snippet": "…ssive. The plastic feels lightweight and somewhat flimsy, and the adjustment joint feels stiff at first. After some use, the joint became loose and no longer holds th…"
+        },
+        {
+          "stars": 1,
+          "date": "2026-04-06",
+          "snippet": "Junk：Broke into pieces when removing it from window and doesn’t stick to anything but glass… junk product"
+        }
+      ],
+      "reviews": [
+        {
+          "stars": 1,
+          "date": "2026-04-06",
+          "vp": true,
+          "title": "Junk",
+          "body": "Broke into pieces when removing it from window and doesn’t stick to anything but glass… junk product"
+        },
+        {
+          "stars": 2,
+          "date": "2025-12-26",
+          "vp": true,
+          "title": "Build Quality Feels Cheap",
+          "body": "The overall build quality is not very impressive. The plastic feels lightweight and somewhat flimsy, and the adjustment joint feels stiff at first. After some use, the joint became loose and no longer holds the phone at a stable viewing angle. It doesn’t feel like a durable product that will last long-term."
+        }
+      ]
+    },
+    {
+      "source": "keywords",
+      "polarity": "neg",
+      "label": "退货 / 浪费钱",
+      "terms": [
+        "return",
+        "refund",
+        "waste of money",
+        "not worth",
+        "dont waste",
+        "money back",
+        "disappointed"
+      ],
+      "count": 4,
+      "avg": 1.0,
+      "low_pct": 100.0,
+      "star_dist": {
+        "1": 4,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "quotes": [
+        {
+          "stars": 1,
+          "date": "2026-05-18",
+          "snippet": "…ll of. Place it at another location, something. I returned it."
+        },
+        {
+          "stars": 1,
+          "date": "2026-06-03",
+          "snippet": "…ork. They won't stick to anything. I would like my money back."
+        },
+        {
+          "stars": 1,
+          "date": "2026-04-29",
+          "snippet": "Not good：It keeps falling … I probably going to return it"
+        },
+        {
+          "stars": 1,
+          "date": "2026-05-25",
+          "snippet": "I returned it：Adhesive issues"
+        }
+      ],
+      "reviews": [
+        {
+          "stars": 1,
+          "date": "2026-04-29",
+          "vp": true,
+          "title": "Not good",
+          "body": "It keeps falling … I probably going to return it"
+        },
+        {
+          "stars": 1,
+          "date": "2026-05-18",
+          "vp": false,
+          "title": "Does not stock to all surfaces like claimed!",
+          "body": "I left it for 24 hours and it worked for 5 min of mu d4ive and fell of. Place it at another location, something. I returned it."
+        },
+        {
+          "stars": 1,
+          "date": "2026-05-25",
+          "vp": true,
+          "title": "I returned it",
+          "body": "Adhesive issues"
+        },
+        {
+          "stars": 1,
+          "date": "2026-06-03",
+          "vp": true,
+          "title": "Non stick",
+          "body": "They dont work. They won't stick to anything.  I would like my money back."
+        }
+      ]
+    },
+    {
+      "source": "aspects",
+      "polarity": "neg",
+      "label": "📵 吸盘脱落 / 粘不住 · 吸不住 / 掉落",
+      "terms": [
+        "wont stick",
+        "doesnt stick",
+        "does not stick",
+        "not stick",
+        "fell off",
+        "falls off",
+        "came off",
+        "wont hold",
+        "didnt stick",
+        "keeps falling"
+      ],
+      "count": 4,
+      "avg": 1.25,
+      "low_pct": 100.0,
+      "star_dist": {
+        "1": 3,
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "quotes": [
+        {
+          "stars": 2,
+          "date": "2026-03-17",
+          "snippet": "…Torras. First time buying a car mount. It simply won't stick to the surface of my dashboard. Suction is bad. I can tell the magnet is strong so I hope I just bought a du…"
+        },
+        {
+          "stars": 1,
+          "date": "2026-04-06",
+          "snippet": "…roke into pieces when removing it from window and doesn’t stick to anything but glass… junk product"
+        },
+        {
+          "stars": 1,
+          "date": "2026-06-03",
+          "snippet": "Non stick：They dont work. They won't stick to anything. I would like my money back."
+        },
+        {
+          "stars": 1,
+          "date": "2026-04-29",
+          "snippet": "Not good：It keeps falling … I probably going to return it"
+        }
+      ],
+      "reviews": [
+        {
+          "stars": 1,
+          "date": "2026-04-06",
+          "vp": true,
+          "title": "Junk",
+          "body": "Broke into pieces when removing it from window and doesn’t stick to anything but glass… junk product"
+        },
+        {
+          "stars": 1,
+          "date": "2026-04-29",
+          "vp": true,
+          "title": "Not good",
+          "body": "It keeps falling … I probably going to return it"
+        },
+        {
+          "stars": 1,
+          "date": "2026-06-03",
+          "vp": true,
+          "title": "Non stick",
+          "body": "They dont work. They won't stick to anything.  I would like my money back."
+        },
+        {
+          "stars": 2,
+          "date": "2026-03-17",
+          "vp": true,
+          "title": "Great magnet but zero suction",
+          "body": "Always purchase Torras. First time buying a car mount. It simply won't stick to the surface of my dashboard. Suction is bad. I can tell the magnet is strong so I hope I just bought a dud."
+        }
+      ]
+    },
+    {
+      "source": "aspects",
+      "polarity": "neg",
+      "label": "📵 吸盘脱落 / 粘不住 · 吸盘失效 / 松动",
+      "terms": [
+        "loses suction",
+        "lost suction",
+        "no suction",
+        "weak suction",
+        "stopped sticking",
+        "suction failed"
+      ],
+      "count": 0,
+      "avg": 0,
+      "low_pct": 0,
+      "star_dist": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "quotes": [],
+      "reviews": []
+    },
+    {
+      "source": "aspects",
+      "polarity": "neg",
+      "label": "🧲 磁力不足 / 掉机 · 磁力弱 / 滑落",
+      "terms": [
+        "weak magnet",
+        "not strong enough",
+        "phone falls",
+        "slides down",
+        "slips",
+        "droops",
+        "sags",
+        "falls while driving",
+        "wont hold phone"
+      ],
+      "count": 1,
+      "avg": 1.0,
+      "low_pct": 100.0,
+      "star_dist": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "quotes": [
+        {
+          "stars": 1,
+          "date": "2025-12-23",
+          "snippet": "…use reveals its flaws. The magnetic connection is not strong enough to keep the phone firmly in place while driving. The phone often slides or rotates slightly, especially when…"
+        }
+      ],
+      "reviews": [
+        {
+          "stars": 1,
+          "date": "2025-12-23",
+          "vp": true,
+          "title": "Phone Slips While Driving",
+          "body": "he mount looks decent at first, but real-world use reveals its flaws. The magnetic connection is not strong enough to keep the phone firmly in place while driving. The phone often slides or rotates slightly, especially when making turns or braking. This makes it inconvenient and unsafe to use while driving. I expected much better stability from a magnetic mount."
+        }
+      ]
+    },
+    {
+      "source": "aspects",
+      "polarity": "neg",
+      "label": "🌡️ 高温融化 / 易坏 · 高温融化",
+      "terms": [
+        "melt",
+        "melted",
+        "melting"
+      ],
+      "count": 0,
+      "avg": 0,
+      "low_pct": 0,
+      "star_dist": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "quotes": [],
+      "reviews": []
+    },
+    {
+      "source": "aspects",
+      "polarity": "neg",
+      "label": "🌡️ 高温融化 / 易坏 · 易坏 / 断裂",
+      "terms": [
+        "broke",
+        "broken",
+        "cracked",
+        "fell apart",
+        "stopped working",
+        "quit working",
+        "flimsy",
+        "cheaply made",
+        "poorly made"
+      ],
+      "count": 2,
+      "avg": 1.5,
+      "low_pct": 100.0,
+      "star_dist": {
+        "1": 1,
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "quotes": [
+        {
+          "stars": 2,
+          "date": "2025-12-26",
+          "snippet": "…ssive. The plastic feels lightweight and somewhat flimsy, and the adjustment joint feels stiff at first. After some use, the joint became loose and no longer holds th…"
+        },
+        {
+          "stars": 1,
+          "date": "2026-04-06",
+          "snippet": "Junk：Broke into pieces when removing it from window and doesn’t stick to anything but glass… junk product"
+        }
+      ],
+      "reviews": [
+        {
+          "stars": 1,
+          "date": "2026-04-06",
+          "vp": true,
+          "title": "Junk",
+          "body": "Broke into pieces when removing it from window and doesn’t stick to anything but glass… junk product"
+        },
+        {
+          "stars": 2,
+          "date": "2025-12-26",
+          "vp": true,
+          "title": "Build Quality Feels Cheap",
+          "body": "The overall build quality is not very impressive. The plastic feels lightweight and somewhat flimsy, and the adjustment joint feels stiff at first. After some use, the joint became loose and no longer holds the phone at a stable viewing angle. It doesn’t feel like a durable product that will last long-term."
+        }
+      ]
+    },
+    {
+      "source": "aspects",
+      "polarity": "neg",
+      "label": "📐 角度松动 / 遮挡 · 撑不住角度 / 松垮",
+      "terms": [
+        "wont stay",
+        "does not stay",
+        "loose",
+        "wobbly",
+        "tilts down",
+        "wont hold position",
+        "keeps moving"
+      ],
+      "count": 2,
+      "avg": 1.5,
+      "low_pct": 100.0,
+      "star_dist": {
+        "1": 1,
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "quotes": [
+        {
+          "stars": 2,
+          "date": "2025-12-26",
+          "snippet": "…stiff at first. After some use, the joint became loose and no longer holds the phone at a stable viewing angle. It doesn’t feel like a durable product that will las…"
+        },
+        {
+          "stars": 1,
+          "date": "2025-12-22",
+          "snippet": "Arm Joints Become Loose and Wobbly：The ball joints and adjustable arms cannot maintain their position. They gradually sag under the p…"
+        }
+      ],
+      "reviews": [
+        {
+          "stars": 1,
+          "date": "2025-12-22",
+          "vp": true,
+          "title": "Arm Joints Become Loose and Wobbly",
+          "body": "The ball joints and adjustable arms cannot maintain their position. They gradually sag under the phone's weight, requiring constant readjustment."
+        },
+        {
+          "stars": 2,
+          "date": "2025-12-26",
+          "vp": true,
+          "title": "Build Quality Feels Cheap",
+          "body": "The overall build quality is not very impressive. The plastic feels lightweight and somewhat flimsy, and the adjustment joint feels stiff at first. After some use, the joint became loose and no longer holds the phone at a stable viewing angle. It doesn’t feel like a durable product that will last long-term."
+        }
+      ]
+    },
+    {
+      "source": "aspects",
+      "polarity": "neg",
+      "label": "💸 不值 / 退货 · 退货 / 浪费钱",
+      "terms": [
+        "return",
+        "returned",
+        "refund",
+        "waste of money",
+        "waste your money",
+        "not worth",
+        "dont waste",
+        "money back",
+        "disappointed"
+      ],
+      "count": 5,
+      "avg": 1.4,
+      "low_pct": 80.0,
+      "star_dist": {
+        "1": 4,
+        "2": 0,
+        "3": 1,
+        "4": 0,
+        "5": 0
+      },
+      "quotes": [
+        {
+          "stars": 3,
+          "date": "2026-03-17",
+          "snippet": "…e base has excellent stickiness and suction. I am disappointed that the phone mounting arm only has a narrow magnet around the outside edge. The rest of the surface is not…"
+        },
+        {
+          "stars": 1,
+          "date": "2026-05-18",
+          "snippet": "…ll of. Place it at another location, something. I returned it."
+        },
+        {
+          "stars": 1,
+          "date": "2026-06-03",
+          "snippet": "…ork. They won't stick to anything. I would like my money back."
+        },
+        {
+          "stars": 1,
+          "date": "2026-04-29",
+          "snippet": "Not good：It keeps falling … I probably going to return it"
+        },
+        {
+          "stars": 1,
+          "date": "2026-05-25",
+          "snippet": "I returned it：Adhesive issues"
+        }
+      ],
+      "reviews": [
+        {
+          "stars": 1,
+          "date": "2026-04-29",
+          "vp": true,
+          "title": "Not good",
+          "body": "It keeps falling … I probably going to return it"
+        },
+        {
+          "stars": 1,
+          "date": "2026-05-18",
+          "vp": false,
+          "title": "Does not stock to all surfaces like claimed!",
+          "body": "I left it for 24 hours and it worked for 5 min of mu d4ive and fell of. Place it at another location, something. I returned it."
+        },
+        {
+          "stars": 1,
+          "date": "2026-05-25",
+          "vp": true,
+          "title": "I returned it",
+          "body": "Adhesive issues"
+        },
+        {
+          "stars": 1,
+          "date": "2026-06-03",
+          "vp": true,
+          "title": "Non stick",
+          "body": "They dont work. They won't stick to anything.  I would like my money back."
+        },
+        {
+          "stars": 3,
+          "date": "2026-03-17",
+          "vp": true,
+          "title": "This mount is okay in a pinch.",
+          "body": "Not bad all things considered. The base has excellent stickiness and suction. I am disappointed that the phone mounting arm only has a narrow magnet around the outside edge. The rest of the surface is not magnetic. A waste of space IMO. There is plenty of room to make the magnet wider. It wasn't a bad price. Can't say I'd recommend this product since there are better magnet mounts on the market for the same or less price."
+        }
+      ]
+    },
+    {
+      "source": "aspects",
+      "polarity": "pos",
+      "label": "💪 吸力 / 固定 (正面) · 吸得牢 / 不晃",
+      "terms": [
+        "strong suction",
+        "sticks well",
+        "holds firm",
+        "very sturdy",
+        "stays put",
+        "rock solid",
+        "secure",
+        "no wobble",
+        "holds tight",
+        "sticks great"
+      ],
+      "count": 13,
+      "avg": 5.0,
+      "low_pct": 0.0,
+      "star_dist": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 13
+      },
+      "quotes": [
+        {
+          "stars": 5,
+          "date": "2026-03-12",
+          "snippet": "…ic customer service：It’s weird because it feels so secure whenever I attach it and it’s capable of holding my phone without sagging, but after a few days it always ju…"
+        },
+        {
+          "stars": 5,
+          "date": "2026-03-25",
+          "snippet": "…e installation was a breeze, and it holds my phone securely in place, even on bumpy roads. The adjustable angles make it easy to find the perfect viewing position, wh…"
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-22",
+          "snippet": "…s mount however is magic. Even on the hottest days it holds firm. I have zero complaints. Seriously buy it."
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-27",
+          "snippet": "…magnet is incredibly strong and holds both phones securely with zero slipping or issues. It is super easy to use, well-made, and exactly what we were looking for. Hig…"
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-31",
+          "snippet": "Rock solid cell phone car mount：I don't write many reviews. I have used Torras phone cases for years as I like a really,…"
+        }
+      ],
+      "reviews": [
+        {
+          "stars": 5,
+          "date": "2026-01-23",
+          "vp": true,
+          "title": "Excellent staying power!",
+          "body": "Works as advertised. Sticks well to the dashboard and to the phone."
+        },
+        {
+          "stars": 5,
+          "date": "2026-01-27",
+          "vp": true,
+          "title": "TORRAS phone mount for F150",
+          "body": "Easy to follow assembly and installation instructions.  Sticks well to F150 dash. Samsumg S24 without case holds securely to the mount."
+        },
+        {
+          "stars": 5,
+          "date": "2026-02-22",
+          "vp": true,
+          "title": "Strong suction",
+          "body": "Excellent strong and secure"
+        },
+        {
+          "stars": 5,
+          "date": "2026-03-10",
+          "vp": true,
+          "title": "Super Sturdy",
+          "body": "So far, this device feels very sturdy. The magnet is super strong! It holds my S24 ultra with zero issues. I have it mounted to my windshield and it's on there pretty strong!"
+        },
+        {
+          "stars": 5,
+          "date": "2026-03-12",
+          "vp": true,
+          "title": "Updated review: New mount works perfectly and Torras has fantastic customer service",
+          "body": "It’s weird because it feels so secure whenever I attach it and it’s capable of holding my phone without sagging, but after a few days it always just falls off. Like sometimes mid drive I see it start to slump over and if I don’t fix it right away it’ll fall down. I’ve sometimes gotten in my car in the morning just to find it on the floor. But when I mount it and try to pull it off my self, it’s like the most stuck on thing. It’s great when it sticks but in my case it’s just not working out.Edit: Torras has reached out to me personally and sent me a replacement mount. And it’s been working perfectly, it hasn’t fallen off a single time. I may have just gotten a defective one originally (it happens sometimes), Torras have been on the ball on making sure I’m taken care of and I really appreciate their due diligence. I also would like to shout out Cindy who has been my main point of contact for consistently following up at each step of the way. I’m now changing this review to five stars because the product is working perfectly and the customer service has been stellar."
+        },
+        {
+          "stars": 5,
+          "date": "2026-03-24",
+          "vp": true,
+          "title": "Soporte para iPhone",
+          "body": "This charger works with all types of cars. It is easy to use and fits very comfortably in the vehicle; phones attach securely to it. I personally find it very user-friendly, and you can even mount it in other locations. I highly recommend it."
+        },
+        {
+          "stars": 5,
+          "date": "2026-03-24",
+          "vp": true,
+          "title": "Great product!",
+          "body": "Great product very sturdy definitely a great purchase."
+        },
+        {
+          "stars": 5,
+          "date": "2026-03-25",
+          "vp": false,
+          "title": "Family Guy",
+          "body": "Absolutely love the Torras Care Mount! It's been a game-changer for my daily routine. The installation was a breeze, and it holds my phone securely in place, even on bumpy roads. The adjustable angles make it easy to find the perfect viewing position, whether I’m using GPS or taking hands-free calls.The sleek design blends seamlessly with my car's interior, and it's made from high-quality materials that feel durable and reliable. I also appreciate how easy it is to remove and reposition if needed.Overall, I highly recommend the Torras Care Mount for anyone looking for a reliable and stylish phone mount. It’s truly enhanced my driving experience!"
+        },
+        {
+          "stars": 5,
+          "date": "2026-04-13",
+          "vp": true,
+          "title": "A Must Have!!",
+          "body": "Works really great ! As a truck driver with a bumpy ride still secure !"
+        },
+        {
+          "stars": 5,
+          "date": "2026-04-21",
+          "vp": true,
+          "title": "Holds phone securely.",
+          "body": "Car mount really has strong hold. So easy to install. Just make sure you get the magnetic phone case from same brand for it to work securely."
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-22",
+          "vp": true,
+          "title": "It’s so good",
+          "body": "10/10. I was skeptical because of course all car mounts that go on the windshield swear that the heat won’t hurt them but then what happens? It gets hot, you open your door and what do you find? Your mount fell and now there’s sticky stuff you’ll never get rid of. This mount however is magic. Even on the hottest days it holds firm. I have zero complaints. Seriously buy it."
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-27",
+          "vp": true,
+          "title": "Incredibly strong magnet—works perfectly for both iPhone and Android!",
+          "body": "This mount is fantastic! I use it directly with my bare iPhone (no case), and my husband uses it with his Android phone inside a case, and it works flawlessly for both of us. The magnet is incredibly strong and holds both phones securely with zero slipping or issues. It is super easy to use, well-made, and exactly what we were looking for. Highly recommend!"
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-31",
+          "vp": true,
+          "title": "Rock solid cell phone car mount",
+          "body": "I don't write many reviews. I have used Torras phone cases for years as I like a really, thin grippy case and they have been great. This cell phone holder is rock solid. Very good construction - it seems like it will last for years. Very happy with my purchase."
+        }
+      ]
+    },
+    {
+      "source": "aspects",
+      "polarity": "pos",
+      "label": "🧲 磁吸强 / MagSafe (正面) · 磁力强 / 牢靠",
+      "terms": [
+        "strong magnet",
+        "magnet is strong",
+        "magsafe",
+        "magnetic hold",
+        "powerful magnet",
+        "strong hold",
+        "holds my phone"
+      ],
+      "count": 20,
+      "avg": 4.9,
+      "low_pct": 0.0,
+      "star_dist": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 2,
+        "5": 18
+      },
+      "quotes": [
+        {
+          "stars": 5,
+          "date": "2026-03-25",
+          "snippet": "…ily routine. The installation was a breeze, and it holds my phone securely in place, even on bumpy roads. The adjustable angles make it easy to find the perfect viewing posit…"
+        },
+        {
+          "stars": 5,
+          "date": "2026-04-28",
+          "snippet": "…ball-joint connector is a so awesome.：Most vacuum MagSafe mounts are surprisingly rigid, but this one stands out because of its integrated ball-joint connector. Unlike…"
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-27",
+          "snippet": "Incredibly strong magnet—works perfectly for both iPhone and Android!：This mount is fantastic! I use it directly with my bare iPhone (…"
+        },
+        {
+          "stars": 5,
+          "date": "2026-04-17",
+          "snippet": "Strong magnet for heavy phones：I love this Magnetic Phone Mount for iPhones, and it holds my phone without issues. The suct…"
+        },
+        {
+          "stars": 5,
+          "date": "2026-02-06",
+          "snippet": "Very strong hold.：This device works great! I have the iphone pro which is heavier and it holds without issues. Recommended eve…"
+        }
+      ],
+      "reviews": [
+        {
+          "stars": 4,
+          "date": "2026-02-02",
+          "vp": true,
+          "title": "Magnetic magsafe car mount",
+          "body": "Magnetic magsafe car mount at first I didn't like it but I had to position it on my windshield in a way that works I wanted it on the dash but the way my dashboard is it wasn't ideal"
+        },
+        {
+          "stars": 4,
+          "date": "2026-03-23",
+          "vp": true,
+          "title": "Great Mount",
+          "body": "Great MagSafe mount, only flaw was the suction holding the unit to the car did not have as strong hold as hoped"
+        },
+        {
+          "stars": 5,
+          "date": "2026-02-03",
+          "vp": true,
+          "title": "GREAT car mount",
+          "body": "Great product, good strong magnet. Very good quality in materials,"
+        },
+        {
+          "stars": 5,
+          "date": "2026-02-06",
+          "vp": true,
+          "title": "Very strong hold.",
+          "body": "This device works great! I have the iphone pro which is heavier and it holds without issues. Recommended even on bumpy roads. The suction cup is strong on flat smooth services, and the magnetic part id also very strong."
+        },
+        {
+          "stars": 5,
+          "date": "2026-02-11",
+          "vp": true,
+          "title": "Very reliable with strong and consistent hold",
+          "body": "Very easy to install and with a strong hold."
+        },
+        {
+          "stars": 5,
+          "date": "2026-02-26",
+          "vp": true,
+          "title": "Best MagSafe car mount",
+          "body": "I have always been a torras products buyer. This has been a great buy as always, great stability strong magnet I will recommend it to everyone. Many position options without blocking air ventsBravo Torras!"
+        },
+        {
+          "stars": 5,
+          "date": "2026-02-27",
+          "vp": true,
+          "title": "Works as advertised",
+          "body": "Product works as advertised, magnet is strong, good suction cup."
+        },
+        {
+          "stars": 5,
+          "date": "2026-03-23",
+          "vp": true,
+          "title": "Torras Car Magsafe mount is \"SAFE & STURDY\"",
+          "body": "Extremely easy to mount.  Can adjust horizontal or vertically.  Comes with attachment magnetic ring if case doesn't have one.  So far it has been awesome!  No complaints whatsoever."
+        },
+        {
+          "stars": 5,
+          "date": "2026-03-25",
+          "vp": false,
+          "title": "Family Guy",
+          "body": "Absolutely love the Torras Care Mount! It's been a game-changer for my daily routine. The installation was a breeze, and it holds my phone securely in place, even on bumpy roads. The adjustable angles make it easy to find the perfect viewing position, whether I’m using GPS or taking hands-free calls.The sleek design blends seamlessly with my car's interior, and it's made from high-quality materials that feel durable and reliable. I also appreciate how easy it is to remove and reposition if needed.Overall, I highly recommend the Torras Care Mount for anyone looking for a reliable and stylish phone mount. It’s truly enhanced my driving experience!"
+        },
+        {
+          "stars": 5,
+          "date": "2026-04-06",
+          "vp": true,
+          "title": "Very Nice!",
+          "body": "great quality…. sturdy, strong magnets and sucction. Holds my phone in place, even with a heavyduty case."
+        },
+        {
+          "stars": 5,
+          "date": "2026-04-09",
+          "vp": true,
+          "title": "Love this",
+          "body": "Love this product holds my phone well. I have no fear it’ll fall and the magnets include in packaging go my case that doesn’t have one is awsome"
+        },
+        {
+          "stars": 5,
+          "date": "2026-04-17",
+          "vp": false,
+          "title": "Strong magnet for heavy phones",
+          "body": "I love this Magnetic Phone Mount for iPhones, and it holds my phone without issues. The suction cup stand seems strong and sturdy, but I prefer the AC Vent Clip Mount to keep the phone cool during hot weather. I used the AC Vent Clip Mount from my previous Torras Phone Mount which was compatible."
+        },
+        {
+          "stars": 5,
+          "date": "2026-04-21",
+          "vp": true,
+          "title": "Holds phone securely.",
+          "body": "Car mount really has strong hold. So easy to install. Just make sure you get the magnetic phone case from same brand for it to work securely."
+        },
+        {
+          "stars": 5,
+          "date": "2026-04-28",
+          "vp": true,
+          "title": "Integrated ball-joint connector is a so awesome.",
+          "body": "Most vacuum MagSafe mounts are surprisingly rigid, but this one stands out because of its integrated ball-joint connector. Unlike other mounts that either only spin in place or require you to reposition the entire base just to change the viewing angle, this design allows for a few degrees of tilt in any direction. You can fine-tune your phone's position effortlessly without having to break the vacuum seal or move the base at all."
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-18",
+          "vp": true,
+          "title": "good holder",
+          "body": "very good and strong holderI love it"
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-21",
+          "vp": true,
+          "title": "Best Magsafe Car Mount that doesn't break the bank",
+          "body": "Best Magsafe Car Mount that doesn't break the bank"
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-22",
+          "vp": true,
+          "title": "Best one of them all",
+          "body": "This is a very strong magnet phone holder."
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-24",
+          "vp": true,
+          "title": "Torres vacuum MagSafe holder.",
+          "body": "This is a great design for flat surfaces works as intended.  Would definitely recommend. A++++++ rating! Would buy again."
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-27",
+          "vp": true,
+          "title": "Incredibly strong magnet—works perfectly for both iPhone and Android!",
+          "body": "This mount is fantastic! I use it directly with my bare iPhone (no case), and my husband uses it with his Android phone inside a case, and it works flawlessly for both of us. The magnet is incredibly strong and holds both phones securely with zero slipping or issues. It is super easy to use, well-made, and exactly what we were looking for. Highly recommend!"
+        },
+        {
+          "stars": 5,
+          "date": "2026-06-06",
+          "vp": true,
+          "title": "Great choice",
+          "body": "excellent so far, very strong magnet holds position extremely well"
+        }
+      ]
+    },
+    {
+      "source": "aspects",
+      "polarity": "pos",
+      "label": "🛠️ 安装简便 / 易用 (正面) · 好装 / 方便",
+      "terms": [
+        "easy to install",
+        "easy to use",
+        "easy install",
+        "simple to use",
+        "quick install",
+        "easy setup",
+        "easy to adjust"
+      ],
+      "count": 7,
+      "avg": 5.0,
+      "low_pct": 0.0,
+      "star_dist": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 7
+      },
+      "quotes": [
+        {
+          "stars": 5,
+          "date": "2026-05-27",
+          "snippet": "…ecurely with zero slipping or issues. It is super easy to use, well-made, and exactly what we were looking for. Highly recommend!"
+        },
+        {
+          "stars": 5,
+          "date": "2026-03-24",
+          "snippet": "…：This charger works with all types of cars. It is easy to use and fits very comfortably in the vehicle; phones attach securely to it. I personally find it very user-friend…"
+        },
+        {
+          "stars": 5,
+          "date": "2026-04-21",
+          "snippet": "…ne securely.：Car mount really has strong hold. So easy to install. Just make sure you get the magnetic phone case from same brand for it to work securely."
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-11",
+          "snippet": "…ality：Great design magnet strength is very strong easy to install on your dash great price."
+        },
+        {
+          "stars": 5,
+          "date": "2026-02-11",
+          "snippet": "…ery reliable with strong and consistent hold：Very easy to install and with a strong hold."
+        }
+      ],
+      "reviews": [
+        {
+          "stars": 5,
+          "date": "2026-02-11",
+          "vp": true,
+          "title": "Very reliable with strong and consistent hold",
+          "body": "Very easy to install and with a strong hold."
+        },
+        {
+          "stars": 5,
+          "date": "2026-03-24",
+          "vp": true,
+          "title": "Soporte para iPhone",
+          "body": "This charger works with all types of cars. It is easy to use and fits very comfortably in the vehicle; phones attach securely to it. I personally find it very user-friendly, and you can even mount it in other locations. I highly recommend it."
+        },
+        {
+          "stars": 5,
+          "date": "2026-04-04",
+          "vp": true,
+          "title": "Simple and sturdy",
+          "body": "This is the best!!! So easy to use."
+        },
+        {
+          "stars": 5,
+          "date": "2026-04-21",
+          "vp": true,
+          "title": "Holds phone securely.",
+          "body": "Car mount really has strong hold. So easy to install. Just make sure you get the magnetic phone case from same brand for it to work securely."
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-02",
+          "vp": true,
+          "title": "Cellphone mount",
+          "body": "Awesoe mount! Doesn’t move and easy to use"
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-11",
+          "vp": true,
+          "title": "Great quality",
+          "body": "Great design magnet strength is very strong easy to install on your  dash great price."
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-27",
+          "vp": true,
+          "title": "Incredibly strong magnet—works perfectly for both iPhone and Android!",
+          "body": "This mount is fantastic! I use it directly with my bare iPhone (no case), and my husband uses it with his Android phone inside a case, and it works flawlessly for both of us. The magnet is incredibly strong and holds both phones securely with zero slipping or issues. It is super easy to use, well-made, and exactly what we were looking for. Highly recommend!"
+        }
+      ]
+    },
+    {
+      "source": "aspects",
+      "polarity": "pos",
+      "label": "🔄 角度调节 / 便携 (正面) · 可调 / 紧凑",
+      "terms": [
+        "adjustable",
+        "360",
+        "rotate",
+        "adjust the angle",
+        "compact",
+        "folds",
+        "portable",
+        "versatile"
+      ],
+      "count": 2,
+      "avg": 4.5,
+      "low_pct": 0.0,
+      "star_dist": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 1,
+        "5": 1
+      },
+      "quotes": [
+        {
+          "stars": 5,
+          "date": "2026-03-25",
+          "snippet": "…phone securely in place, even on bumpy roads. The adjustable angles make it easy to find the perfect viewing position, whether I’m using GPS or taking hands-free calls.T…"
+        },
+        {
+          "stars": 4,
+          "date": "2026-01-28",
+          "snippet": "…neración mejoren el diseño para que pueda hacerse compacto y poder guardarlo en cualquier lado, en vez de que haya que desarmarlo. Con eso creo que sería perfecta."
+        }
+      ],
+      "reviews": [
+        {
+          "stars": 4,
+          "date": "2026-01-28",
+          "vp": true,
+          "title": "Muy buena. La recomiendo",
+          "body": "Me gusta mucho, es fácil de instalar y usar, sus imanes son muy fuertes.Me gustaría que en una posible futura generación mejoren el diseño para que pueda hacerse compacto y poder guardarlo en cualquier lado, en vez de que haya que desarmarlo. Con eso creo que sería perfecta."
+        },
+        {
+          "stars": 5,
+          "date": "2026-03-25",
+          "vp": false,
+          "title": "Family Guy",
+          "body": "Absolutely love the Torras Care Mount! It's been a game-changer for my daily routine. The installation was a breeze, and it holds my phone securely in place, even on bumpy roads. The adjustable angles make it easy to find the perfect viewing position, whether I’m using GPS or taking hands-free calls.The sleek design blends seamlessly with my car's interior, and it's made from high-quality materials that feel durable and reliable. I also appreciate how easy it is to remove and reposition if needed.Overall, I highly recommend the Torras Care Mount for anyone looking for a reliable and stylish phone mount. It’s truly enhanced my driving experience!"
+        }
+      ]
+    },
+    {
+      "source": "aspects",
+      "polarity": "pos",
+      "label": "⭐ 做工 / 物有所值 (正面) · 质量好 / 值",
+      "terms": [
+        "well made",
+        "good quality",
+        "high quality",
+        "worth it",
+        "worth the money",
+        "great value",
+        "sturdy build",
+        "love it",
+        "works great"
+      ],
+      "count": 14,
+      "avg": 5.0,
+      "low_pct": 0.0,
+      "star_dist": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 14
+      },
+      "quotes": [
+        {
+          "stars": 5,
+          "date": "2026-04-03",
+          "snippet": "…ost never leave a review. Very easy to set up and great value for the money. It would adhere to your dashboard even without the vacuum function. You're welcome!"
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-21",
+          "snippet": "…bumps, that thing sticks and swear to never fail😀👍 love it.I recommend it"
+        },
+        {
+          "stars": 5,
+          "date": "2026-02-06",
+          "snippet": "Very strong hold.：This device works great! I have the iphone pro which is heavier and it holds without issues. Recommended even on bumpy roads. The suc…"
+        },
+        {
+          "stars": 5,
+          "date": "2026-04-19",
+          "snippet": "…I love its function because it's good and made with good quality, very nice."
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-25",
+          "snippet": "…roduct!：I am an uber driver that uses this and it works great even on 2026 gmc yukon xl textured dash."
+        }
+      ],
+      "reviews": [
+        {
+          "stars": 5,
+          "date": "2026-01-12",
+          "vp": true,
+          "title": "Fast shipping",
+          "body": "love it very much!"
+        },
+        {
+          "stars": 5,
+          "date": "2026-01-23",
+          "vp": true,
+          "title": "Quick tool",
+          "body": "Quick and useful we love it"
+        },
+        {
+          "stars": 5,
+          "date": "2026-02-03",
+          "vp": true,
+          "title": "GREAT car mount",
+          "body": "Great product, good strong magnet. Very good quality in materials,"
+        },
+        {
+          "stars": 5,
+          "date": "2026-02-06",
+          "vp": true,
+          "title": "Very strong hold.",
+          "body": "This device works great! I have the iphone pro which is heavier and it holds without issues. Recommended even on bumpy roads. The suction cup is strong on flat smooth services, and the magnetic part id also very strong."
+        },
+        {
+          "stars": 5,
+          "date": "2026-02-16",
+          "vp": true,
+          "title": "Good suction",
+          "body": "Very good qualityGood suction"
+        },
+        {
+          "stars": 5,
+          "date": "2026-02-27",
+          "vp": true,
+          "title": "Good product",
+          "body": "Love it!"
+        },
+        {
+          "stars": 5,
+          "date": "2026-03-03",
+          "vp": true,
+          "title": "Great product",
+          "body": "Best product ever. I always buy Torra products. Good quality and durable."
+        },
+        {
+          "stars": 5,
+          "date": "2026-04-03",
+          "vp": true,
+          "title": "The BEST Vacuum Mobile Phone Mount PERIOD!",
+          "body": "BUY THIS ONE and DO NOT waste your time with other look-alike or work-alike products that seem to be similar to this one! Have purchased and compared with other options, and this is the ONLY one you should consider. Works perfectly in every way and even adheres perfectly on a vinyl dashboard that is not perfectly flat. Love this product in every way - and I almost never leave a review. Very easy to set up and great value for the money. It would adhere to your dashboard even without the vacuum function. You're welcome!"
+        },
+        {
+          "stars": 5,
+          "date": "2026-04-19",
+          "vp": true,
+          "title": "TORRAS",
+          "body": "Very satisfied with this product, it's very durable and I love its function because it's good and made with good quality, very nice."
+        },
+        {
+          "stars": 5,
+          "date": "2026-04-24",
+          "vp": true,
+          "title": "Worth it",
+          "body": "Works as described"
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-18",
+          "vp": true,
+          "title": "good holder",
+          "body": "very good and strong holderI love it"
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-21",
+          "vp": true,
+          "title": "Excellent product",
+          "body": "Excellent product, been a month since I’ve got this and mounted it on the dashboard. It never goes off, as a truck driver I drive a lot and experience a lot of strong shaking and bumps,  that thing sticks and swear to never fail😀👍  love it.I recommend it"
+        },
+        {
+          "stars": 5,
+          "date": "2026-05-25",
+          "vp": true,
+          "title": "Great product!",
+          "body": "I am an uber driver that uses this and it works great even on 2026 gmc yukon xl textured dash."
+        },
+        {
+          "stars": 5,
+          "date": "2026-06-03",
+          "vp": true,
+          "title": "Good quality",
+          "body": "Nice quality"
+        }
+      ]
+    }
+  ]
+}

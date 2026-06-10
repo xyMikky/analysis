@@ -1,0 +1,817 @@
+{
+  "hero": {
+    "title": "📊 Amazon 竞品分析看板",
+    "subtitle": "ANDERY · 车载 MagSafe 手机支架 · B0DN1S1YLV"
+  },
+  "summary": [
+    {
+      "icon": "🏷",
+      "label": "品牌",
+      "value": "ANDERY"
+    },
+    {
+      "icon": "⭐",
+      "label": "全局星级 / 评价",
+      "value": "4.4 ★ / 21443"
+    },
+    {
+      "icon": "💲",
+      "label": "价格",
+      "value": "$25.58（原价 $35.99）"
+    },
+    {
+      "icon": "📉",
+      "label": "加权总分",
+      "value": "3.2 / 5.0"
+    }
+  ],
+  "summary_notes": [
+    {
+      "icon": "🥇",
+      "label": "类目排名",
+      "value": "#1 in Cell Phone Automobile Cradles（#28 in Cell Phones & Accessories）"
+    }
+  ],
+  "hide_full_markdown": true,
+  "sections": [
+    {
+      "type": "verdict-headline",
+      "title": "〇 · 问题本质",
+      "accent": "danger",
+      "tag": "预期错配",
+      "headline": "页面把「最强 78LB 吸力 / 2400gf 磁力 / -40~300°F / 9999+ 耐久」承诺拉满，==却恰好在这些点上集中翻车==——吸不住掉落、高温融化、塑料断裂、隔壳磁力不足。预期拉到天花板、体验跟不上，且全页**无「适合谁 / 表面要求」前置筛选**。"
+    },
+    {
+      "type": "kv-table",
+      "title": "📋 一 · 基础信息卡",
+      "specs_from_metadata": true,
+      "specs_title": "产品参数（自 Amazon 参数表自动提取）",
+      "rows": [
+        [
+          "ASIN",
+          "B0DN1S1YLV"
+        ],
+        [
+          "品牌 / 星级",
+          "ANDERY / 4.4 ★（21443 评价）"
+        ],
+        [
+          "类目排名",
+          "#1 in Cell Phone Automobile Cradles（#28 in Cell Phones & Accessories）"
+        ],
+        [
+          "主报价",
+          "$25.58 USD（available · 原价 $35.99）"
+        ],
+        [
+          "变体（色 / 码）",
+          "2 色（Carbon Fiber / White）/ 0 码"
+        ],
+        [
+          "套图数 / A+ 模块数",
+          "6 / 7（含生活场景收尾图 × 1）"
+        ]
+      ]
+    },
+    {
+      "type": "tag-cards",
+      "title": "🎨 二 · 风格五标签 · 视觉摘要",
+      "items": [
+        {
+          "name": "色彩应用",
+          "pills": [
+            "碳纤维黑",
+            "电光蓝",
+            "红色温度点缀"
+          ],
+          "swatches": [
+            "#1a1a1a",
+            "#2f8fff",
+            "#e23b2e"
+          ],
+          "desc": "深色为底 + 电光蓝强调色，硬核科技调**统一**"
+        },
+        {
+          "name": "模特 / 受众",
+          "pills": [
+            "男性向",
+            "通勤车主"
+          ],
+          "desc": "仅 A+ 末屏一位墨镜男性驾驶者，主打日常开车人群"
+        },
+        {
+          "name": "摄影风格",
+          "pills": [
+            "棚拍特写",
+            "CG 合成"
+          ],
+          "desc": "产品特写 + 磁力线 / 散热气流 / 电光渲染背景"
+        },
+        {
+          "name": "整体调性",
+          "pills": [
+            "参数驱动",
+            "最强营销语气"
+          ],
+          "desc": "硬核工业感，以峰值数字证明实力"
+        },
+        {
+          "name": "拍摄方式",
+          "pills": [
+            "3D 渲染",
+            "真实场景仅 1 张"
+          ],
+          "desc": "产品渲染 / 棚拍为主，生活场景图占比极低"
+        }
+      ]
+    },
+    {
+      "type": "step-ladder",
+      "title": "📌 三-1 · 卖点排序 · 三层递进",
+      "items": [
+        {
+          "badge": "1",
+          "name": "强吸力",
+          "desc": "78LB 真空旋锁吸盘 + 4 层 nano gel，**45% 提升**、9999+ 耐久测试"
+        },
+        {
+          "badge": "2",
+          "name": "强磁力",
+          "desc": "22 颗 N55 磁铁、2400gf，比标准磁铁强 **200%**"
+        },
+        {
+          "badge": "3",
+          "name": "360° 可调 + 广兼容",
+          "desc": "双轴折叠；iPhone 12-17 / MagSafe / 含磁环兼容非 MagSafe"
+        }
+      ]
+    },
+    {
+      "type": "info-layers",
+      "title": "🪜 三-2 · 信息层级 · A+ 分层拆解",
+      "items": [
+        {
+          "layer": "第一层",
+          "name": "主体写真 / 视觉风格",
+          "desc": "碳纤维圆环特写 + 「Magnetic X Vacuum Suction」开篇",
+          "color": "#2f8fff"
+        },
+        {
+          "layer": "第二层",
+          "name": "技术 / 场景展示",
+          "desc": "Nano 吸盘 / 真空锁 / 温度区间 / 360° 角度 / dash·panel·windshield 三场景",
+          "color": "#7a5cff"
+        },
+        {
+          "layer": "第三层",
+          "name": "信任状 / 详细信息",
+          "desc": "N55 磁力对比 + 「Enjoy Your Journey」生活场景 + 兼容性说明（MagSafe 壳需磁环）",
+          "color": "#e23b2e"
+        }
+      ]
+    },
+    {
+      "type": "two-column-list",
+      "title": "👥 四 · 用户视角 · 卖家话术 vs 消费者关注",
+      "columns": [
+        {
+          "title": "卖家强化词（峰值参数）",
+          "variant": "seller",
+          "bullets": [
+            "\"Strongest\" / \"78LB\"",
+            "\"2400gf\" / \"200% Stronger\"",
+            "\"9999+ tests\" / \"1s Easy Installation\"",
+            "\"360° Adjustable\""
+          ]
+        },
+        {
+          "title": "消费者真正关注（边界条件）",
+          "variant": "buyer",
+          "bullets": [
+            "==我的曲面 / 纹理仪表台能吸牢吗？==",
+            "夏天暴晒高温会不会失效 / 融化？",
+            "厚壳安卓大屏隔壳磁力够吗？",
+            "用几个月后还稳吗？"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "keyword-arch",
+      "title": "🔑 三-3 · 关键词架构（SIF 流量词反查）",
+      "metrics": [
+        {
+          "label": "流量词总数",
+          "value": "5,707",
+          "status": "info"
+        },
+        {
+          "label": "自然词 / 广告词",
+          "value": "2040 / 4506",
+          "status": "info"
+        },
+        {
+          "label": "自然流量占比",
+          "value": "80.5%",
+          "status": "ok"
+        },
+        {
+          "label": "付费流量占比",
+          "value": "14.8%",
+          "status": "info"
+        },
+        {
+          "label": "头部词周搜索量",
+          "value": "352,484",
+          "status": "info"
+        }
+      ],
+      "keywords": [
+        {
+          "kw": "car phone holder",
+          "kw_zh": "车载手机支架",
+          "nat_rank": 1,
+          "ad_rank": 17,
+          "search_vol": 117793,
+          "traffic_share_pct": 10.42,
+          "positions": [
+            "自然位",
+            "SP广告",
+            "推荐位"
+          ],
+          "markers": [
+            "主词",
+            "精准词"
+          ]
+        },
+        {
+          "kw": "phone holders for your car",
+          "kw_zh": "手机支架 车用",
+          "nat_rank": 1,
+          "ad_rank": 17,
+          "search_vol": 106569,
+          "traffic_share_pct": 9.94,
+          "positions": [
+            "自然位",
+            "SP广告",
+            "推荐位"
+          ],
+          "markers": [
+            "主词",
+            "精准词"
+          ]
+        },
+        {
+          "kw": "phone holder for car",
+          "kw_zh": "车载手机支架",
+          "nat_rank": 1,
+          "ad_rank": 1,
+          "search_vol": 79563,
+          "traffic_share_pct": 6.9,
+          "positions": [
+            "自然位",
+            "SP广告",
+            "推荐位"
+          ],
+          "markers": [
+            "主词",
+            "精准词"
+          ]
+        },
+        {
+          "kw": "car accessories",
+          "kw_zh": "汽车配件",
+          "nat_rank": 2,
+          "ad_rank": null,
+          "search_vol": 228509,
+          "traffic_share_pct": 3.97,
+          "positions": [
+            "自然位",
+            "视频广告"
+          ],
+          "markers": [
+            "精准词"
+          ]
+        },
+        {
+          "kw": "car phone mount",
+          "kw_zh": "汽车手机支架",
+          "nat_rank": 1,
+          "ad_rank": 1,
+          "search_vol": 52606,
+          "traffic_share_pct": 3.78,
+          "positions": [
+            "自然位",
+            "SP广告",
+            "推荐位"
+          ],
+          "markers": [
+            "精准词"
+          ]
+        },
+        {
+          "kw": "electronics",
+          "kw_zh": "电子产品",
+          "nat_rank": 6,
+          "ad_rank": null,
+          "search_vol": 352484,
+          "traffic_share_pct": 3.61,
+          "positions": [
+            "自然位"
+          ],
+          "markers": [
+            "精准词"
+          ]
+        },
+        {
+          "kw": "magsafe car mount",
+          "kw_zh": "magsafe汽车座",
+          "nat_rank": 1,
+          "ad_rank": 1,
+          "search_vol": 51478,
+          "traffic_share_pct": 3.14,
+          "positions": [
+            "自然位",
+            "SP广告",
+            "推荐位"
+          ],
+          "markers": [
+            "精准词"
+          ]
+        },
+        {
+          "kw": "phone mount for car",
+          "kw_zh": "车载手机支架",
+          "nat_rank": 2,
+          "ad_rank": 1,
+          "search_vol": 34782,
+          "traffic_share_pct": 2.81,
+          "positions": [
+            "自然位",
+            "SP广告",
+            "推荐位"
+          ],
+          "markers": [
+            "精准词"
+          ]
+        },
+        {
+          "kw": "magnetic phone holder for car",
+          "kw_zh": "磁性手机车载支架",
+          "nat_rank": 2,
+          "ad_rank": 1,
+          "search_vol": 24737,
+          "traffic_share_pct": 2.2,
+          "positions": [
+            "自然位",
+            "SP广告",
+            "推荐位"
+          ],
+          "markers": [
+            "精准词"
+          ]
+        },
+        {
+          "kw": "car accessories for women",
+          "kw_zh": "女性汽车配件",
+          "nat_rank": 8,
+          "ad_rank": null,
+          "search_vol": 78939,
+          "traffic_share_pct": 1.52,
+          "positions": [
+            "自然位"
+          ],
+          "markers": [
+            "精准词"
+          ]
+        }
+      ],
+      "note": "该 listing 流量以 **自然驱动** 为主（自然 80.5% / 付费 14.8%）。流量词表为周搜索量 Top 词，可定位本品应抢占的核心词与广告位空当。"
+    },
+    {
+      "type": "traffic-entry",
+      "title": "🚦 三-4 · 流量入口结构（SIF 曝光来源）",
+      "composition": [
+        {
+          "label": "自然搜索",
+          "ratio": 0.8049,
+          "color": "#2fae8f"
+        },
+        {
+          "label": "SP广告",
+          "ratio": 0.1203,
+          "color": "#3b82c4"
+        },
+        {
+          "label": "品牌广告",
+          "ratio": 0.0,
+          "color": "#8b5cf6"
+        },
+        {
+          "label": "视频广告",
+          "ratio": 0.028,
+          "color": "#d6457f"
+        },
+        {
+          "label": "推荐位",
+          "ratio": 0.0936,
+          "color": "#f0a539"
+        }
+      ],
+      "period": {
+        "total": null,
+        "in": 2008,
+        "out": 3052
+      },
+      "note": "曝光来源以 **自然搜索（口碑型，抗广告波动）** 为主。"
+    },
+    {
+      "type": "best-for-grid",
+      "title": "🎯 四-X · 适合谁 / 不适合谁 · 预期管理",
+      "best_for": [
+        {
+          "label": "干净平整光滑硬表面车主",
+          "hint": "dash / 挡风玻璃光滑面吸附最稳"
+        },
+        {
+          "label": "iPhone 12-17 MagSafe 用户",
+          "hint": "或愿贴随附磁环者"
+        },
+        {
+          "label": "讨厌侧夹式支架的通勤导航人群",
+          "hint": "不夹手机、不挡视线"
+        }
+      ],
+      "not_for": [
+        {
+          "label": "曲面 / 软包 / 纹理仪表台",
+          "hint": "吸不住差评高发人群"
+        },
+        {
+          "label": "不愿贴磁环的厚壳安卓大屏机",
+          "hint": "隔壳磁力不足"
+        },
+        {
+          "label": "长期暴晒高温停车场景",
+          "hint": "吸盘胶体高温衰减 / 融化"
+        }
+      ],
+      "note": "==当前页面未做此筛选==——无 Best For，表面要求与磁环兼容限制均后置到末屏。"
+    },
+    {
+      "type": "w5h2-grid",
+      "title": "🛒 四-Y · 客户购买行为（5W2H）",
+      "items": [
+        {
+          "key": "Who",
+          "zh": "谁在买",
+          "q": "目标买家是谁？",
+          "finding": "美国车主，**iPhone MagSafe 用户为主**（兼容安卓 + 磁环），通勤/导航人群",
+          "evidence": "评论自述 iPhone 16 Pro / Samsung S23 Ultra / Hilux 车主"
+        },
+        {
+          "key": "What",
+          "zh": "买什么",
+          "q": "买产品还是解决方案？",
+          "finding": "买的是「**开车时手机稳稳固定、导航不掉**」的确定性，不是支架本体",
+          "evidence": "好评 'phone stays in place so I can clearly see navigation'"
+        },
+        {
+          "key": "When",
+          "zh": "何时买",
+          "q": "购买时机？",
+          "finding": "装车即用 / 长途出行前；近期高频出单",
+          "evidence": "评论 'long drive' / 'five hour trip' 场景"
+        },
+        {
+          "key": "Where",
+          "zh": "在哪用",
+          "q": "使用场景？",
+          "finding": "仪表台 / 中控面板 / 挡风玻璃三场景 + 桌面",
+          "evidence": "页面 Dashboard·Panel·Windshield + 评论 'on my dash for months'"
+        },
+        {
+          "key": "Why",
+          "zh": "为何买",
+          "q": "核心动机 / 痛点？",
+          "finding": "想要「==强力不掉 + 不挡视线 + 不夹手机==」",
+          "evidence": "好评 'no annoying side clamps'；差评 'single bump sends your phone flying'"
+        },
+        {
+          "key": "How",
+          "zh": "怎么决策",
+          "q": "决策路径 / 顾虑？",
+          "finding": "看吸力/磁力数据 + 怕掉怕坏 + 纠结隔壳能否吸 + 看表面适配",
+          "evidence": "评论 'skeptical about claims'；隔壳磁力差评"
+        },
+        {
+          "key": "How much",
+          "zh": "花多少",
+          "q": "价格敏感度？",
+          "finding": "$25.58 多数觉得**值**，部分嫌「太贵又吸不住」",
+          "evidence": "好评 'well worth the money'；差评 'too pricey and it doesn't stick'"
+        }
+      ]
+    },
+    {
+      "type": "persona-cards",
+      "title": "👤 四-Z · 客户画像",
+      "items": [
+        {
+          "name": "通勤导航党 · Mike",
+          "emoji": "🚗",
+          "tags": [
+            "30-45岁",
+            "男性车主",
+            "iPhone MagSafe",
+            "中等价格敏感"
+          ],
+          "demographic": "每天开车通勤、强依赖手机 GPS 导航的上班族",
+          "scenario": "上下班通勤途中用导航、免提通话",
+          "motivation": "手机稳不晃、不挡视线、单手一秒上手",
+          "pain": "颠簸会不会飞、夏天暴晒会不会失效",
+          "quote": "Holds my iPhone 16 Pro with no wobbles… doesn't at all while driving, very sturdy."
+        },
+        {
+          "name": "长途 / 重度使用者 · Karen",
+          "emoji": "🧳",
+          "tags": [
+            "重度用车",
+            "大屏带壳重手机",
+            "看重耐久"
+          ],
+          "demographic": "常跑长途或租车自驾、对持久稳定要求高的用户",
+          "scenario": "五小时长途自驾、租车导航、夏季暴晒后用车",
+          "motivation": "长时间、高温、颠簸下也要稳稳固定",
+          "pain": "用几个月后吸盘失效、塑料铰链断裂、隔壳吸不住",
+          "quote": "After about six months, it just stopped sticking — in the middle of a five hour trip where I really needed it!"
+        }
+      ]
+    },
+    {
+      "type": "kano-model",
+      "title": "🎯 四-K · 客户卡诺模型（Kano）真实需求",
+      "groups": [
+        {
+          "kano": "must-be",
+          "items": [
+            {
+              "need": "吸盘长期粘得住、不自行脱落掉机",
+              "evidence": "差评「吸不住/掉落」42 条@1.29★，aspect「吸盘脱落」61 条"
+            },
+            {
+              "need": "磁环铰链塑料件不断裂",
+              "evidence": "差评「易坏/断裂」38 条@1.55★，'hinge snapped off, phone slamming down'"
+            },
+            {
+              "need": "隔着手机壳也能稳吸",
+              "evidence": "差评「磁力弱/隔壳滑落」9-16 条，'not strong enough through its case'"
+            }
+          ]
+        },
+        {
+          "kano": "one-dimensional",
+          "items": [
+            {
+              "need": "吸力 / 磁力越强越满意",
+              "evidence": "好评「吸力强」27 条@4.59★、「磁吸强」29 条@4.55★"
+            },
+            {
+              "need": "角度调节越自由、支臂越长越好",
+              "evidence": "好评「角度可调/便携」14 条@4.64★；中评 'wish the arm was longer'"
+            }
+          ]
+        },
+        {
+          "kano": "attractive",
+          "items": [
+            {
+              "need": "一秒安装、单手取放、无侧夹不挡视线",
+              "evidence": "好评惊喜 'no annoying side clamps' / 'attaches in one second'"
+            }
+          ]
+        },
+        {
+          "kano": "reverse",
+          "items": [
+            {
+              "need": "78LB/2400gf/300°F「最强」极限数字过度营销，真实体验跟不上反招黑",
+              "evidence": "高温融化差评 + 'WRONG… I broke two nails removing it'"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "dev-watchpoints",
+      "title": "🛠 四-D · 产品开发注意点",
+      "items": [
+        {
+          "priority": "P0",
+          "category": "must-fix",
+          "point": "升级吸盘胶体耐高温配方 + 主图前置「干净平整光滑硬表面」安装要求；加固磁环铰链塑料件",
+          "rationale": "吸不住 42 条@1.29★ + 高温融化 + 易坏断裂 38 条，==Kano 基本型失守=="
+        },
+        {
+          "priority": "P1",
+          "category": "improve",
+          "point": "提升隔壳磁吸力 / 随附更强磁环覆盖厚壳大屏机；加长并增加支臂自由度",
+          "rationale": "隔壳磁力弱差评 9-16 条 + 中评 'arm longer'，期望型拉分"
+        },
+        {
+          "priority": "P2",
+          "category": "innovate",
+          "point": "把「一秒上手 + 无侧夹 + 不挡视线」做成主卖点并主图演示；提供曲面/纹理表面适配方案",
+          "rationale": "好评惊喜点 + 评论反复纠结曲面 dash，兴奋型爆点"
+        }
+      ]
+    },
+    {
+      "type": "metric-grid",
+      "title": "🏷 五 · 品牌沉淀现状",
+      "items": [
+        {
+          "label": "Logo 出现位置",
+          "value": "套图 1/3/4/5 + A+ 第 6 模块（ANDERY N55）",
+          "hint": "多屏露出但多依附产品本体",
+          "status": "info"
+        },
+        {
+          "label": "品牌识别度",
+          "value": "中等偏上",
+          "hint": "字标频次高、圆环造型有记忆点",
+          "status": "warn"
+        },
+        {
+          "label": "视觉锤",
+          "value": "雏形 · 未完全建立",
+          "hint": "碳纤维+电光蓝+圆环可作雏形，缺统一品牌图形系统",
+          "status": "warn"
+        }
+      ]
+    },
+    {
+      "type": "review-sentiment",
+      "title": "💬 六 · 评论情感解析 · 数据印证",
+      "histogram": [
+        {
+          "star": 5,
+          "percent": 74.0
+        },
+        {
+          "star": 4,
+          "percent": 11.0
+        },
+        {
+          "star": 3,
+          "percent": 6.0
+        },
+        {
+          "star": 2,
+          "percent": 2.0
+        },
+        {
+          "star": 1,
+          "percent": 7.0
+        }
+      ],
+      "positive_keywords": [
+        "固定稳/吸力强 27条@4.59★",
+        "磁吸强 MagSafe 29条@4.55★",
+        "做工好/物有所值 37条@4.59★",
+        "安装简便 18条@4.56★",
+        "角度可调便携 14条@4.64★"
+      ],
+      "critical_keywords": [
+        "吸不住/掉落 42条@1.29★",
+        "易坏/断裂 38条@1.55★",
+        "退货/浪费钱 39条@1.38★",
+        "磁力弱/隔壳滑落 9-16条@2.0★",
+        "高温融化 4-5条@1.5★"
+      ],
+      "real_voice": [
+        {
+          "stars": 1,
+          "variation": "Color: Carbon Fiber",
+          "text": "Broke after less than a year — the plastic holding the hinge of the magnet ring snapped off and now it won't hold its position (phone keeps slamming down onto dashboard)."
+        },
+        {
+          "stars": 2,
+          "variation": "Color: Carbon Fiber",
+          "text": "I loved it while it worked. After about six months, it just stopped sticking — in the middle of a five hour trip where I really needed it!"
+        },
+        {
+          "stars": 2,
+          "variation": "Color: Carbon Fiber",
+          "text": "The magnet is not strong enough to hold my phone through its case, making it useless unless I want to drive without my phone case."
+        }
+      ],
+      "gap_table": [
+        {
+          "page_says": "78LB Strongest Suction / 9999+ durability tests",
+          "review_says": "==吸不住、几个月后停止粘附、单个坑洼就把手机甩飞=="
+        },
+        {
+          "page_says": "Withstands -40°F to 300°F",
+          "review_says": "==仪表台高温把胶体融化、不再粘=="
+        },
+        {
+          "page_says": "2400gf Strongest Magnetic / 支持 50 部手机",
+          "review_says": "==隔着手机壳磁力不足，必须裸机才稳=="
+        }
+      ],
+      "summary": "**全局主口径 4.4★ / 21443 评价，低星比仅 9%**，口碑稳健；本次 LinkFox 抓取目标 ASIN 样本 500 条因星级配额各 100 偏置，样本均分 3.0★、低星比 40%，==仅用于挖抱怨主题，不代表整体口碑==。样本近 90 天低星比 43.6% vs 90 天前 36%（+7.6pct），耐久口碑有下滑信号。"
+    },
+    {
+      "type": "score-cards",
+      "title": "⭐ 七 · 关键评分（V2 六维 · 加权总分 3.2 / 5.0）",
+      "items": [
+        {
+          "name": "视觉一致性",
+          "score": "4.0 ★",
+          "value": 4.0,
+          "max": 5,
+          "comment": "黑/碳纤维 + 电光蓝贯穿套图与 A+，调子**统一**；圆环造型一致，仅末屏生活图略亮属合理过渡"
+        },
+        {
+          "name": "信息层级",
+          "score": "3.5 ★",
+          "value": 3.5,
+          "max": 5,
+          "comment": "A+ 7 模块有递进，但==套图与 A+ 卖点重叠较多==，清晰度被冗余稀释"
+        },
+        {
+          "name": "图文契合度",
+          "score": "3.5 ★",
+          "value": 3.5,
+          "max": 5,
+          "comment": "78LB/2400gf/N55/360° 数据多有画面承接；但极限数字以渲染图叠加呈现，缺可信场景验证"
+        },
+        {
+          "name": "连贯叙事效率",
+          "score": "3.5 ★",
+          "value": 3.5,
+          "max": 5,
+          "comment": "顺序读得下来，但吸力/磁力/角度/三场景==重复出现==，叙事冗余"
+        },
+        {
+          "name": "品牌沉淀",
+          "score": "3.5 ★",
+          "value": 3.5,
+          "max": 5,
+          "comment": "ANDERY 字标多屏露出、圆环有记忆点，但**字标多依附产品本体**，视觉锤仅雏形"
+        },
+        {
+          "name": "预期管理 / 用户筛选",
+          "score": "2.0 ★",
+          "value": 2.0,
+          "max": 5,
+          "comment": "==全页无 Best For / 表面要求前置筛选==；极限承诺恰是核心差评翻车点；兼容限制后置——结构性预期错配，刚性锚点限分"
+        }
+      ]
+    },
+    {
+      "type": "action-cards",
+      "title": "✅ 八 · 行动结论 · 优势 / 失误 / 借鉴 / 规避",
+      "items": [
+        {
+          "variant": "good",
+          "title": "✓ 优势亮点",
+          "bullets": [
+            "深色碳纤维 + 电光蓝科技调统一，**视觉一致性高**，圆环造型有记忆点",
+            "数据化卖点（78LB / 2400gf / N55 / 360°）大多有画面承接，图文契合度较好",
+            "三安装场景 + 兼容性覆盖完整，全局 4.4★ / 21443 评价口碑稳健"
+          ]
+        },
+        {
+          "variant": "bad",
+          "title": "✗ 不足问题",
+          "bullets": [
+            "==预期管理失误==：极限承诺（78LB/300°F/2400gf）恰好是核心差评翻车点（吸不住 42 条@1.29★、高温融化、断裂 38 条、隔壳磁力不足），且无「适合谁/表面要求」前置筛选",
+            "卖点重复冗余：吸力/磁力/角度/三场景在套图与 A+ 反复出现，叙事效率被稀释",
+            "兼容性硬限制后置：「均需磁环」藏到末屏，易引发买回吸不牢错配差评",
+            "口碑下滑信号：样本近 90 天低星比升至 43.6%（90 天前 36%）"
+          ]
+        },
+        {
+          "variant": "borrow",
+          "title": "✓ 可借鉴点",
+          "bullets": [
+            "==文案级 Best For 4 条==（前置套图第 2 张）：'Best for: ① Clean, flat, smooth dashboards & windshields ② iPhone 12-17 MagSafe (or any phone + included ring) ③ Daily commute & GPS navigation ④ Drivers who hate side-clamp mounts' —— 主动挡掉曲面/脏面/厚壳错配用户",
+            "把「-40°F to 300°F」改写为可信场景化承诺：'Stays put through summer heat on the dash'，避免极限数字被高温融化差评反噬",
+            "套图与 A+ 去重分工：套图只打 3 个核心承诺，A+ 承接技术证据，砍掉重复模块"
+          ]
+        },
+        {
+          "variant": "avoid",
+          "title": "✗ 规避方向",
+          "bullets": [
+            "避免「78LB Strongest / 2400gf Strongest」无边界条件的极限数字堆叠——评论恰在此翻车",
+            "避免把「非 MagSafe 需磁环 / MagSafe 壳也需磁环」硬限制藏到最后一屏",
+            "避免 0 张「安装表面要求 / 正确安装演示」——这是吸不住差评的根源"
+          ]
+        }
+      ]
+    }
+  ]
+}

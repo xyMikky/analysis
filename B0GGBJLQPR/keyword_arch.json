@@ -1,0 +1,232 @@
+{
+  "asin": "B0GGBJLQPR",
+  "country": "US",
+  "returned": 100,
+  "top_kw_sv": 117793,
+  "top_keywords": [
+    {
+      "kw": "car phone holder",
+      "kw_zh": "车载手机支架",
+      "nat_rank": null,
+      "ad_rank": 6,
+      "search_vol": 117793,
+      "traffic_share_pct": 25.72,
+      "positions": [
+        "SP广告",
+        "推荐位"
+      ],
+      "markers": [
+        "主词"
+      ]
+    },
+    {
+      "kw": "phone holder for car",
+      "kw_zh": "车载手机支架",
+      "nat_rank": null,
+      "ad_rank": 4,
+      "search_vol": 79563,
+      "traffic_share_pct": 8.74,
+      "positions": [
+        "SP广告",
+        "推荐位"
+      ],
+      "markers": [
+        "主词"
+      ]
+    },
+    {
+      "kw": "phone holder",
+      "kw_zh": "手机支架",
+      "nat_rank": null,
+      "ad_rank": 6,
+      "search_vol": 32313,
+      "traffic_share_pct": 6.87,
+      "positions": [
+        "SP广告",
+        "推荐位"
+      ],
+      "markers": [
+        "主词"
+      ]
+    },
+    {
+      "kw": "car phone mount",
+      "kw_zh": "汽车手机支架",
+      "nat_rank": 34,
+      "ad_rank": 3,
+      "search_vol": 52606,
+      "traffic_share_pct": 4.58,
+      "positions": [
+        "自然位",
+        "SP广告",
+        "推荐位"
+      ],
+      "markers": []
+    },
+    {
+      "kw": "phone mount for car",
+      "kw_zh": "车载手机支架",
+      "nat_rank": null,
+      "ad_rank": 3,
+      "search_vol": 34782,
+      "traffic_share_pct": 4.31,
+      "positions": [
+        "SP广告",
+        "推荐位"
+      ],
+      "markers": []
+    },
+    {
+      "kw": "phone holders for your car",
+      "kw_zh": "手机支架 车用",
+      "nat_rank": null,
+      "ad_rank": 4,
+      "search_vol": 106569,
+      "traffic_share_pct": 3.65,
+      "positions": [
+        "SP广告",
+        "推荐位"
+      ],
+      "markers": []
+    },
+    {
+      "kw": "hypermount phone mount",
+      "kw_zh": "hypermount手机支架",
+      "nat_rank": 20,
+      "ad_rank": null,
+      "search_vol": 11707,
+      "traffic_share_pct": 3.41,
+      "positions": [
+        "自然位"
+      ],
+      "markers": [
+        "精准词"
+      ]
+    },
+    {
+      "kw": "car mount for iphone",
+      "kw_zh": "iPhone车载支架",
+      "nat_rank": 27,
+      "ad_rank": 6,
+      "search_vol": 15742,
+      "traffic_share_pct": 3.38,
+      "positions": [
+        "自然位",
+        "SP广告",
+        "推荐位"
+      ],
+      "markers": [
+        "精准词"
+      ]
+    },
+    {
+      "kw": "statik phone mount",
+      "kw_zh": "静态电话支架",
+      "nat_rank": 25,
+      "ad_rank": 3,
+      "search_vol": 7545,
+      "traffic_share_pct": 2.83,
+      "positions": [
+        "自然位",
+        "SP广告",
+        "推荐位"
+      ],
+      "markers": [
+        "长尾词"
+      ]
+    },
+    {
+      "kw": "statik hypermount",
+      "kw_zh": "静态超挂载",
+      "nat_rank": 20,
+      "ad_rank": 4,
+      "search_vol": 3752,
+      "traffic_share_pct": 2.75,
+      "positions": [
+        "自然位",
+        "SP广告"
+      ],
+      "markers": [
+        "精准词"
+      ]
+    },
+    {
+      "kw": "hypermount",
+      "kw_zh": "hypermount",
+      "nat_rank": 10,
+      "ad_rank": 2,
+      "search_vol": 2494,
+      "traffic_share_pct": 1.54,
+      "positions": [
+        "自然位",
+        "SP广告"
+      ],
+      "markers": [
+        "精准词"
+      ]
+    },
+    {
+      "kw": "hyper mount",
+      "kw_zh": "超级支架",
+      "nat_rank": 10,
+      "ad_rank": 4,
+      "search_vol": 2560,
+      "traffic_share_pct": 1.31,
+      "positions": [
+        "自然位",
+        "SP广告"
+      ],
+      "markers": [
+        "精准词"
+      ]
+    },
+    {
+      "kw": "phone holder car",
+      "kw_zh": "汽车手机支架",
+      "nat_rank": 31,
+      "ad_rank": 6,
+      "search_vol": 5939,
+      "traffic_share_pct": 1.06,
+      "positions": [
+        "自然位",
+        "SP广告",
+        "推荐位"
+      ],
+      "markers": []
+    },
+    {
+      "kw": "carmount",
+      "kw_zh": "车载支架",
+      "nat_rank": 28,
+      "ad_rank": 6,
+      "search_vol": 4247,
+      "traffic_share_pct": 1.04,
+      "positions": [
+        "自然位",
+        "SP广告"
+      ],
+      "markers": [
+        "精准词"
+      ]
+    },
+    {
+      "kw": "magnetic car phone holder",
+      "kw_zh": "磁性汽车手机支架",
+      "nat_rank": 28,
+      "ad_rank": null,
+      "search_vol": 5277,
+      "traffic_share_pct": 0.84,
+      "positions": [
+        "自然位"
+      ],
+      "markers": [
+        "长尾词"
+      ]
+    }
+  ],
+  "organic_share": 0.2559,
+  "paid_share": 0.3222,
+  "total_kw": 672,
+  "nf_count": 253,
+  "ad_count": 356.0
+}

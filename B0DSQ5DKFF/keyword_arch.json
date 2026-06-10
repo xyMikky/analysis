@@ -1,0 +1,234 @@
+{
+  "asin": "B0DSQ5DKFF",
+  "country": "US",
+  "returned": 100,
+  "top_kw_sv": 135715,
+  "top_keywords": [
+    {
+      "kw": "car phone holder",
+      "kw_zh": "车载手机支架",
+      "nat_rank": 18,
+      "ad_rank": null,
+      "search_vol": 117793,
+      "traffic_share_pct": 13.48,
+      "positions": [
+        "自然位",
+        "视频广告"
+      ],
+      "markers": [
+        "主词",
+        "精准词"
+      ]
+    },
+    {
+      "kw": "phone holders for your car",
+      "kw_zh": "手机支架 车用",
+      "nat_rank": 14,
+      "ad_rank": null,
+      "search_vol": 106569,
+      "traffic_share_pct": 9.46,
+      "positions": [
+        "自然位",
+        "视频广告"
+      ],
+      "markers": [
+        "主词",
+        "精准词"
+      ]
+    },
+    {
+      "kw": "phone holder for car",
+      "kw_zh": "车载手机支架",
+      "nat_rank": 27,
+      "ad_rank": null,
+      "search_vol": 79563,
+      "traffic_share_pct": 8.55,
+      "positions": [
+        "自然位",
+        "视频广告"
+      ],
+      "markers": [
+        "主词",
+        "精准词"
+      ]
+    },
+    {
+      "kw": "soporte de telefono para carro",
+      "kw_zh": "车用电话支架",
+      "nat_rank": 8,
+      "ad_rank": null,
+      "search_vol": 13186,
+      "traffic_share_pct": 2.96,
+      "positions": [
+        "自然位",
+        "视频广告"
+      ],
+      "markers": [
+        "精准词"
+      ]
+    },
+    {
+      "kw": "phone mount for car",
+      "kw_zh": "车载手机支架",
+      "nat_rank": 22,
+      "ad_rank": null,
+      "search_vol": 34782,
+      "traffic_share_pct": 2.26,
+      "positions": [
+        "自然位",
+        "视频广告"
+      ],
+      "markers": [
+        "精准词"
+      ]
+    },
+    {
+      "kw": "cell phone car mount",
+      "kw_zh": "手机车载支架",
+      "nat_rank": 22,
+      "ad_rank": null,
+      "search_vol": 25090,
+      "traffic_share_pct": 2.05,
+      "positions": [
+        "自然位",
+        "视频广告"
+      ],
+      "markers": [
+        "精准词"
+      ]
+    },
+    {
+      "kw": "car phone mount",
+      "kw_zh": "汽车手机支架",
+      "nat_rank": 30,
+      "ad_rank": null,
+      "search_vol": 52606,
+      "traffic_share_pct": 2.04,
+      "positions": [
+        "自然位",
+        "视频广告"
+      ],
+      "markers": []
+    },
+    {
+      "kw": "magnetic phone holder",
+      "kw_zh": "磁性手机支架",
+      "nat_rank": 38,
+      "ad_rank": null,
+      "search_vol": 21616,
+      "traffic_share_pct": 1.5,
+      "positions": [
+        "自然位"
+      ],
+      "markers": [
+        "精准词"
+      ]
+    },
+    {
+      "kw": "phone mount",
+      "kw_zh": "手机支架",
+      "nat_rank": 20,
+      "ad_rank": null,
+      "search_vol": 15030,
+      "traffic_share_pct": 1.43,
+      "positions": [
+        "自然位",
+        "视频广告"
+      ],
+      "markers": [
+        "精准词"
+      ]
+    },
+    {
+      "kw": "phone car mount",
+      "kw_zh": "手机车载安装",
+      "nat_rank": 30,
+      "ad_rank": null,
+      "search_vol": 10560,
+      "traffic_share_pct": 1.42,
+      "positions": [
+        "自然位",
+        "视频广告"
+      ],
+      "markers": [
+        "精准词"
+      ]
+    },
+    {
+      "kw": "magsafe car mount",
+      "kw_zh": "magsafe汽车座",
+      "nat_rank": 33,
+      "ad_rank": null,
+      "search_vol": 51478,
+      "traffic_share_pct": 1.13,
+      "positions": [
+        "自然位"
+      ],
+      "markers": []
+    },
+    {
+      "kw": "magnetic phone holder for car",
+      "kw_zh": "磁性手机车载支架",
+      "nat_rank": 30,
+      "ad_rank": null,
+      "search_vol": 24737,
+      "traffic_share_pct": 1.12,
+      "positions": [
+        "自然位"
+      ],
+      "markers": [
+        "精准词"
+      ]
+    },
+    {
+      "kw": "accesorios para carro",
+      "kw_zh": "汽车配件",
+      "nat_rank": 67,
+      "ad_rank": null,
+      "search_vol": 13121,
+      "traffic_share_pct": 1.08,
+      "positions": [
+        "自然位",
+        "视频广告"
+      ],
+      "markers": [
+        "精准词"
+      ]
+    },
+    {
+      "kw": "soporte para celular para carro",
+      "kw_zh": "车用手机支架",
+      "nat_rank": 9,
+      "ad_rank": null,
+      "search_vol": 4035,
+      "traffic_share_pct": 1.07,
+      "positions": [
+        "自然位",
+        "视频广告"
+      ],
+      "markers": [
+        "长尾词"
+      ]
+    },
+    {
+      "kw": "porta celular para carro",
+      "kw_zh": "车用便携手机架",
+      "nat_rank": 9,
+      "ad_rank": null,
+      "search_vol": 4287,
+      "traffic_share_pct": 0.85,
+      "positions": [
+        "自然位",
+        "视频广告"
+      ],
+      "markers": [
+        "长尾词"
+      ]
+    }
+  ],
+  "organic_share": 0.7307,
+  "paid_share": 0.2687,
+  "total_kw": 1784,
+  "nf_count": 1118,
+  "ad_count": 1130.0
+}

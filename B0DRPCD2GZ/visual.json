@@ -1,0 +1,867 @@
+{
+  "hero": {
+    "title": "📊 Amazon 竞品分析看板",
+    "subtitle": "REOKILY · 车载 MagSafe 磁吸手机支架 · B0DRPCD2GZ"
+  },
+  "summary": [
+    {
+      "icon": "🏷",
+      "label": "品牌",
+      "value": "REOKILY"
+    },
+    {
+      "icon": "⭐",
+      "label": "星级 / 评价",
+      "value": "4.3 ★ / 3706"
+    },
+    {
+      "icon": "💲",
+      "label": "价格",
+      "value": "$23.98"
+    },
+    {
+      "icon": "📦",
+      "label": "套图 / A+",
+      "value": "6 / 7"
+    },
+    {
+      "icon": "🎯",
+      "label": "加权总分",
+      "value": "3.0 / 5.0"
+    }
+  ],
+  "summary_notes": [
+    {
+      "icon": "📊",
+      "label": "类目排名",
+      "value": "#7 in Cell Phone Automobile Cradles · #598 Cell Phones & Accessories"
+    }
+  ],
+  "hide_full_markdown": true,
+  "sections": [
+    {
+      "type": "verdict-headline",
+      "title": "〇 · 问题本质",
+      "accent": "danger",
+      "tag": "预期管理失败",
+      "headline": "页面把「96/98 LBS 超强吸力、越颠越牢」打到极致，==却没把「只适合完全平整光滑面、纹理仪表台必用胶垫、高温会失吸」这条最致命的体验边界前置化解==——样本第一大抱怨恰恰就是吸不住、掉落。"
+    },
+    {
+      "type": "kv-table",
+      "title": "📋 一 · 基础信息卡",
+      "specs_from_metadata": true,
+      "specs_title": "产品参数（自 Amazon 参数表自动提取）",
+      "rows": [
+        [
+          "ASIN",
+          "B0DRPCD2GZ"
+        ],
+        [
+          "品牌 / 星级",
+          "REOKILY / 4.3 ★（3706 评价）"
+        ],
+        [
+          "类目排名",
+          "#7 in Cell Phone Automobile Cradles（#598 Cell Phones & Accessories）"
+        ],
+        [
+          "主报价",
+          "$23.98 USD（available）"
+        ],
+        [
+          "变体",
+          "3 色（Black / Silverblack / White）/ 0 码"
+        ],
+        [
+          "套图数 / A+ 模块数",
+          "6 / 7（视频封面未检出）"
+        ]
+      ]
+    },
+    {
+      "type": "tag-cards",
+      "title": "🎨 二 · 风格五标签 · 视觉摘要",
+      "items": [
+        {
+          "name": "色彩应用",
+          "pills": [
+            "科技黑",
+            "金属银",
+            "暖车内"
+          ],
+          "swatches": [
+            "#1a1a1a",
+            "#8a8a8a",
+            "#caa57a"
+          ],
+          "desc": "套图深色棚拍微距，A+ 混入暖色车内与明亮生活 tab，整体偏冷工业调"
+        },
+        {
+          "name": "模特 / 受众",
+          "pills": [
+            "通用驾驶",
+            "Home/Exercising/Travel"
+          ],
+          "desc": "通用驾驶人群，A+ 出现生活化手部使用场景"
+        },
+        {
+          "name": "摄影风格",
+          "pills": [
+            "产品微距",
+            "车内实景",
+            "信息图"
+          ],
+          "desc": "棚拍微距 + 车内合成 + 兼容性网格，**信息图占比高**"
+        },
+        {
+          "name": "整体调性",
+          "pills": [
+            "功能导向",
+            "参数堆叠"
+          ],
+          "desc": "强调 98 LBS / N55 磁铁 / 180°-360° 的「硬核吸力」叙事"
+        },
+        {
+          "name": "拍摄方式",
+          "pills": [
+            "特写",
+            "位置示意",
+            "网格图"
+          ],
+          "desc": "产品特写 + 安装位置示意 + 机型兼容网格"
+        }
+      ]
+    },
+    {
+      "type": "step-ladder",
+      "title": "📌 三-1 · 卖点排序 · 三层递进",
+      "items": [
+        {
+          "badge": "1",
+          "name": "超强真空吸力 + 手拧锁定",
+          "desc": "96/98 LBS、「越颠越牢」，主打物理吸附上限"
+        },
+        {
+          "badge": "2",
+          "name": "N52/N55 强磁 MagSafe 兼容",
+          "desc": "信号 / 充电友好，18N 磁力固定"
+        },
+        {
+          "badge": "3",
+          "name": "360° 三轴稳定 + 多表面适配",
+          "desc": "含胶垫，广泛机型兼容"
+        }
+      ]
+    },
+    {
+      "type": "info-layers",
+      "title": "🪜 三-2 · 信息层级 · A+ 分层拆解",
+      "items": [
+        {
+          "layer": "第一层",
+          "name": "主体写真 / 视觉风格",
+          "desc": "2026 Upgraded「Snap & Go」车内使用首图 + 产品微距",
+          "color": "#1a1a1a"
+        },
+        {
+          "layer": "第二层",
+          "name": "功能与定位展示",
+          "desc": "车内安装位置图 + 180°/360° 旋转 + 98 LBS 锁扣 + N55 磁铁",
+          "color": "#3a5a8a"
+        },
+        {
+          "layer": "第三层",
+          "name": "信任状 / 兼容警告",
+          "desc": "磁环使用要求 +「Cases CANNOT be used」兼容性网格",
+          "color": "#8a6a3a"
+        }
+      ]
+    },
+    {
+      "type": "two-column-list",
+      "title": "👥 四 · 用户视角 · 卖家话术 vs 消费者关注",
+      "columns": [
+        {
+          "title": "卖家强化的诉求词",
+          "variant": "seller",
+          "bullets": [
+            "96/98 LBS Ultra Suction",
+            "Rock-Solid Mounting for Any Drive",
+            "Twist-Lock · 越颠越牢",
+            "N55 Strong Rubidium Magnet · 18N",
+            "360° Rotation · Snap & Go"
+          ]
+        },
+        {
+          "title": "消费者真正焦虑（页面没正面回答）",
+          "variant": "buyer",
+          "bullets": [
+            "我的**软质/纹理/曲面仪表台**到底吸不吸得住？",
+            "夏天**高温暴晒**后吸盘和胶贴会不会失效掉机？",
+            "==卖家在证明吸力多强，买家在问「在我的车/我的面/我的气候下稳不稳」==",
+            "磁环胶贴会不会自己脱落、磁力够不够托住带壳手机？"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "keyword-arch",
+      "title": "🔑 三-3 · 关键词架构（SIF 流量词反查）",
+      "metrics": [
+        {
+          "label": "流量词总数",
+          "value": "1,559",
+          "status": "info"
+        },
+        {
+          "label": "自然词 / 广告词",
+          "value": "900 / 1104",
+          "status": "info"
+        },
+        {
+          "label": "自然流量占比",
+          "value": "69.9%",
+          "status": "ok"
+        },
+        {
+          "label": "付费流量占比",
+          "value": "29.4%",
+          "status": "info"
+        },
+        {
+          "label": "头部词周搜索量",
+          "value": "117,793",
+          "status": "info"
+        }
+      ],
+      "keywords": [
+        {
+          "kw": "car phone mount",
+          "kw_zh": "汽车手机支架",
+          "nat_rank": 30,
+          "ad_rank": 1,
+          "search_vol": 52606,
+          "traffic_share_pct": 6.26,
+          "positions": [
+            "自然位",
+            "SP广告"
+          ],
+          "markers": [
+            "主词",
+            "精准词"
+          ]
+        },
+        {
+          "kw": "car phone holder",
+          "kw_zh": "车载手机支架",
+          "nat_rank": 44,
+          "ad_rank": null,
+          "search_vol": 117793,
+          "traffic_share_pct": 4.77,
+          "positions": [
+            "自然位"
+          ],
+          "markers": [
+            "精准词"
+          ]
+        },
+        {
+          "kw": "phone mount",
+          "kw_zh": "手机支架",
+          "nat_rank": 17,
+          "ad_rank": 2,
+          "search_vol": 15030,
+          "traffic_share_pct": 4.34,
+          "positions": [
+            "自然位",
+            "SP广告"
+          ],
+          "markers": [
+            "精准词"
+          ]
+        },
+        {
+          "kw": "phone holders for your car",
+          "kw_zh": "手机支架 车用",
+          "nat_rank": 35,
+          "ad_rank": null,
+          "search_vol": 106569,
+          "traffic_share_pct": 3.88,
+          "positions": [
+            "自然位"
+          ],
+          "markers": [
+            "精准词"
+          ]
+        },
+        {
+          "kw": "suction phone mount",
+          "kw_zh": "吸盘手机支架",
+          "nat_rank": 5,
+          "ad_rank": 2,
+          "search_vol": 5060,
+          "traffic_share_pct": 2.38,
+          "positions": [
+            "自然位",
+            "SP广告"
+          ],
+          "markers": [
+            "长尾词"
+          ]
+        },
+        {
+          "kw": "phone holder for car",
+          "kw_zh": "车载手机支架",
+          "nat_rank": 40,
+          "ad_rank": null,
+          "search_vol": 79563,
+          "traffic_share_pct": 2.31,
+          "positions": [
+            "自然位"
+          ],
+          "markers": [
+            "精准词"
+          ]
+        },
+        {
+          "kw": "phone mount for car",
+          "kw_zh": "车载手机支架",
+          "nat_rank": 31,
+          "ad_rank": null,
+          "search_vol": 34782,
+          "traffic_share_pct": 2.19,
+          "positions": [
+            "自然位"
+          ],
+          "markers": [
+            "精准词"
+          ]
+        },
+        {
+          "kw": "soporte de telefono para carro",
+          "kw_zh": "车用电话支架",
+          "nat_rank": null,
+          "ad_rank": 2,
+          "search_vol": 13186,
+          "traffic_share_pct": 1.98,
+          "positions": [
+            "SP广告"
+          ],
+          "markers": []
+        },
+        {
+          "kw": "car phone holder mount",
+          "kw_zh": "汽车手机支架",
+          "nat_rank": 45,
+          "ad_rank": 2,
+          "search_vol": 17499,
+          "traffic_share_pct": 1.57,
+          "positions": [
+            "自然位",
+            "SP广告"
+          ],
+          "markers": [
+            "精准词"
+          ]
+        },
+        {
+          "kw": "phone holder",
+          "kw_zh": "手机支架",
+          "nat_rank": 48,
+          "ad_rank": null,
+          "search_vol": 32313,
+          "traffic_share_pct": 1.52,
+          "positions": [
+            "自然位"
+          ],
+          "markers": [
+            "精准词"
+          ]
+        }
+      ],
+      "note": "该 listing 流量以 **自然驱动** 为主（自然 69.9% / 付费 29.4%）。流量词表为周搜索量 Top 词，可定位本品应抢占的核心词与广告位空当。"
+    },
+    {
+      "type": "traffic-entry",
+      "title": "🚦 三-4 · 流量入口结构（SIF 曝光来源）",
+      "composition": [
+        {
+          "label": "自然搜索",
+          "ratio": 0.6989,
+          "color": "#2fae8f"
+        },
+        {
+          "label": "SP广告",
+          "ratio": 0.2473,
+          "color": "#3b82c4"
+        },
+        {
+          "label": "品牌广告",
+          "ratio": 0.0,
+          "color": "#8b5cf6"
+        },
+        {
+          "label": "视频广告",
+          "ratio": 0.0472,
+          "color": "#d6457f"
+        },
+        {
+          "label": "推荐位",
+          "ratio": 0.0133,
+          "color": "#f0a539"
+        }
+      ],
+      "period": {
+        "total": null,
+        "in": 425,
+        "out": 640
+      },
+      "note": "曝光来源以 **自然搜索（口碑型，抗广告波动）** 为主。"
+    },
+    {
+      "type": "best-for-grid",
+      "title": "🎯 四-X · 适合谁 / 不适合谁 · 预期管理",
+      "best_for": [
+        {
+          "label": "玻璃挡风 / 中控屏 / 完全平整光滑硬面用户",
+          "hint": "吸盘最稳的目标场景"
+        },
+        {
+          "label": "导航 / 外卖配送等单手秒取 + 任意角度刚需",
+          "hint": "Snap & Go 体验受益者"
+        },
+        {
+          "label": "已用 MagSafe 或愿贴磁环、追求强磁固定者"
+        }
+      ],
+      "not_for": [
+        {
+          "label": "软质 / 纹理 / 曲面仪表台、期望「任意面可吸」的用户",
+          "hint": "差评第一来源"
+        },
+        {
+          "label": "长期高温暴晒（佛州/中东）需长效粘附者"
+        },
+        {
+          "label": "想频繁挪位且不愿用一次性胶垫的用户"
+        }
+      ],
+      "note": "当前页面**部分做**了筛选（表面兼容图 / 磁环要求 / 不可用网格），但被超强吸力大字号承诺淹没，关键风险==未前置化解=="
+    },
+    {
+      "type": "w5h2-grid",
+      "title": "🛒 四-Y · 客户购买行为（5W2H）",
+      "items": [
+        {
+          "key": "Who",
+          "zh": "谁在买",
+          "q": "目标买家是谁？",
+          "finding": "**导航刚需司机、外卖/配送、长途出行者**为主，部分船用/家用复用",
+          "evidence": "评论 'delivery service provider' / 'use it in my car and in my boat'"
+        },
+        {
+          "key": "What",
+          "zh": "买什么",
+          "q": "买产品还是解决方案？",
+          "finding": "买的是「**手机稳稳固定 + 单手秒取**」的确定性，不是参数",
+          "evidence": "好评 'stays securely' / 'remove with one hand'"
+        },
+        {
+          "key": "When",
+          "zh": "何时买",
+          "q": "购买时机？",
+          "finding": "旧支架损坏/融化后的**替换性需求**，或长途出行前",
+          "evidence": "'my last phone holder…melted'"
+        },
+        {
+          "key": "Where",
+          "zh": "在哪用",
+          "q": "使用场景？",
+          "finding": "挡风玻璃 / 中控屏 / 仪表台为主，延伸船、家、办公",
+          "evidence": "A+ 位置图 + 多场景评论"
+        },
+        {
+          "key": "Why",
+          "zh": "为何买",
+          "q": "核心动机/痛点？",
+          "finding": "解决「==颠簸急刹手机飞、贴胶残留、磁力不足==」",
+          "evidence": "差评 'fell off going over bumps'"
+        },
+        {
+          "key": "How",
+          "zh": "怎么决策",
+          "q": "决策路径/顾虑？",
+          "finding": "看吸力数值与磁力承诺、纠结「我的表面能不能吸」、担心退货",
+          "evidence": "差评 'won't stick…Returning'"
+        },
+        {
+          "key": "How much",
+          "zh": "花多少",
+          "q": "价格敏感度？",
+          "finding": "$23.98 多数觉得**可接受**，吸不住时立刻转为「浪费钱」",
+          "evidence": "退货/浪费钱差评 38 条"
+        }
+      ]
+    },
+    {
+      "type": "persona-cards",
+      "title": "👤 四-Z · 客户画像",
+      "items": [
+        {
+          "name": "配送/导航重度司机 · Marcus",
+          "emoji": "🚚",
+          "tags": [
+            "30-50岁",
+            "外卖·网约车",
+            "全天用机",
+            "中等价格敏感"
+          ],
+          "demographic": "每天数小时在车里看导航与订单，频繁上下车",
+          "scenario": "单手把手机吸上磁环、到点一把取下、随时调角度避眩光",
+          "motivation": "颠簸路面绝不掉机 + 秒取秒贴的效率",
+          "pain": "球头太松撑不住、强吸力反而难调整",
+          "quote": "Hands down this is the best car phone holder in the category of functionality. Buy it!"
+        },
+        {
+          "name": "替换升级型买家 · Linda",
+          "emoji": "🔁",
+          "tags": [
+            "35-55岁",
+            "自驾通勤",
+            "重视耐用",
+            "玻璃挡风用户"
+          ],
+          "demographic": "上一只贴胶支架被高温融化/失效，转向吸盘+磁吸组合",
+          "scenario": "把支架吸在挡风玻璃或中控屏，MagSafe 直接吸附",
+          "motivation": "长效不掉、不留残胶、可复用",
+          "pain": "能不能扛住夏季高温、磁环胶贴会不会脱落",
+          "quote": "my last phone holder…melted and made a huge mess…I love that this holder has a locking suction cup."
+        },
+        {
+          "name": "纹理仪表台错配买家 · Dave",
+          "emoji": "😤",
+          "tags": [
+            "25-45岁",
+            "软质/纹理仪表台",
+            "期望任意面可吸",
+            "退货高风险"
+          ],
+          "demographic": "被「超强吸力/任意路况」吸引，却忽略「需完全平整光滑面」",
+          "scenario": "直接把吸盘按在纹理/软质仪表台 → 一会儿就鼓包脱落",
+          "motivation": "希望「贴哪都行、随便挪」",
+          "pain": "根本吸不住、用了胶垫也掉",
+          "quote": "Won't stick to anything in my car. I've tried every surface, it is a DUD. Returning."
+        }
+      ]
+    },
+    {
+      "type": "kano-model",
+      "title": "🎯 四-K · 客户卡诺模型（Kano）真实需求",
+      "groups": [
+        {
+          "kano": "must-be",
+          "items": [
+            {
+              "need": "在宣称的目标表面上持久吸附、不脱落（含颠簸与高温）",
+              "evidence": "吸盘脱落/掉落 61 条·均分 1.61·低星 86.9%；佛州高温 'base loses its grip…phone will fall'"
+            },
+            {
+              "need": "磁环胶贴牢固、不自行脱落",
+              "evidence": "'the metal ring comes right off the phone'"
+            },
+            {
+              "need": "表面/机型适配描述准确，与实际一致",
+              "evidence": "退货/浪费钱 38 条·均分 1.66"
+            }
+          ]
+        },
+        {
+          "kano": "one-dimensional",
+          "items": [
+            {
+              "need": "合规平整面上吸力越强越稳",
+              "evidence": "吸力强好评 13 条·4.23★ ↔ 磁力弱差评 16 条·1.94★"
+            },
+            {
+              "need": "球头阻尼「够稳又好调」的平衡",
+              "evidence": "角度可调好评 13 条 ↔ 撑不住角度/太stiff差评 12 条"
+            }
+          ]
+        },
+        {
+          "kano": "attractive",
+          "items": [
+            {
+              "need": "Snap & Go 单手秒吸秒取的爽感",
+              "evidence": "好评 'easy to mount and remove with one hand'"
+            },
+            {
+              "need": "车/船/家多场景复用 + 全配件开箱即用",
+              "evidence": "5★ 'car and boat'；做工/物有所值 20 条·4.1★"
+            }
+          ]
+        },
+        {
+          "kano": "reverse",
+          "items": [
+            {
+              "need": "吸力「过强」导致难移动 / 360° 太 stiff 反招黑",
+              "evidence": "5★ 'suction is way too strong…a nightmare to move'"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "dev-watchpoints",
+      "title": "🛠 四-D · 产品开发注意点",
+      "items": [
+        {
+          "priority": "P0",
+          "category": "must-fix",
+          "point": "重做吸盘对纹理/软质/曲面仪表台 + 高温暴晒的适配，并把适配边界前置到首图与标题级；强化磁环胶贴",
+          "rationale": "==吸盘脱落 61 条 + 退货 38 条 + 高温失吸真实原话==（Kano 基本型失守）"
+        },
+        {
+          "priority": "P1",
+          "category": "improve",
+          "point": "在合规平整面优化磁力分级与球头阻尼平衡，做到够稳又能单手调",
+          "rationale": "磁力弱 16 条 + 撑不住角度 12 条 vs 角度可调好评（期望型拉分）"
+        },
+        {
+          "priority": "P2",
+          "category": "innovate",
+          "point": "放大 Snap & Go 一手秒取 + 车/船/家多场景复用 + 全配件开箱即用，并给「过强吸力」一个轻松解锁设计",
+          "rationale": "配送一手取放 + 船用 5★ + 做工/值 20 条 + 反向型吐槽（兴奋型爆点）"
+        }
+      ]
+    },
+    {
+      "type": "metric-grid",
+      "title": "🏷 五 · 品牌沉淀现状",
+      "items": [
+        {
+          "label": "Logo 出现位置",
+          "value": "套图与 A+ 几乎不见 REOKILY 字标",
+          "status": "bad"
+        },
+        {
+          "label": "品牌识别度",
+          "value": "未建立——换任何车载支架品牌名都成立",
+          "status": "bad"
+        },
+        {
+          "label": "视觉锤",
+          "value": "无，==全靠 98 LBS 参数数字记忆==",
+          "status": "bad"
+        },
+        {
+          "label": "记忆点",
+          "value": "功能信息图强、品牌符号弱",
+          "status": "warn"
+        }
+      ]
+    },
+    {
+      "type": "review-sentiment",
+      "title": "💬 六 · 评论情感解析 · 数据印证",
+      "histogram": [
+        {
+          "star": 5,
+          "percent": 72.0
+        },
+        {
+          "star": 4,
+          "percent": 10.0
+        },
+        {
+          "star": 3,
+          "percent": 6.0
+        },
+        {
+          "star": 2,
+          "percent": 4.0
+        },
+        {
+          "star": 1,
+          "percent": 8.0
+        }
+      ],
+      "positive_keywords": [
+        {
+          "text": "吸力强 / 固定稳",
+          "level": 3
+        },
+        {
+          "text": "磁吸强 / MagSafe",
+          "level": 3
+        },
+        {
+          "text": "做工好 / 物有所值",
+          "level": 3
+        },
+        {
+          "text": "安装简便 / 易用",
+          "level": 2
+        },
+        {
+          "text": "角度可调 / 便携",
+          "level": 2
+        }
+      ],
+      "critical_keywords": [
+        {
+          "text": "吸不住 / 掉落",
+          "level": 3
+        },
+        {
+          "text": "退货 / 浪费钱",
+          "level": 3
+        },
+        {
+          "text": "易坏 / 断裂",
+          "level": 2
+        },
+        {
+          "text": "磁力弱 / 滑落",
+          "level": 2
+        },
+        {
+          "text": "高温失吸",
+          "level": 2
+        },
+        {
+          "text": "撑不住角度",
+          "level": 1
+        }
+      ],
+      "real_voice": [
+        {
+          "stars": 1,
+          "variation": "Color: Black",
+          "text": "Won't stick to anything in my car. I've tried every surface, it is a DUD. Returning."
+        },
+        {
+          "stars": 2,
+          "variation": "Color: Black",
+          "text": "I live in Florida, and when the car sits in the sun and gets hot inside, the base loses its grip…your phone…will fall onto the floor."
+        },
+        {
+          "stars": 3,
+          "variation": "Color: Black",
+          "text": "the metal ring…the adhesive is not strong enough…The metal ring comes right off the phone."
+        }
+      ],
+      "gap_table": [
+        {
+          "page_says": "96/98 LBS · Rock-Solid Mounting for Any Drive",
+          "review_says": "==won't stick to textured dashboard / lost suction after an hour and fell in my lap=="
+        },
+        {
+          "page_says": "越颠越牢（firmer when shaken）",
+          "review_says": "fell off / bubbled up on the dashboard"
+        },
+        {
+          "page_says": "N55 Strong Magnet · 18N",
+          "review_says": "magnet so weak your item will fall off just from gravity"
+        },
+        {
+          "page_says": "耐高温材质 / 长效",
+          "review_says": "base loses grip in summer heat / magnet came off, didn't last a year"
+        }
+      ],
+      "summary": "全局主口径 4.3★（3706 评价，1-2 星仅 12%），口碑稳健；抓取样本 368 条因星级配额偏置均分 2.49★、低星 54.3%，==仅用于挖抱怨主题==（吸不住/掉落、高温失吸、磁力弱），不代表整体口碑。样本近 90 天低星比升至 64.9% 需关注质量信号。"
+    },
+    {
+      "type": "score-cards",
+      "title": "⭐ 七 · 关键评分（V2 六维 · 加权总分 3.0 / 5.0）",
+      "items": [
+        {
+          "name": "视觉一致性",
+          "score": "3.5 ★",
+          "value": 3.5,
+          "max": 5,
+          "comment": "套图科技黑 + 微距统一，A+ 混入明亮生活 tab 与暖色车内大场景，**调子略跳**但整体协调"
+        },
+        {
+          "name": "信息层级",
+          "score": "3.5 ★",
+          "value": 3.5,
+          "max": 5,
+          "comment": "7 模块有递进（使用→位置图→旋转→吸力→磁铁→兼容警告），分段清晰，无信息泥潭"
+        },
+        {
+          "name": "图文契合度",
+          "score": "3.0 ★",
+          "value": 3.0,
+          "max": 5,
+          "comment": "多数 claim 有承接，但标题 96LBS 与图 98 LBS 数字打架，「Rock-Solid」承诺与「需平整面」免责并存造成==预期错配=="
+        },
+        {
+          "name": "连贯叙事效率",
+          "score": "3.5 ★",
+          "value": 3.5,
+          "max": 5,
+          "comment": "顺读成「场景→车内定位→功能→信任状」故事线，过渡自然"
+        },
+        {
+          "name": "品牌沉淀",
+          "score": "2.0 ★",
+          "value": 2.0,
+          "max": 5,
+          "comment": "REOKILY 字标/视觉符号**几乎缺位**，换任何品牌名都成立，==视觉锤未建立=="
+        },
+        {
+          "name": "预期管理 / 用户筛选",
+          "score": "2.5 ★",
+          "value": 2.5,
+          "max": 5,
+          "comment": "有部分筛选，但被「96/98 LBS 超强吸力」过度承诺淹没，==纹理面/高温失吸风险未前置化解==，卷入大量高预期用户"
+        }
+      ]
+    },
+    {
+      "type": "action-cards",
+      "title": "✅ 八 · 行动结论 · 优势 / 失误 / 借鉴 / 规避",
+      "items": [
+        {
+          "variant": "good",
+          "title": "✓ 优势亮点",
+          "bullets": [
+            "核心使用价值真实过硬：单手秒取、颠簸不掉、磁力强、做工有质感（三组好评均分 **4.1-4.23★**）",
+            "配件齐全开箱即用：胶垫 + 磁环 + 酒精片 + 折叠，覆盖玻璃/中控屏/胶贴多种安装",
+            "信息图执行力强：表面兼容图 / 旋转图 / 98 LBS 锁扣演示 / 兼容网格清晰"
+          ]
+        },
+        {
+          "variant": "bad",
+          "title": "✗ 不足问题",
+          "bullets": [
+            "==预期管理失误==：超强吸力承诺喊到极致却把适配边界藏进警告网格，卷入「任意面可吸」用户，第一大抱怨即吸不住/掉落（61 条·低星 86.9%）",
+            "品牌沉淀缺位：无 REOKILY 视觉锤，品牌不可记忆",
+            "图文数字打架：标题 96LBS vs 图 98 LBS，「越颠越牢」与「需平整面」自相矛盾",
+            "近期口碑下滑信号：样本近 90 天低星比 64.9%（vs 之前 50.6%）"
+          ]
+        },
+        {
+          "variant": "borrow",
+          "title": "✓ 可借鉴点",
+          "bullets": [
+            "借鉴「车内位置图 + 表面兼容网格 + 不可用机型网格」的前置筛选信息图结构",
+            "借鉴「Snap & Go 单手秒取」的体验型主标题，把卖点从参数转向「动作收益」",
+            "**文案级**：首图副标改写为前置筛选三段——主标「Locks to GLASS & Smooth Screens — Rock Solid」+ 副标「Textured dash? Use the included pad」+ 风险条「Not for soft/curved dashboards · Re-grips firmer over bumps」；Best For 四条：①玻璃挡风/中控屏 ②导航·配送重度 ③MagSafe 或愿贴磁环 ④需单手秒取秒贴"
+          ]
+        },
+        {
+          "variant": "avoid",
+          "title": "✗ 规避方向",
+          "bullets": [
+            "不要用单一超大吸力数字当唯一卖点钩子，==规避「任意面可吸」的隐性过度承诺==",
+            "不要把表面适配/高温/磁环要求埋到 A+ 末尾，必须前置到首图与标题",
+            "不要让标题与图参数（96 vs 98 LBS）、承诺与免责自相矛盾"
+          ]
+        }
+      ]
+    }
+  ]
+}

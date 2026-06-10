@@ -1,0 +1,64 @@
+{
+  "📵 吸盘脱落 / 粘不住": {
+    "polarity": "neg",
+    "issues": {
+      "吸不住 / 掉落": ["wont stick", "doesnt stick", "does not stick", "not stick", "fell off", "falls off", "came off", "wont hold", "didnt stick", "keeps falling"],
+      "吸盘失效 / 松动": ["loses suction", "lost suction", "no suction", "weak suction", "stopped sticking", "suction failed"]
+    }
+  },
+  "🧲 磁力不足 / 掉机": {
+    "polarity": "neg",
+    "issues": {
+      "磁力弱 / 滑落": ["weak magnet", "not strong enough", "phone falls", "slides down", "slips", "droops", "sags", "falls while driving", "wont hold phone"]
+    }
+  },
+  "🌡️ 高温融化 / 易坏": {
+    "polarity": "neg",
+    "issues": {
+      "高温融化": ["melt", "melted", "melting"],
+      "易坏 / 断裂": ["broke", "broken", "cracked", "fell apart", "stopped working", "quit working", "flimsy", "cheaply made", "poorly made"]
+    }
+  },
+  "📐 角度松动 / 遮挡": {
+    "polarity": "neg",
+    "issues": {
+      "撑不住角度 / 松垮": ["wont stay", "does not stay", "loose", "wobbly", "tilts down", "wont hold position", "keeps moving"]
+    }
+  },
+  "💸 不值 / 退货": {
+    "polarity": "neg",
+    "issues": {
+      "退货 / 浪费钱": ["return", "returned", "refund", "waste of money", "waste your money", "not worth", "dont waste", "money back", "disappointed"]
+    }
+  },
+  "💪 吸力 / 固定 (正面)": {
+    "polarity": "pos",
+    "issues": {
+      "吸得牢 / 不晃": ["strong suction", "sticks well", "holds firm", "very sturdy", "stays put", "rock solid", "secure", "no wobble", "holds tight", "sticks great"]
+    }
+  },
+  "🧲 磁吸强 / MagSafe (正面)": {
+    "polarity": "pos",
+    "issues": {
+      "磁力强 / 牢靠": ["strong magnet", "magnet is strong", "magsafe", "magnetic hold", "powerful magnet", "strong hold", "holds my phone"]
+    }
+  },
+  "🛠️ 安装简便 / 易用 (正面)": {
+    "polarity": "pos",
+    "issues": {
+      "好装 / 方便": ["easy to install", "easy to use", "easy install", "simple to use", "quick install", "easy setup", "easy to adjust"]
+    }
+  },
+  "🔄 角度调节 / 便携 (正面)": {
+    "polarity": "pos",
+    "issues": {
+      "可调 / 紧凑": ["adjustable", "360", "rotate", "adjust the angle", "compact", "folds", "portable", "versatile"]
+    }
+  },
+  "⭐ 做工 / 物有所值 (正面)": {
+    "polarity": "pos",
+    "issues": {
+      "质量好 / 值": ["well made", "good quality", "high quality", "worth it", "worth the money", "great value", "sturdy build", "love it", "works great"]
+    }
+  }
+}

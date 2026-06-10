@@ -1,0 +1,609 @@
+{
+  "input": "E:\\智能体备份\\AI设计师助手（6.8）\\生成结果输出\\test\\B0FNCGJK2W_reviews_US.json",
+  "scope": "all_variants",
+  "distinct_asin_count": 3,
+  "distinct_asin": {
+    "UNKNOWN": 165,
+    "B0FNCGJK2W": 148,
+    "B0FMJFYBTV": 6
+  },
+  "raw_distinct_asin_count": 3,
+  "raw_distinct_asin": {
+    "UNKNOWN": 165,
+    "B0FNCGJK2W": 148,
+    "B0FMJFYBTV": 6
+  },
+  "global": {
+    "available": true,
+    "rating": 4.4,
+    "rating_count": 2884,
+    "histogram": [
+      {
+        "star": 5,
+        "percent": 76.0
+      },
+      {
+        "star": 4,
+        "percent": 8.0
+      },
+      {
+        "star": 3,
+        "percent": 6.0
+      },
+      {
+        "star": 2,
+        "percent": 4.0
+      },
+      {
+        "star": 1,
+        "percent": 6.0
+      }
+    ],
+    "avg": 4.4,
+    "avg_from_histogram": 4.44,
+    "low_star_ratio_percent": 10.0,
+    "source": "amazon_page_global_ratings"
+  },
+  "sample": {
+    "scope": "all_variants",
+    "total": 319,
+    "avg": 3.35,
+    "low_star_ratio_percent": 30.7,
+    "caveat": "样本均分/低星比受抓取星级配额影响（每星级上限 100 条，常按正/负配额抓取），会系统性放大低星占比，可能显著低于全局综合评分，仅用于挖掘抱怨主题。"
+  },
+  "total": 319,
+  "avg": 3.35,
+  "star_counts": {
+    "5": 100,
+    "4": 76,
+    "3": 45,
+    "2": 32,
+    "1": 66
+  },
+  "histogram": [
+    {
+      "star": 5,
+      "percent": 31.3
+    },
+    {
+      "star": 4,
+      "percent": 23.8
+    },
+    {
+      "star": 3,
+      "percent": 14.1
+    },
+    {
+      "star": 2,
+      "percent": 10.0
+    },
+    {
+      "star": 1,
+      "percent": 20.7
+    }
+  ],
+  "low_star_count": 98,
+  "low_star_ratio_percent": 30.7,
+  "theme_summary": {},
+  "positive_keywords": [
+    {
+      "text": "und",
+      "count": 40
+    },
+    {
+      "text": "phone holder",
+      "count": 38
+    },
+    {
+      "text": "great",
+      "count": 36
+    },
+    {
+      "text": "good",
+      "count": 34
+    },
+    {
+      "text": "der",
+      "count": 31
+    },
+    {
+      "text": "es",
+      "count": 25
+    },
+    {
+      "text": "phone",
+      "count": 25
+    },
+    {
+      "text": "dash",
+      "count": 22
+    },
+    {
+      "text": "ist",
+      "count": 20
+    },
+    {
+      "text": "che",
+      "count": 20
+    },
+    {
+      "text": "works",
+      "count": 19
+    },
+    {
+      "text": "super",
+      "count": 19
+    },
+    {
+      "text": "suction",
+      "count": 18
+    },
+    {
+      "text": "easy",
+      "count": 18
+    },
+    {
+      "text": "love",
+      "count": 18
+    },
+    {
+      "text": "das",
+      "count": 18
+    },
+    {
+      "text": "far",
+      "count": 17
+    },
+    {
+      "text": "car phone",
+      "count": 17
+    },
+    {
+      "text": "car",
+      "count": 16
+    },
+    {
+      "text": "mount",
+      "count": 16
+    }
+  ],
+  "critical_keywords": [
+    {
+      "text": "und",
+      "count": 30
+    },
+    {
+      "text": "es",
+      "count": 25
+    },
+    {
+      "text": "das",
+      "count": 22
+    },
+    {
+      "text": "nicht mehr",
+      "count": 22
+    },
+    {
+      "text": "nach",
+      "count": 21
+    },
+    {
+      "text": "die halterung",
+      "count": 21
+    },
+    {
+      "text": "lt nicht",
+      "count": 19
+    },
+    {
+      "text": "aber",
+      "count": 18
+    },
+    {
+      "text": "die",
+      "count": 18
+    },
+    {
+      "text": "phone",
+      "count": 17
+    },
+    {
+      "text": "ist",
+      "count": 17
+    },
+    {
+      "text": "leider",
+      "count": 17
+    },
+    {
+      "text": "zu",
+      "count": 16
+    },
+    {
+      "text": "bei",
+      "count": 15
+    },
+    {
+      "text": "ein",
+      "count": 15
+    },
+    {
+      "text": "lt",
+      "count": 14
+    },
+    {
+      "text": "der",
+      "count": 13
+    },
+    {
+      "text": "not work",
+      "count": 12
+    },
+    {
+      "text": "sehr",
+      "count": 12
+    },
+    {
+      "text": "hat",
+      "count": 12
+    }
+  ],
+  "word_cloud": [
+    {
+      "text": "und",
+      "count": 40,
+      "sentiment": "pos",
+      "level": 3
+    },
+    {
+      "text": "phone holder",
+      "count": 38,
+      "sentiment": "pos",
+      "level": 3
+    },
+    {
+      "text": "great",
+      "count": 36,
+      "sentiment": "pos",
+      "level": 3
+    },
+    {
+      "text": "good",
+      "count": 34,
+      "sentiment": "pos",
+      "level": 3
+    },
+    {
+      "text": "der",
+      "count": 31,
+      "sentiment": "pos",
+      "level": 3
+    },
+    {
+      "text": "und",
+      "count": 30,
+      "sentiment": "neg",
+      "level": 3
+    },
+    {
+      "text": "es",
+      "count": 25,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "phone",
+      "count": 25,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "es",
+      "count": 25,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "dash",
+      "count": 22,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "das",
+      "count": 22,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "nicht mehr",
+      "count": 22,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "nach",
+      "count": 21,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "die halterung",
+      "count": 21,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "ist",
+      "count": 20,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "che",
+      "count": 20,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "works",
+      "count": 19,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "super",
+      "count": 19,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "lt nicht",
+      "count": 19,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "suction",
+      "count": 18,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "easy",
+      "count": 18,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "love",
+      "count": 18,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "das",
+      "count": 18,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "aber",
+      "count": 18,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "die",
+      "count": 18,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "far",
+      "count": 17,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "car phone",
+      "count": 17,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "phone",
+      "count": 17,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "ist",
+      "count": 17,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "leider",
+      "count": 17,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "zu",
+      "count": 16,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "bei",
+      "count": 15,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "ein",
+      "count": 15,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "lt",
+      "count": 14,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "der",
+      "count": 13,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "not work",
+      "count": 12,
+      "sentiment": "neg",
+      "level": 1
+    }
+  ],
+  "variant_breakdown": [
+    {
+      "label": "UNKNOWN",
+      "count": 165,
+      "avg": 2.68,
+      "low_star_pct": 41.2
+    },
+    {
+      "label": "B0FNCGJK2W",
+      "count": 148,
+      "avg": 4.07,
+      "low_star_pct": 20.3
+    },
+    {
+      "label": "B0FMJFYBTV",
+      "count": 6,
+      "avg": 4.0,
+      "low_star_pct": 0.0
+    }
+  ],
+  "variation_breakdown": [
+    {
+      "label": "（未知）",
+      "count": 319,
+      "avg": 3.35,
+      "low_star_pct": 30.7
+    }
+  ],
+  "country_breakdown": [
+    {
+      "label": "us",
+      "count": 319,
+      "avg": 3.35,
+      "low_star_pct": 30.7
+    }
+  ],
+  "vp_breakdown": [
+    {
+      "label": "Verified Purchase",
+      "count": 302,
+      "avg": 3.34,
+      "low_star_pct": 31.5
+    },
+    {
+      "label": "非 VP",
+      "count": 17,
+      "avg": 3.47,
+      "low_star_pct": 17.6
+    }
+  ],
+  "trend": {
+    "window_days": 90,
+    "max_date": "2026-06-06",
+    "recent_label": "近 90 天",
+    "recent_count": 91,
+    "recent_avg": 3.18,
+    "recent_low_pct": 37.4,
+    "hist_label": "90 天前",
+    "hist_count": 228,
+    "hist_avg": 3.42,
+    "hist_low_pct": 28.1,
+    "delta_low_pct": 9.3,
+    "verdict": "近期低星比上升，质量/口碑有下滑信号"
+  },
+  "real_voice_candidates": [
+    {
+      "stars": 1,
+      "variation": "",
+      "asin": "B0FNCGJK2W",
+      "text": "No sirve no pega y si pega se cae a cada momento"
+    },
+    {
+      "stars": 1,
+      "variation": "",
+      "asin": "B0FNCGJK2W",
+      "text": "Worked well for a couple months, now won’t stay stuck anymore"
+    },
+    {
+      "stars": 1,
+      "variation": "",
+      "asin": "B0FNCGJK2W",
+      "text": "Useless and doesn't work as advertised"
+    },
+    {
+      "stars": 2,
+      "variation": "",
+      "asin": "B0FNCGJK2W",
+      "text": "I love this device.. when it actually stuck to my dash. It says you can reuse it when it falls off, but ive yet to be able to get it to stick again."
+    },
+    {
+      "stars": 2,
+      "variation": "",
+      "asin": "B0FNCGJK2W",
+      "text": "Easy to install and works great for about 2 weeks. The magnet holds the phone perfectly. I live in Arizona and I'm guessing the heat has taken a toll on it.  But as far as it being \"certified for extreme temperatures from -40°F to 194°F\" I would be disagree."
+    },
+    {
+      "stars": 2,
+      "variation": "",
+      "asin": "B0FNCGJK2W",
+      "text": "Does not easily reposition-it’s not made to be moved to multiple angles. Also was not suitable for an iPhone 17 pro max"
+    },
+    {
+      "stars": 3,
+      "variation": "",
+      "asin": "B0FNCGJK2W",
+      "text": "The ease of use of this product is not limited to its ability to provide the best possible results for the phone. The adhesive was very good and the material of it is very sturdy. I also love the functionality of it as well. The only thing is that the adhesive becomes none stick after a couple of months"
+    },
+    {
+      "stars": 3,
+      "variation": "",
+      "asin": "B0FNCGJK2W",
+      "text": "Adhesive didn't work at all, both the seperate red one and the other one attached to the holder. Tried it on flat dashboard too. Unusable now unless I duck tape it or something lame like that. Suction cup still works on certian surfaces though."
+    },
+    {
+      "stars": 3,
+      "variation": "",
+      "asin": "B0FNCGJK2W",
+      "text": "Loved it at first, worked for about a month then just stopped sticking"
+    },
+    {
+      "stars": 5,
+      "variation": "",
+      "asin": "B0FMJFYBTV",
+      "text": "This thing is incredible, it’s a little pricy but it’s very well constructed and does everything you would want a phone mount to do, and then some. Good grip, easy to use and looks good, great value for money."
+    },
+    {
+      "stars": 5,
+      "variation": "",
+      "asin": "B0FNCGJK2W",
+      "text": "Buen agarre, soporta el peso sin problema"
+    },
+    {
+      "stars": 5,
+      "variation": "",
+      "asin": "B0FNCGJK2W",
+      "text": "Strong and conpact (I have a Samsung Note which is a bigger phone)."
+    }
+  ],
+  "note": "【双口径】global=全局综合评分（覆盖全部评论，产品真实口碑主口径）；顶层 total/avg/histogram/low_star_* 与 sample 块均为抓取样本口径。样本受星级配额抓取放大低星，样本均分**不等同于** Amazon 页面全局评分，撰写报告/评分时综合分一律取 global，样本仅用于挖抱怨主题与真实原话。scope=all_variants 时样本覆盖文件内全部 ASIN（同系列不同款式/颜色）；关键词/主题均为数据驱动，可泛化任意品类。"
+}

@@ -1,0 +1,378 @@
+{
+  "input": "E:\\智能体备份\\AI设计师助手（6.8）\\生成结果输出\\test\\B0GGBJLQPR_reviews_US.json",
+  "scope": "all_variants",
+  "distinct_asin_count": 1,
+  "distinct_asin": {
+    "UNKNOWN": 110
+  },
+  "raw_distinct_asin_count": 1,
+  "raw_distinct_asin": {
+    "UNKNOWN": 110
+  },
+  "global": {
+    "available": true,
+    "rating": 4.5,
+    "rating_count": 175,
+    "histogram": [
+      {
+        "star": 5,
+        "percent": 80.0
+      },
+      {
+        "star": 4,
+        "percent": 6.0
+      },
+      {
+        "star": 3,
+        "percent": 7.0
+      },
+      {
+        "star": 2,
+        "percent": 2.0
+      },
+      {
+        "star": 1,
+        "percent": 5.0
+      }
+    ],
+    "avg": 4.5,
+    "avg_from_histogram": 4.54,
+    "low_star_ratio_percent": 7.0,
+    "source": "amazon_page_global_ratings"
+  },
+  "sample": {
+    "scope": "all_variants",
+    "total": 110,
+    "avg": 4.83,
+    "low_star_ratio_percent": 1.8,
+    "caveat": "样本均分/低星比受抓取星级配额影响（每星级上限 100 条，常按正/负配额抓取），会系统性放大低星占比，可能显著低于全局综合评分，仅用于挖掘抱怨主题。"
+  },
+  "total": 110,
+  "avg": 4.83,
+  "star_counts": {
+    "5": 100,
+    "4": 5,
+    "3": 3,
+    "2": 0,
+    "1": 2
+  },
+  "histogram": [
+    {
+      "star": 5,
+      "percent": 90.9
+    },
+    {
+      "star": 4,
+      "percent": 4.5
+    },
+    {
+      "star": 3,
+      "percent": 2.7
+    },
+    {
+      "star": 2,
+      "percent": 0.0
+    },
+    {
+      "star": 1,
+      "percent": 1.8
+    }
+  ],
+  "low_star_count": 2,
+  "low_star_ratio_percent": 1.8,
+  "theme_summary": {},
+  "positive_keywords": [
+    {
+      "text": "driving",
+      "count": 36
+    },
+    {
+      "text": "phone holder",
+      "count": 31
+    },
+    {
+      "text": "car phone",
+      "count": 24
+    },
+    {
+      "text": "great",
+      "count": 23
+    },
+    {
+      "text": "phone mount",
+      "count": 21
+    },
+    {
+      "text": "suction cup",
+      "count": 18
+    },
+    {
+      "text": "dashboard",
+      "count": 16
+    },
+    {
+      "text": "good",
+      "count": 16
+    },
+    {
+      "text": "practical",
+      "count": 16
+    },
+    {
+      "text": "easy install",
+      "count": 16
+    },
+    {
+      "text": "love",
+      "count": 15
+    },
+    {
+      "text": "magnetic car",
+      "count": 15
+    },
+    {
+      "text": "holds phone",
+      "count": 15
+    },
+    {
+      "text": "easy",
+      "count": 14
+    },
+    {
+      "text": "magsafe",
+      "count": 14
+    },
+    {
+      "text": "excellent",
+      "count": 14
+    },
+    {
+      "text": "hands free",
+      "count": 14
+    },
+    {
+      "text": "bumpy roads",
+      "count": 14
+    },
+    {
+      "text": "gps",
+      "count": 13
+    },
+    {
+      "text": "para",
+      "count": 13
+    }
+  ],
+  "critical_keywords": [
+    {
+      "text": "phone",
+      "count": 4
+    }
+  ],
+  "word_cloud": [
+    {
+      "text": "driving",
+      "count": 36,
+      "sentiment": "pos",
+      "level": 3
+    },
+    {
+      "text": "phone holder",
+      "count": 31,
+      "sentiment": "pos",
+      "level": 3
+    },
+    {
+      "text": "car phone",
+      "count": 24,
+      "sentiment": "pos",
+      "level": 3
+    },
+    {
+      "text": "great",
+      "count": 23,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "phone mount",
+      "count": 21,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "suction cup",
+      "count": 18,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "dashboard",
+      "count": 16,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "good",
+      "count": 16,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "practical",
+      "count": 16,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "easy install",
+      "count": 16,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "love",
+      "count": 15,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "magnetic car",
+      "count": 15,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "holds phone",
+      "count": 15,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "easy",
+      "count": 14,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "magsafe",
+      "count": 14,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "excellent",
+      "count": 14,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "hands free",
+      "count": 14,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "bumpy roads",
+      "count": 14,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "phone",
+      "count": 4,
+      "sentiment": "neg",
+      "level": 1
+    }
+  ],
+  "variant_breakdown": [
+    {
+      "label": "UNKNOWN",
+      "count": 110,
+      "avg": 4.83,
+      "low_star_pct": 1.8
+    }
+  ],
+  "variation_breakdown": [
+    {
+      "label": "（未知）",
+      "count": 110,
+      "avg": 4.83,
+      "low_star_pct": 1.8
+    }
+  ],
+  "country_breakdown": [
+    {
+      "label": "us",
+      "count": 110,
+      "avg": 4.83,
+      "low_star_pct": 1.8
+    }
+  ],
+  "vp_breakdown": [
+    {
+      "label": "Verified Purchase",
+      "count": 91,
+      "avg": 4.86,
+      "low_star_pct": 2.2
+    },
+    {
+      "label": "非 VP",
+      "count": 19,
+      "avg": 4.68,
+      "low_star_pct": 0.0
+    }
+  ],
+  "trend": null,
+  "real_voice_candidates": [
+    {
+      "stars": 1,
+      "variation": "",
+      "asin": "UNKNOWN",
+      "text": "Can't use it anymore. Phone cannot stick on it. So disappointed 😞"
+    },
+    {
+      "stars": 1,
+      "variation": "",
+      "asin": "UNKNOWN",
+      "text": "It won't let my samsung android phone to charge on wireless chargerKeep disconnecting"
+    },
+    {
+      "stars": 3,
+      "variation": "",
+      "asin": "UNKNOWN",
+      "text": "It's just okay. Not bad enough to return not good enough to recommend. Too short for my 16 ProMax to stand up. The base even though it has stayed stuck in my dash for over a week now the front has lifted up off my dash. I made sure I cleaned my dash with alcohol wipes. It does hold my phone in place on the magnet even on the roughest country pothole dirt roads. That part I am impressed with."
+    },
+    {
+      "stars": 3,
+      "variation": "",
+      "asin": "UNKNOWN",
+      "text": "Car phone holder. I installed it in my car very secure. However, the part that affixed to your phone pulls off. And therefore the whole unit falls off the mount. I would not recommend this product."
+    },
+    {
+      "stars": 3,
+      "variation": "",
+      "asin": "UNKNOWN",
+      "text": "This car phone mount works quite well overall. The 360° rotation and adjustable angles make it easy to position my phone exactly where I want it, which is great for navigation while driving. Installation is simple, and it feels stable during use. However, I do wish it had an adjustable arm length for even more flexibility. My main issue is the price—$40 feels too expensive for what is essentially "
+    },
+    {
+      "stars": 5,
+      "variation": "",
+      "asin": "UNKNOWN",
+      "text": "Great phone holder"
+    },
+    {
+      "stars": 5,
+      "variation": "",
+      "asin": "UNKNOWN",
+      "text": "Very durable, magnetic works great and perfect easy to use."
+    },
+    {
+      "stars": 5,
+      "variation": "",
+      "asin": "UNKNOWN",
+      "text": "I've tried a few phone mounts over the years, and this one is by far one of my favorites. The suction is strong, the magnet securely holds my phone, and I like how easy it is to adjust the position without constantly tightening things. It looks sleek, doesn't take up much space, and makes using GPS so much easier. Definitely a great purchase!"
+    }
+  ],
+  "note": "【双口径】global=全局综合评分（覆盖全部评论，产品真实口碑主口径）；顶层 total/avg/histogram/low_star_* 与 sample 块均为抓取样本口径。样本受星级配额抓取放大低星，样本均分**不等同于** Amazon 页面全局评分，撰写报告/评分时综合分一律取 global，样本仅用于挖抱怨主题与真实原话。scope=all_variants 时样本覆盖文件内全部 ASIN（同系列不同款式/颜色）；关键词/主题均为数据驱动，可泛化任意品类。"
+}

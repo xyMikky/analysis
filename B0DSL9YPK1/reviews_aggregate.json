@@ -1,0 +1,617 @@
+{
+  "input": "E:\\智能体备份\\AI设计师助手（6.8）\\生成结果输出\\test\\B0DSL9YPK1_reviews_US.json",
+  "scope": "all_variants",
+  "distinct_asin_count": 4,
+  "distinct_asin": {
+    "B0DSL9YPK1": 296,
+    "UNKNOWN": 19,
+    "B0GCZS2X3P": 4,
+    "B0GPCSHDXT": 1
+  },
+  "raw_distinct_asin_count": 4,
+  "raw_distinct_asin": {
+    "B0DSL9YPK1": 296,
+    "UNKNOWN": 19,
+    "B0GCZS2X3P": 4,
+    "B0GPCSHDXT": 1
+  },
+  "global": {
+    "available": true,
+    "rating": 4.3,
+    "rating_count": 3045,
+    "histogram": [
+      {
+        "star": 5,
+        "percent": 71.0
+      },
+      {
+        "star": 4,
+        "percent": 10.0
+      },
+      {
+        "star": 3,
+        "percent": 7.0
+      },
+      {
+        "star": 2,
+        "percent": 4.0
+      },
+      {
+        "star": 1,
+        "percent": 8.0
+      }
+    ],
+    "avg": 4.3,
+    "avg_from_histogram": 4.32,
+    "low_star_ratio_percent": 12.0,
+    "source": "amazon_page_global_ratings"
+  },
+  "sample": {
+    "scope": "all_variants",
+    "total": 320,
+    "avg": 2.83,
+    "low_star_ratio_percent": 47.8,
+    "caveat": "样本均分/低星比受抓取星级配额影响（每星级上限 100 条，常按正/负配额抓取），会系统性放大低星占比，可能显著低于全局综合评分，仅用于挖掘抱怨主题。"
+  },
+  "total": 320,
+  "avg": 2.83,
+  "star_counts": {
+    "5": 100,
+    "4": 0,
+    "3": 67,
+    "2": 53,
+    "1": 100
+  },
+  "histogram": [
+    {
+      "star": 5,
+      "percent": 31.2
+    },
+    {
+      "star": 4,
+      "percent": 0.0
+    },
+    {
+      "star": 3,
+      "percent": 20.9
+    },
+    {
+      "star": 2,
+      "percent": 16.6
+    },
+    {
+      "star": 1,
+      "percent": 31.2
+    }
+  ],
+  "low_star_count": 153,
+  "low_star_ratio_percent": 47.8,
+  "theme_summary": {},
+  "positive_keywords": [
+    {
+      "text": "phone holder",
+      "count": 24
+    },
+    {
+      "text": "works great",
+      "count": 17
+    },
+    {
+      "text": "perfect",
+      "count": 16
+    },
+    {
+      "text": "phone mount",
+      "count": 16
+    },
+    {
+      "text": "good",
+      "count": 15
+    },
+    {
+      "text": "love",
+      "count": 14
+    },
+    {
+      "text": "easy",
+      "count": 14
+    },
+    {
+      "text": "holds phone",
+      "count": 13
+    },
+    {
+      "text": "strong magnet",
+      "count": 13
+    },
+    {
+      "text": "mount",
+      "count": 12
+    },
+    {
+      "text": "car",
+      "count": 11
+    },
+    {
+      "text": "works",
+      "count": 10
+    },
+    {
+      "text": "strong",
+      "count": 10
+    },
+    {
+      "text": "sturdy",
+      "count": 10
+    },
+    {
+      "text": "magnetic",
+      "count": 10
+    },
+    {
+      "text": "iphone",
+      "count": 9
+    },
+    {
+      "text": "solid",
+      "count": 9
+    },
+    {
+      "text": "phone",
+      "count": 8
+    },
+    {
+      "text": "convenient",
+      "count": 8
+    },
+    {
+      "text": "suction",
+      "count": 8
+    }
+  ],
+  "critical_keywords": [
+    {
+      "text": "not stick",
+      "count": 34
+    },
+    {
+      "text": "suction",
+      "count": 31
+    },
+    {
+      "text": "phone",
+      "count": 31
+    },
+    {
+      "text": "not work",
+      "count": 26
+    },
+    {
+      "text": "not hold",
+      "count": 22
+    },
+    {
+      "text": "magnet",
+      "count": 21
+    },
+    {
+      "text": "car",
+      "count": 19
+    },
+    {
+      "text": "phone holder",
+      "count": 19
+    },
+    {
+      "text": "not stay",
+      "count": 18
+    },
+    {
+      "text": "great",
+      "count": 17
+    },
+    {
+      "text": "magnetic",
+      "count": 15
+    },
+    {
+      "text": "mount",
+      "count": 14
+    },
+    {
+      "text": "not strong",
+      "count": 13
+    },
+    {
+      "text": "el",
+      "count": 12
+    },
+    {
+      "text": "dash",
+      "count": 11
+    },
+    {
+      "text": "good",
+      "count": 11
+    },
+    {
+      "text": "surface",
+      "count": 10
+    },
+    {
+      "text": "windshield",
+      "count": 10
+    },
+    {
+      "text": "ring",
+      "count": 10
+    },
+    {
+      "text": "quality",
+      "count": 10
+    }
+  ],
+  "word_cloud": [
+    {
+      "text": "not stick",
+      "count": 34,
+      "sentiment": "neg",
+      "level": 3
+    },
+    {
+      "text": "suction",
+      "count": 31,
+      "sentiment": "neg",
+      "level": 3
+    },
+    {
+      "text": "phone",
+      "count": 31,
+      "sentiment": "neg",
+      "level": 3
+    },
+    {
+      "text": "not work",
+      "count": 26,
+      "sentiment": "neg",
+      "level": 3
+    },
+    {
+      "text": "phone holder",
+      "count": 24,
+      "sentiment": "pos",
+      "level": 3
+    },
+    {
+      "text": "not hold",
+      "count": 22,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "magnet",
+      "count": 21,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "car",
+      "count": 19,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "phone holder",
+      "count": 19,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "not stay",
+      "count": 18,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "works great",
+      "count": 17,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "great",
+      "count": 17,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "perfect",
+      "count": 16,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "phone mount",
+      "count": 16,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "good",
+      "count": 15,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "magnetic",
+      "count": 15,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "love",
+      "count": 14,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "easy",
+      "count": 14,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "mount",
+      "count": 14,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "holds phone",
+      "count": 13,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "strong magnet",
+      "count": 13,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "not strong",
+      "count": 13,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "mount",
+      "count": 12,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "el",
+      "count": 12,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "car",
+      "count": 11,
+      "sentiment": "pos",
+      "level": 1
+    },
+    {
+      "text": "dash",
+      "count": 11,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "good",
+      "count": 11,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "works",
+      "count": 10,
+      "sentiment": "pos",
+      "level": 1
+    },
+    {
+      "text": "strong",
+      "count": 10,
+      "sentiment": "pos",
+      "level": 1
+    },
+    {
+      "text": "sturdy",
+      "count": 10,
+      "sentiment": "pos",
+      "level": 1
+    },
+    {
+      "text": "magnetic",
+      "count": 10,
+      "sentiment": "pos",
+      "level": 1
+    },
+    {
+      "text": "surface",
+      "count": 10,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "windshield",
+      "count": 10,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "iphone",
+      "count": 9,
+      "sentiment": "pos",
+      "level": 1
+    },
+    {
+      "text": "solid",
+      "count": 9,
+      "sentiment": "pos",
+      "level": 1
+    },
+    {
+      "text": "phone",
+      "count": 8,
+      "sentiment": "pos",
+      "level": 1
+    }
+  ],
+  "variant_breakdown": [
+    {
+      "label": "B0DSL9YPK1",
+      "count": 296,
+      "avg": 2.82,
+      "low_star_pct": 48.3
+    },
+    {
+      "label": "UNKNOWN",
+      "count": 19,
+      "avg": 2.63,
+      "low_star_pct": 47.4
+    },
+    {
+      "label": "B0GCZS2X3P",
+      "count": 4,
+      "avg": 4.0,
+      "low_star_pct": 25.0
+    },
+    {
+      "label": "B0GPCSHDXT",
+      "count": 1,
+      "avg": 5.0,
+      "low_star_pct": 0.0
+    }
+  ],
+  "variation_breakdown": [
+    {
+      "label": "（未知）",
+      "count": 320,
+      "avg": 2.83,
+      "low_star_pct": 47.8
+    }
+  ],
+  "country_breakdown": [
+    {
+      "label": "us",
+      "count": 320,
+      "avg": 2.83,
+      "low_star_pct": 47.8
+    }
+  ],
+  "vp_breakdown": [
+    {
+      "label": "Verified Purchase",
+      "count": 308,
+      "avg": 2.83,
+      "low_star_pct": 48.4
+    },
+    {
+      "label": "非 VP",
+      "count": 12,
+      "avg": 2.92,
+      "low_star_pct": 33.3
+    }
+  ],
+  "trend": {
+    "window_days": 90,
+    "max_date": "2026-06-05",
+    "recent_label": "近 90 天",
+    "recent_count": 52,
+    "recent_avg": 3.63,
+    "recent_low_pct": 34.6,
+    "hist_label": "90 天前",
+    "hist_count": 268,
+    "hist_avg": 2.68,
+    "hist_low_pct": 50.4,
+    "delta_low_pct": -15.8,
+    "verdict": "近期低星比下降，口碑趋于改善"
+  },
+  "real_voice_candidates": [
+    {
+      "stars": 1,
+      "variation": "",
+      "asin": "B0DSL9YPK1",
+      "text": "He pedido dos, el segundo en reposición porque el primero no sirvió y el segundo que me llegó tampoco sirve, mal producto, caro, deficiente completamente"
+    },
+    {
+      "stars": 1,
+      "variation": "",
+      "asin": "B0DSL9YPK1",
+      "text": "It won’t stick on the dash board when you put your iPhone on and let go of your hand. It will dropped."
+    },
+    {
+      "stars": 1,
+      "variation": "",
+      "asin": "B0DSL9YPK1",
+      "text": "It does not work Like the sales person said"
+    },
+    {
+      "stars": 2,
+      "variation": "",
+      "asin": "B0DSL9YPK1",
+      "text": "Product was not staying to the windshield  attached image . It was 8th time falling down"
+    },
+    {
+      "stars": 2,
+      "variation": "",
+      "asin": "B0DSL9YPK1",
+      "text": "Looks pretty. Flexes as advertised. Only sticks to glass so it is only good as an vision obstructor. The adhesive pad stuck to my dash for less than 30 minutes before coming loose and throwing my phone and the mount in my lap while driving on a mountain road. If you don't mind your phone blocking part of your front windshield like a 2nd rearview mirror, buy it and enjoy."
+    },
+    {
+      "stars": 2,
+      "variation": "",
+      "asin": "B0DSL9YPK1",
+      "text": "Was good but broke within 2 months of having it iphone 16 pro max"
+    },
+    {
+      "stars": 3,
+      "variation": "",
+      "asin": "B0DSL9YPK1",
+      "text": "Really liked this to begin with. It does hold the phone in several positions and is very functional . However after about four months of use a piece broke that holds the positioned still. Now the holder just dangles when the phone is placed on the holder."
+    },
+    {
+      "stars": 3,
+      "variation": "",
+      "asin": "B0DSL9YPK1",
+      "text": "The base sticker doesn’t have very good adhesive. What a waste, I wouldn’t even include it in the box"
+    },
+    {
+      "stars": 3,
+      "variation": "",
+      "asin": "B0DSL9YPK1",
+      "text": "This won't stick to my car's dash.  I will have to buy a 2 sided sticky to get it to work.  Other than that, it does hold my phone."
+    },
+    {
+      "stars": 5,
+      "variation": "",
+      "asin": "B0DSL9YPK1",
+      "text": "Not what I expected"
+    },
+    {
+      "stars": 5,
+      "variation": "",
+      "asin": "B0DSL9YPK1",
+      "text": "Well designed product.  Only wish the arm extended further."
+    },
+    {
+      "stars": 5,
+      "variation": "",
+      "asin": "B0DSL9YPK1",
+      "text": "Works super great! Suction is very stable and my phone has remained on it over numerous bumps & potholes :) Being able to quickly glance at the phone without looking down or holding it is awesome...highly recommend!"
+    }
+  ],
+  "note": "【双口径】global=全局综合评分（覆盖全部评论，产品真实口碑主口径）；顶层 total/avg/histogram/low_star_* 与 sample 块均为抓取样本口径。样本受星级配额抓取放大低星，样本均分**不等同于** Amazon 页面全局评分，撰写报告/评分时综合分一律取 global，样本仅用于挖抱怨主题与真实原话。scope=all_variants 时样本覆盖文件内全部 ASIN（同系列不同款式/颜色）；关键词/主题均为数据驱动，可泛化任意品类。"
+}

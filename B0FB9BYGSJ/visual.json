@@ -1,0 +1,841 @@
+{
+  "hero": {
+    "title": "📊 Amazon 竞品分析看板",
+    "subtitle": "CARMOUNT · 车载 MagSafe 真空吸盘手机支架 · B0FB9BYGSJ"
+  },
+  "summary": [
+    {
+      "icon": "🏷",
+      "label": "品牌",
+      "value": "CARMOUNT"
+    },
+    {
+      "icon": "⭐",
+      "label": "星级 / 评价",
+      "value": "4.2 ★ / 628"
+    },
+    {
+      "icon": "💲",
+      "label": "主报价",
+      "value": "$39.99（本组最高）"
+    },
+    {
+      "icon": "📉",
+      "label": "加权总分",
+      "value": "3.1 / 5.0"
+    }
+  ],
+  "hide_full_markdown": true,
+  "sections": [
+    {
+      "type": "verdict-headline",
+      "title": "〇 · 问题本质",
+      "accent": "danger",
+      "tag": "预期管理失守",
+      "headline": "页面用 'ONE MOUNT, EVERY SURFACE / 极强吸力 / 免胶' 把预期拉到天花板，真实吸附却高度依赖光滑面——==$39.99 本组最高价叠加全局 11% 一星，是过度承诺反噬的结构性预期错配==。"
+    },
+    {
+      "type": "kv-table",
+      "title": "📋 一 · 基础信息卡",
+      "specs_from_metadata": true,
+      "specs_title": "产品参数（自 Amazon 参数表自动提取）",
+      "rows": [
+        [
+          "ASIN",
+          "B0FB9BYGSJ"
+        ],
+        [
+          "品牌 / 星级",
+          "CARMOUNT / 4.2 ★（628 评价）"
+        ],
+        [
+          "类目排名",
+          "#38 in Cell Phone Automobile Cradles"
+        ],
+        [
+          "主报价",
+          "$39.99 USD（available）· **本组价格最高**"
+        ],
+        [
+          "变体起售价",
+          "$36.37 USD"
+        ],
+        [
+          "变体（色 / 码）",
+          "2 色（Black / White）/ 无尺码"
+        ],
+        [
+          "套图数 / A+ 模块数",
+          "6 / 6（顶层 7）"
+        ]
+      ]
+    },
+    {
+      "type": "tag-cards",
+      "title": "🎨 二 · 风格五标签 · 视觉摘要",
+      "items": [
+        {
+          "name": "色彩应用",
+          "pills": [
+            "近黑深色",
+            "青绿霓虹 teal",
+            "白色粗体"
+          ],
+          "swatches": [
+            "#0d1014",
+            "#19d3c5",
+            "#ffffff"
+          ],
+          "desc": "冷调科技感，主色高度统一"
+        },
+        {
+          "name": "模特 / 受众",
+          "pills": [
+            "无固定模特",
+            "车主 UGC"
+          ],
+          "desc": "车内实拍 + 手部操作 + 真实车主网格，面向美国男女车主 / 司机"
+        },
+        {
+          "name": "摄影风格",
+          "pills": [
+            "棚拍特写",
+            "车内实拍",
+            "豪车 lifestyle"
+          ],
+          "desc": "3D 渲染产品 + 真实场景 + Instagram 感准买家秀混合"
+        },
+        {
+          "name": "整体调性",
+          "pills": [
+            "硬核强力",
+            "驾驶神器"
+          ],
+          "desc": "The King of Car Mounts，**500K+ drivers** 信任状驱动"
+        },
+        {
+          "name": "拍摄方式",
+          "pills": [
+            "渲染+实拍",
+            "准买家秀拼贴"
+          ],
+          "desc": "棚拍 + 场景实拍 + UGC 网格收尾"
+        }
+      ]
+    },
+    {
+      "type": "step-ladder",
+      "title": "📌 三-1 · 卖点排序 · 三层递进",
+      "items": [
+        {
+          "name": "极强吸力 / 真空锁定",
+          "badge": "1",
+          "desc": "Extreme holding power · vacuum nano-tech，主打颠簸不掉"
+        },
+        {
+          "name": "磁吸便捷 / MagSafe",
+          "badge": "2",
+          "desc": "24 颗 N55 磁铁，秒上秒下、免夹"
+        },
+        {
+          "name": "任意表面 / 免胶",
+          "badge": "3",
+          "desc": "One Mount, Every Surface · No adhesives —— ==正是过宽承诺的隐患源=="
+        }
+      ]
+    },
+    {
+      "type": "info-layers",
+      "title": "🪜 三-2 · 信息层级 · A+ 分层拆解",
+      "items": [
+        {
+          "layer": "第一层",
+          "name": "主体写真 / 视觉风格",
+          "desc": "Hero 产品特写 + 'UPGRADED' 红徽章 + 真空吸盘与磁吸环结构",
+          "color": "#19d3c5"
+        },
+        {
+          "layer": "第二层",
+          "name": "信任状 / 多场景",
+          "desc": "500K drivers vs 山寨复刻对比表 + 多表面 / 多场景网格 + 四步安装指南",
+          "color": "#3b82f6"
+        },
+        {
+          "layer": "第三层",
+          "name": "兼容 / 细节 / 收尾",
+          "desc": "非 MagSafe 磁环兼容 + 工程细节特写 + 豪车 lifestyle / '500K+ 客户' 准买家秀",
+          "color": "#8b5cf6"
+        }
+      ]
+    },
+    {
+      "type": "two-column-list",
+      "title": "👥 四 · 用户视角 · 卖家话术 vs 消费者关注",
+      "columns": [
+        {
+          "title": "卖家强化词（页面诉求）",
+          "variant": "seller",
+          "bullets": [
+            "\"Extreme holding power\" / \"EVERY SURFACE\"",
+            "\"nano-tech just works\" / \"No adhesives\"",
+            "\"500K+ drivers\" / \"#1 driving buddy\""
+          ]
+        },
+        {
+          "title": "消费者真正在意（多未被回答）",
+          "variant": "buyer",
+          "bullets": [
+            "我的仪表台材质（纹理 / 软包 / 磨砂）到底吸不吸得住？",
+            "用 2-3 周后吸力会不会衰减、sticky ring 会不会失效？",
+            "==掉了会不会摔坏我的贵手机？== —— 焦虑被放大而非化解"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "keyword-arch",
+      "title": "🔑 三-3 · 关键词架构（SIF 流量词反查）",
+      "metrics": [
+        {
+          "label": "流量词总数",
+          "value": "285",
+          "status": "info"
+        },
+        {
+          "label": "自然词 / 广告词",
+          "value": "210 / 102",
+          "status": "info"
+        },
+        {
+          "label": "自然流量占比",
+          "value": "77.5%",
+          "status": "ok"
+        },
+        {
+          "label": "付费流量占比",
+          "value": "17.1%",
+          "status": "info"
+        },
+        {
+          "label": "头部词周搜索量",
+          "value": "52,606",
+          "status": "info"
+        }
+      ],
+      "keywords": [
+        {
+          "kw": "carmount",
+          "kw_zh": "车载支架",
+          "nat_rank": 1,
+          "ad_rank": 1,
+          "search_vol": 4247,
+          "traffic_share_pct": 22.76,
+          "positions": [
+            "自然位",
+            "SP广告",
+            "推荐位",
+            "AC推荐"
+          ],
+          "markers": [
+            "主词",
+            "精准词"
+          ]
+        },
+        {
+          "kw": "carmount 2.0 magnetic phone mount",
+          "kw_zh": "卡尔蒙特2.0磁性手机支架",
+          "nat_rank": 1,
+          "ad_rank": 1,
+          "search_vol": 2090,
+          "traffic_share_pct": 10.53,
+          "positions": [
+            "自然位",
+            "SP广告",
+            "推荐位",
+            "AC推荐"
+          ],
+          "markers": [
+            "主词",
+            "长尾词"
+          ]
+        },
+        {
+          "kw": "car mount",
+          "kw_zh": "汽车支架",
+          "nat_rank": 3,
+          "ad_rank": 2,
+          "search_vol": 8333,
+          "traffic_share_pct": 8.65,
+          "positions": [
+            "自然位",
+            "SP广告",
+            "推荐位",
+            "AC推荐"
+          ],
+          "markers": [
+            "主词",
+            "精准词"
+          ]
+        },
+        {
+          "kw": "car mount for iphone",
+          "kw_zh": "iphone汽车支架",
+          "nat_rank": 12,
+          "ad_rank": null,
+          "search_vol": 15742,
+          "traffic_share_pct": 6.91,
+          "positions": [
+            "自然位"
+          ],
+          "markers": [
+            "主词",
+            "精准词"
+          ]
+        },
+        {
+          "kw": "phone mount for car",
+          "kw_zh": "车载手机支架",
+          "nat_rank": 42,
+          "ad_rank": null,
+          "search_vol": 34782,
+          "traffic_share_pct": 6.5,
+          "positions": [
+            "自然位"
+          ],
+          "markers": [
+            "主词",
+            "精准词"
+          ]
+        },
+        {
+          "kw": "carmount phone mount",
+          "kw_zh": "卡尔蒙特手机支架",
+          "nat_rank": 1,
+          "ad_rank": 1,
+          "search_vol": 1126,
+          "traffic_share_pct": 5.52,
+          "positions": [
+            "自然位",
+            "SP广告",
+            "推荐位",
+            "AC推荐"
+          ],
+          "markers": [
+            "主词",
+            "长尾词"
+          ]
+        },
+        {
+          "kw": "clutch x car mount",
+          "kw_zh": "离合器x汽车支架",
+          "nat_rank": 1,
+          "ad_rank": 8,
+          "search_vol": 924,
+          "traffic_share_pct": 4.2,
+          "positions": [
+            "自然位",
+            "SP广告",
+            "推荐位",
+            "AC推荐"
+          ],
+          "markers": [
+            "长尾词"
+          ]
+        },
+        {
+          "kw": "hypermount phone mount",
+          "kw_zh": "hypermount手机支架",
+          "nat_rank": 12,
+          "ad_rank": null,
+          "search_vol": 11707,
+          "traffic_share_pct": 3.42,
+          "positions": [
+            "自然位"
+          ],
+          "markers": [
+            "精准词"
+          ]
+        },
+        {
+          "kw": "carmount clutch x",
+          "kw_zh": "车载离合器x",
+          "nat_rank": 1,
+          "ad_rank": 1,
+          "search_vol": 499,
+          "traffic_share_pct": 3.24,
+          "positions": [
+            "自然位",
+            "SP广告",
+            "推荐位",
+            "AC推荐"
+          ],
+          "markers": [
+            "长尾词"
+          ]
+        },
+        {
+          "kw": "phone mount",
+          "kw_zh": "手机支架",
+          "nat_rank": 43,
+          "ad_rank": null,
+          "search_vol": 15030,
+          "traffic_share_pct": 2.32,
+          "positions": [
+            "自然位"
+          ],
+          "markers": [
+            "精准词"
+          ]
+        }
+      ],
+      "note": "该 listing 流量以 **自然驱动** 为主（自然 77.5% / 付费 17.1%）。流量词表为周搜索量 Top 词，可定位本品应抢占的核心词与广告位空当。"
+    },
+    {
+      "type": "traffic-entry",
+      "title": "🚦 三-4 · 流量入口结构（SIF 曝光来源）",
+      "composition": [
+        {
+          "label": "自然搜索",
+          "ratio": 0.7749,
+          "color": "#2fae8f"
+        },
+        {
+          "label": "SP广告",
+          "ratio": 0.1609,
+          "color": "#3b82c4"
+        },
+        {
+          "label": "品牌广告",
+          "ratio": 0.0098,
+          "color": "#8b5cf6"
+        },
+        {
+          "label": "视频广告",
+          "ratio": 0.0,
+          "color": "#d6457f"
+        },
+        {
+          "label": "推荐位",
+          "ratio": 0.1086,
+          "color": "#f0a539"
+        }
+      ],
+      "period": {
+        "total": null,
+        "in": 65,
+        "out": 546
+      },
+      "note": "曝光来源以 **自然搜索（口碑型，抗广告波动）** 为主。"
+    },
+    {
+      "type": "best-for-grid",
+      "title": "🎯 四-X · 适合谁 / 不适合谁 · 预期管理",
+      "best_for": [
+        {
+          "label": "光滑 / 玻璃 / 烤漆光面仪表台车主",
+          "hint": "吸盘真空锁定的最佳工况"
+        },
+        {
+          "label": "iPhone 12–17 MagSafe 用户",
+          "hint": "或愿意贴磁环的安卓用户"
+        },
+        {
+          "label": "颠簸路面 / 长途自驾 / 租车出行",
+          "hint": "要免夹强力固定"
+        }
+      ],
+      "not_for": [
+        {
+          "label": "纹理 / 软包 / 磨砂 / 橡胶仪表台车主",
+          "hint": "吸盘根本吸不牢，1 星高发"
+        },
+        {
+          "label": "把'任意表面 / 贴墙'当真的用户",
+          "hint": "页面承诺与体验落差大"
+        },
+        {
+          "label": "价格敏感者",
+          "hint": "本组最高价 $39.99，山寨更便宜"
+        }
+      ],
+      "note": "当前页面筛选：==未做==——全页无'仅适合光滑面'前置提示，反而反复强化 EVERY SURFACE，主动把错配用户拉进来。"
+    },
+    {
+      "type": "w5h2-grid",
+      "title": "🛒 四-Y · 客户购买行为（5W2H）",
+      "items": [
+        {
+          "key": "Who",
+          "zh": "谁在买",
+          "q": "目标买家是谁？",
+          "finding": "美国车主 / 司机（轿车/SUV/皮卡/高尔夫球车），**MagSafe iPhone** + 贴磁环安卓用户",
+          "evidence": "评论 'my Subaru dashboard' / 'golf cart' / 'BMW X3'"
+        },
+        {
+          "key": "What",
+          "zh": "买什么",
+          "q": "买产品还是解决方案？",
+          "finding": "买的是「开车时手机稳固、秒上秒下、视线内导航」的**确定性**",
+          "evidence": "好评 'works great'(21) / 'strong'(24)"
+        },
+        {
+          "key": "When",
+          "zh": "何时买",
+          "q": "购买时机？",
+          "finding": "日常通勤 + 长途自驾 + 旅行租车的节点性需求",
+          "evidence": "评论 'rental cars when traveling'"
+        },
+        {
+          "key": "Where",
+          "zh": "在哪用",
+          "q": "使用场景？",
+          "finding": "主战场车内仪表台 / 挡风玻璃；延伸宣称厨房 / 桌面 / 镜子",
+          "evidence": "bullets + 套图多表面网格"
+        },
+        {
+          "key": "Why",
+          "zh": "为何买",
+          "q": "核心动机 / 痛点？",
+          "finding": "想要「夹式支架的替代——免夹、磁吸便捷、颠簸不掉」",
+          "evidence": "好评 'much better than clamp-style'；差评 'falls off on turns'"
+        },
+        {
+          "key": "How",
+          "zh": "怎么决策",
+          "q": "决策路径 / 顾虑？",
+          "finding": "纠结自己车仪表台材质是否适配、要不要磁环、担心退货",
+          "evidence": "差评 'NOT adhere to anything but glass'"
+        },
+        {
+          "key": "How much",
+          "zh": "花多少",
+          "q": "价格敏感度？",
+          "finding": "$39.99 **本组最高价**，光滑面觉得值，错配用户骂 'waste of money'",
+          "evidence": "'not worth'(7) / 'pricey...can find similar for less'"
+        }
+      ]
+    },
+    {
+      "type": "persona-cards",
+      "title": "👤 四-Z · 客户画像",
+      "items": [
+        {
+          "name": "通勤司机 Mike",
+          "emoji": "🚗",
+          "tags": [
+            "30-50岁",
+            "美国男性车主",
+            "iPhone MagSafe",
+            "中高价可接受"
+          ],
+          "demographic": "每天开车通勤、偶尔长途，仪表台是光滑烤漆 / 玻璃面",
+          "scenario": "上下班导航、长途自驾，随手把手机磁吸上去",
+          "motivation": "颠簸路面不掉、免夹比夹式省事",
+          "pain": "自己车的仪表台到底算不算'光滑面'",
+          "quote": "Works great and I'm very pleased... very secure on my Subaru dashboard."
+        },
+        {
+          "name": "多场景重度用户 Linda",
+          "emoji": "🧳",
+          "tags": [
+            "旅行/租车/居家多场景",
+            "价格敏感度中"
+          ],
+          "demographic": "被 'any surface / for car, home, travel' 打动，想一个支架走天下",
+          "scenario": "租车出行、高尔夫球车、家里厨房 / 镜子临时贴",
+          "motivation": "一只支架覆盖所有平面",
+          "pain": "在非玻璃 / 纹理面吸不住、几周后失效",
+          "quote": "this phone mount will NOT adhere to anything but glass, even though it is advertised as multi surface."
+        }
+      ]
+    },
+    {
+      "type": "kano-model",
+      "title": "🎯 四-K · 客户卡诺模型（Kano）真实需求",
+      "groups": [
+        {
+          "kano": "must-be",
+          "items": [
+            {
+              "need": "吸盘持续吸住、不在几周内失效、不掉手机",
+              "evidence": "'吸不住/掉落' 37 条 avg 1.35 / low 91.9%；'退货/浪费钱' 24 条 avg 1.46"
+            },
+            {
+              "need": "角度结构撑得住、颠簸时手机不旋转下垂",
+              "evidence": "'撑不住角度' 5 条 avg 1.2；'phone will rotate after bumps'"
+            }
+          ]
+        },
+        {
+          "kano": "one-dimensional",
+          "items": [
+            {
+              "need": "吸力越强、磁力越牢、适配仪表台材质越多越满意",
+              "evidence": "好评 'strong suction'(12) / 'holds firm' vs 差评 'weak' / 'falls'"
+            }
+          ]
+        },
+        {
+          "kano": "attractive",
+          "items": [
+            {
+              "need": "免夹磁吸秒上秒下、吸盘可水洗复用、360° 调节、随附磁环兼容非 MagSafe",
+              "evidence": "好评惊喜 'snap on and go' / 'wash and reuse'；'安装简便' 22 条 avg 4.73"
+            }
+          ]
+        },
+        {
+          "kano": "reverse",
+          "items": [
+            {
+              "need": "把'ANY surface / 任意表面'做成无条件核心承诺——纹理面用户买后吸不住，==做了反招 1 星==",
+              "evidence": "3 星 'advertised as multi surface' 仍只能贴玻璃"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "dev-watchpoints",
+      "title": "🛠 四-D · 产品开发注意点",
+      "items": [
+        {
+          "priority": "P0",
+          "category": "must-fix",
+          "point": "解决非玻璃 / 纹理仪表台吸附可靠性，并在页面诚实收口'仅光滑非多孔表面最佳'",
+          "rationale": "'吸不住/掉落' 全样本 37 条 avg 1.35，是==差评第一来源==（Kano 基本型失守）"
+        },
+        {
+          "priority": "P1",
+          "category": "improve",
+          "point": "提升 sticky ring / 吸盘耐久（多名买家 2 周后失效）+ 磁力分级防颠簸旋转",
+          "rationale": "'sticky stuff didn't work after 2 weeks'；'phone rotates after bumps'（期望型拉分）"
+        },
+        {
+          "priority": "P2",
+          "category": "innovate",
+          "point": "随附不同仪表台材质转接底座 + 把'吸盘可水洗复用'做成显性主图卖点",
+          "rationale": "好评惊喜 'wash and reuse'；差评 'no base adapter for uneven surfaces'（兴奋型爆点）"
+        }
+      ]
+    },
+    {
+      "type": "metric-grid",
+      "title": "🏷 五 · 品牌沉淀现状",
+      "items": [
+        {
+          "label": "Logo 出现位置",
+          "value": "3 次（Hero 徽章 / 包装盒 / 收尾模块）",
+          "hint": "中段模块品牌字稀薄",
+          "status": "warn"
+        },
+        {
+          "label": "视觉锤",
+          "value": "青绿霓虹 + 真空吸盘剪影（部分建立）",
+          "hint": "==换个品牌名也基本成立==",
+          "status": "warn"
+        },
+        {
+          "label": "品牌识别度",
+          "value": "中等偏下",
+          "hint": "CARMOUNT 多集中在包装与收尾",
+          "status": "warn"
+        },
+        {
+          "label": "色彩一致性",
+          "value": "高（teal + 深色贯穿）",
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "type": "review-sentiment",
+      "title": "💬 六 · 评论情感解析 · 数据印证",
+      "histogram": [
+        {
+          "star": 5,
+          "percent": 68.0
+        },
+        {
+          "star": 4,
+          "percent": 11.0
+        },
+        {
+          "star": 3,
+          "percent": 6.0
+        },
+        {
+          "star": 2,
+          "percent": 4.0
+        },
+        {
+          "star": 1,
+          "percent": 11.0
+        }
+      ],
+      "positive_keywords": [
+        {
+          "text": "做工好/物有所值",
+          "count": 36
+        },
+        {
+          "text": "磁吸强/MagSafe",
+          "count": 23
+        },
+        {
+          "text": "安装简便/易用",
+          "count": 22
+        },
+        {
+          "text": "角度可调/便携",
+          "count": 18
+        },
+        {
+          "text": "吸力强/固定稳",
+          "count": 12
+        }
+      ],
+      "critical_keywords": [
+        {
+          "text": "吸不住/掉落",
+          "count": 37
+        },
+        {
+          "text": "退货/浪费钱",
+          "count": 24
+        },
+        {
+          "text": "易坏/断裂",
+          "count": 6
+        },
+        {
+          "text": "撑不住角度/松垮",
+          "count": 5
+        }
+      ],
+      "real_voice": [
+        {
+          "stars": 3,
+          "text": "this phone mount will NOT adhere to anything but glass, even though it is advertised as multi surface.",
+          "variation": "Color: Black"
+        },
+        {
+          "stars": 1,
+          "text": "The sticky rings on these are very weak and don't stick to anything. Complete waste of money.",
+          "variation": "Color: Black"
+        },
+        {
+          "stars": 5,
+          "text": "Works great and I'm very pleased... very secure on my Subaru dashboard.",
+          "variation": "Color: Black"
+        }
+      ],
+      "gap_table": [
+        {
+          "page_says": "ONE MOUNT. EVERY SURFACE.",
+          "review_says": "==NOT adhere to anything but glass==，宣称多表面实则只贴玻璃"
+        },
+        {
+          "page_says": "Extreme holding power / nano-tech just works",
+          "review_says": "用了 2 周后 sticky stuff 失效，total waste"
+        },
+        {
+          "page_says": "No adhesives",
+          "review_says": "其实重度依赖 sticky ring，且 ring 很弱"
+        }
+      ],
+      "summary": "全局主口径 4.2 ★ / 628 评价（1-2★ 约 15%），口碑中上；抓取样本 246 条（含同系列 B0FJM3CVZJ 21 条）因星级配额偏置均分 3.36、低星 35%，==仅用于挖抱怨主题，不代表产品综合分==。近 90 天样本均分回升至 3.74，口碑趋于改善。"
+    },
+    {
+      "type": "score-cards",
+      "title": "⭐ 七 · 关键评分（V2 六维 · 加权总分 3.1 / 5.0）",
+      "items": [
+        {
+          "name": "视觉一致性",
+          "score": "4.0 ★",
+          "value": 4.0,
+          "max": 5,
+          "comment": "近黑 + 青绿 + 白粗体贯穿套图与 A+，无 3+ 断裂色系，整体调子统一。"
+        },
+        {
+          "name": "信息层级",
+          "score": "3.0 ★",
+          "value": 3.0,
+          "max": 5,
+          "comment": "顶层模块约 6-7 个有分段标题，但 'every surface' 主题重复 3 次，存在**信息泥潭**。"
+        },
+        {
+          "name": "图文契合度",
+          "score": "3.5 ★",
+          "value": 3.5,
+          "max": 5,
+          "comment": "多数模块画面承接到位；但 'EVERY SURFACE / just works' 无诚实承接，==图说一套、体验另一套==。"
+        },
+        {
+          "name": "连贯叙事效率",
+          "score": "3.5 ★",
+          "value": 3.5,
+          "max": 5,
+          "comment": "问题→方案→证明→lifestyle 串得起故事，模块过渡自然。"
+        },
+        {
+          "name": "品牌沉淀",
+          "score": "3.0 ★",
+          "value": 3.0,
+          "max": 5,
+          "comment": "CARMOUNT 仅 **3 次出现**（徽章/包装/收尾），中段靠青绿撑场，识别度中等偏下。"
+        },
+        {
+          "name": "预期管理 / 用户筛选",
+          "score": "2.0 ★",
+          "value": 2.0,
+          "max": 5,
+          "comment": "全页无 Best For 前置筛选，卖点口号化，表面适配风险完全后置——==预期管理失守==，直接对应 1 星集中爆发。"
+        }
+      ]
+    },
+    {
+      "type": "action-cards",
+      "title": "✅ 八 · 行动结论 · 优势 / 失误 / 借鉴 / 规避",
+      "items": [
+        {
+          "variant": "good",
+          "title": "✓ 优势亮点",
+          "bullets": [
+            "视觉系统统一：青绿霓虹 + 深色 + 白粗体，套图与 A+ 调性一致，专业度高于山寨",
+            "信任状打法成熟：500K+ drivers / 对比山寨表 / #1 driving buddy，社会证明充分",
+            "核心爽点到位：磁吸秒上秒下、免夹、360° 可调、四步安装指南（好评 22 条印证易用）"
+          ]
+        },
+        {
+          "variant": "bad",
+          "title": "✗ 不足问题",
+          "bullets": [
+            "==预期管理失误==：'EVERY SURFACE / just works' 做成核心承诺却不提'仅光滑面最佳'，纹理面用户买后吸不住，1 星集中在'吸不住/掉落/浪费钱'（37+24 条）",
+            "表面适配风险后置：全页 0 处材质限制提示，'光滑面要求'埋没在用户实际体验里",
+            "高价缺价值锚定：$39.99 本组最高价，未用耐久/质保/实测说明'为何更贵'，错配用户直接归因 not worth",
+            "品牌字密度低：CARMOUNT 仅 3 次，中段全靠青绿撑场"
+          ]
+        },
+        {
+          "variant": "borrow",
+          "title": "✓ 可借鉴点",
+          "bullets": [
+            "借鉴信任状结构：复用 '500K+ drivers + 对比山寨表 + #1 driving buddy' 三件套，强化第二屏信心建立",
+            "借鉴安装指令文案：套用 'PRESS DOWN & TWIST TO LOCK' 四步图解 + 强动词，把'易安装'变成可视动作",
+            "==（文案级）把过宽承诺改写为带前置筛选的诚实句式==：主视觉副标从 'ONE MOUNT. EVERY SURFACE.' 改为 'Locks Onto Smooth Surfaces — Glass, Windshield & Hard Dashboards'，配 Best For 4 条（① 光滑/玻璃/烤漆仪表台 ② iPhone 12–17 MagSafe / 磁环兼容安卓 ③ 颠簸/长途 ④ 免夹秒装党）+ 风险化解一行 'Textured dashboards? Use the included adapter ring for best grip.'"
+          ]
+        },
+        {
+          "variant": "avoid",
+          "title": "✗ 规避方向",
+          "bullets": [
+            "规避 'ANY surface / holds anywhere / just works' 无条件承诺——这是 1 星的直接导火索",
+            "规避强调 'No adhesives' 却重度依赖 sticky ring 的言行不一表述",
+            "规避把表面适配限制完全藏起来、逼用户买后才发现的'惊吓式'预期管理"
+          ]
+        }
+      ]
+    }
+  ]
+}

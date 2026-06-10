@@ -1,0 +1,601 @@
+{
+  "input": "E:\\智能体备份\\AI设计师助手（6.8）\\生成结果输出\\test\\B0G1RGRD51_reviews_US.json",
+  "scope": "all_variants",
+  "distinct_asin_count": 2,
+  "distinct_asin": {
+    "B0G1RGRD51": 142,
+    "UNKNOWN": 13
+  },
+  "raw_distinct_asin_count": 2,
+  "raw_distinct_asin": {
+    "B0G1RGRD51": 142,
+    "UNKNOWN": 13
+  },
+  "global": {
+    "available": true,
+    "rating": 4.0,
+    "rating_count": 300,
+    "histogram": [
+      {
+        "star": 5,
+        "percent": 66.0
+      },
+      {
+        "star": 4,
+        "percent": 8.0
+      },
+      {
+        "star": 3,
+        "percent": 4.0
+      },
+      {
+        "star": 2,
+        "percent": 5.0
+      },
+      {
+        "star": 1,
+        "percent": 17.0
+      }
+    ],
+    "avg": 4.0,
+    "avg_from_histogram": 4.01,
+    "low_star_ratio_percent": 22.0,
+    "source": "amazon_page_global_ratings"
+  },
+  "sample": {
+    "scope": "all_variants",
+    "total": 155,
+    "avg": 3.99,
+    "low_star_ratio_percent": 22.6,
+    "caveat": "样本均分/低星比受抓取星级配额影响（每星级上限 100 条，常按正/负配额抓取），会系统性放大低星占比，可能显著低于全局综合评分，仅用于挖掘抱怨主题。"
+  },
+  "total": 155,
+  "avg": 3.99,
+  "star_counts": {
+    "5": 100,
+    "4": 16,
+    "3": 4,
+    "2": 7,
+    "1": 28
+  },
+  "histogram": [
+    {
+      "star": 5,
+      "percent": 64.5
+    },
+    {
+      "star": 4,
+      "percent": 10.3
+    },
+    {
+      "star": 3,
+      "percent": 2.6
+    },
+    {
+      "star": 2,
+      "percent": 4.5
+    },
+    {
+      "star": 1,
+      "percent": 18.1
+    }
+  ],
+  "low_star_count": 35,
+  "low_star_ratio_percent": 22.6,
+  "theme_summary": {},
+  "positive_keywords": [
+    {
+      "text": "phone holder",
+      "count": 33
+    },
+    {
+      "text": "great",
+      "count": 23
+    },
+    {
+      "text": "holds phone",
+      "count": 22
+    },
+    {
+      "text": "easy",
+      "count": 19
+    },
+    {
+      "text": "good",
+      "count": 19
+    },
+    {
+      "text": "car",
+      "count": 18
+    },
+    {
+      "text": "sturdy",
+      "count": 17
+    },
+    {
+      "text": "works great",
+      "count": 17
+    },
+    {
+      "text": "price",
+      "count": 14
+    },
+    {
+      "text": "love",
+      "count": 14
+    },
+    {
+      "text": "car phone",
+      "count": 14
+    },
+    {
+      "text": "dash",
+      "count": 13
+    },
+    {
+      "text": "works",
+      "count": 13
+    },
+    {
+      "text": "magnet",
+      "count": 13
+    },
+    {
+      "text": "phone mount",
+      "count": 13
+    },
+    {
+      "text": "bumpy roads",
+      "count": 13
+    },
+    {
+      "text": "strong",
+      "count": 12
+    },
+    {
+      "text": "mount",
+      "count": 12
+    },
+    {
+      "text": "secure",
+      "count": 12
+    },
+    {
+      "text": "easy install",
+      "count": 12
+    }
+  ],
+  "critical_keywords": [
+    {
+      "text": "magnet",
+      "count": 13
+    },
+    {
+      "text": "not work",
+      "count": 11
+    },
+    {
+      "text": "phone",
+      "count": 11
+    },
+    {
+      "text": "first",
+      "count": 8
+    },
+    {
+      "text": "el",
+      "count": 8
+    },
+    {
+      "text": "falls",
+      "count": 6
+    },
+    {
+      "text": "not stick",
+      "count": 6
+    },
+    {
+      "text": "broke",
+      "count": 6
+    },
+    {
+      "text": "que",
+      "count": 5
+    },
+    {
+      "text": "en",
+      "count": 5
+    },
+    {
+      "text": "came",
+      "count": 4
+    },
+    {
+      "text": "car",
+      "count": 4
+    },
+    {
+      "text": "weak",
+      "count": 4
+    },
+    {
+      "text": "not stay",
+      "count": 4
+    },
+    {
+      "text": "de",
+      "count": 4
+    },
+    {
+      "text": "quality",
+      "count": 3
+    },
+    {
+      "text": "minutes",
+      "count": 3
+    },
+    {
+      "text": "rings",
+      "count": 3
+    },
+    {
+      "text": "easily",
+      "count": 3
+    },
+    {
+      "text": "return",
+      "count": 3
+    }
+  ],
+  "word_cloud": [
+    {
+      "text": "phone holder",
+      "count": 33,
+      "sentiment": "pos",
+      "level": 3
+    },
+    {
+      "text": "great",
+      "count": 23,
+      "sentiment": "pos",
+      "level": 3
+    },
+    {
+      "text": "holds phone",
+      "count": 22,
+      "sentiment": "pos",
+      "level": 3
+    },
+    {
+      "text": "easy",
+      "count": 19,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "good",
+      "count": 19,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "car",
+      "count": 18,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "sturdy",
+      "count": 17,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "works great",
+      "count": 17,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "price",
+      "count": 14,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "love",
+      "count": 14,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "car phone",
+      "count": 14,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "dash",
+      "count": 13,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "works",
+      "count": 13,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "magnet",
+      "count": 13,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "phone mount",
+      "count": 13,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "bumpy roads",
+      "count": 13,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "magnet",
+      "count": 13,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "strong",
+      "count": 12,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "mount",
+      "count": 12,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "not work",
+      "count": 11,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "phone",
+      "count": 11,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "first",
+      "count": 8,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "el",
+      "count": 8,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "falls",
+      "count": 6,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "not stick",
+      "count": 6,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "broke",
+      "count": 6,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "que",
+      "count": 5,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "en",
+      "count": 5,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "came",
+      "count": 4,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "car",
+      "count": 4,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "weak",
+      "count": 4,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "not stay",
+      "count": 4,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "de",
+      "count": 4,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "quality",
+      "count": 3,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "minutes",
+      "count": 3,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "rings",
+      "count": 3,
+      "sentiment": "neg",
+      "level": 1
+    }
+  ],
+  "variant_breakdown": [
+    {
+      "label": "B0G1RGRD51",
+      "count": 142,
+      "avg": 4.0,
+      "low_star_pct": 24.6
+    },
+    {
+      "label": "UNKNOWN",
+      "count": 13,
+      "avg": 3.85,
+      "low_star_pct": 0.0
+    }
+  ],
+  "variation_breakdown": [
+    {
+      "label": "（未知）",
+      "count": 155,
+      "avg": 3.99,
+      "low_star_pct": 22.6
+    }
+  ],
+  "country_breakdown": [
+    {
+      "label": "us",
+      "count": 155,
+      "avg": 3.99,
+      "low_star_pct": 22.6
+    }
+  ],
+  "vp_breakdown": [
+    {
+      "label": "Verified Purchase",
+      "count": 141,
+      "avg": 3.99,
+      "low_star_pct": 24.8
+    },
+    {
+      "label": "非 VP",
+      "count": 14,
+      "avg": 3.93,
+      "low_star_pct": 0.0
+    }
+  ],
+  "trend": {
+    "window_days": 90,
+    "max_date": "2026-06-06",
+    "recent_label": "近 90 天",
+    "recent_count": 101,
+    "recent_avg": 3.82,
+    "recent_low_pct": 28.7,
+    "hist_label": "90 天前",
+    "hist_count": 54,
+    "hist_avg": 4.3,
+    "hist_low_pct": 11.1,
+    "delta_low_pct": 17.6,
+    "verdict": "近期低星比上升，质量/口碑有下滑信号"
+  },
+  "real_voice_candidates": [
+    {
+      "stars": 1,
+      "variation": "",
+      "asin": "B0G1RGRD51",
+      "text": "Super low quality and doesn't even work.  Where do I begin?  The metal piece that goes on the phone gets unstuck everytime I put it in the magnet.  The suction cup works okay but about 50% of the time after driving for a few minutes it falls off.  I have really tried to use this many times.  Maybe I got a faulty product?  I don't expect much for the price but I do expect it to function properly.  "
+    },
+    {
+      "stars": 1,
+      "variation": "",
+      "asin": "B0G1RGRD51",
+      "text": "These look great.  However the circular rings come off too easily."
+    },
+    {
+      "stars": 1,
+      "variation": "",
+      "asin": "B0G1RGRD51",
+      "text": "I just couldn't make it work on any surface of my GLC 300. Quite frustrating. Had to return it."
+    },
+    {
+      "stars": 2,
+      "variation": "",
+      "asin": "B0G1RGRD51",
+      "text": "You pay for what you get, deff returning."
+    },
+    {
+      "stars": 2,
+      "variation": "",
+      "asin": "B0G1RGRD51",
+      "text": "The magnet is very strong but the adhesive part won’t stay put on car dashboard, it falls every time with and without phone, I’ve tried everything to keep it on and is impossible"
+    },
+    {
+      "stars": 2,
+      "variation": "",
+      "asin": "B0G1RGRD51",
+      "text": "It worked good for about 2 months now it just falls off. Every time I get in my car it’s in the floor again. It holds my phone for about 5 minutes then it’s down again."
+    },
+    {
+      "stars": 3,
+      "variation": "",
+      "asin": "B0G1RGRD51",
+      "text": "i love this for my car but the magnet has already come off of the mount and won’t stay correctly when trying to put it back."
+    },
+    {
+      "stars": 3,
+      "variation": "",
+      "asin": "B0G1RGRD51",
+      "text": "The phone mount was great for the first month and then, on 2 of the mounts I purchased, the magnets came off of the mounts still attached to the phones. On both mounts it happened days after the return windowed closed. The rest of the mounts has been wonderful to have otherwise!"
+    },
+    {
+      "stars": 3,
+      "variation": "",
+      "asin": "UNKNOWN",
+      "text": "If your phone is too thick bc of a case or anything on the back like a ring, strap or pop socket it won't hold your phone. The plastic sides are too short. The sticky thing on bottom had stuff on it already it's sticking for now but I'm curious how long it'll last. But it gives you the option to attach a vent clip to it instead of the sticky thing. The phone holder rotates easy and it extends as w"
+    },
+    {
+      "stars": 5,
+      "variation": "",
+      "asin": "B0G1RGRD51",
+      "text": "Exelente muy útil y fácil de instalar"
+    },
+    {
+      "stars": 5,
+      "variation": "",
+      "asin": "B0G1RGRD51",
+      "text": "Excellent magnetic car holder! The magnet is very strong and keeps my phone secure even on bumpy roads. The quality is outstanding, especially for the price. Easy to install, sturdy, and works exactly as expected. Highly recommend!"
+    },
+    {
+      "stars": 5,
+      "variation": "",
+      "asin": "B0G1RGRD51",
+      "text": "I had tried so many different phone mounts in my car. Many of them wouldn’t stick. This one sticks really well and also the magnet is so strong my phone doesn’t move at all."
+    }
+  ],
+  "note": "【双口径】global=全局综合评分（覆盖全部评论，产品真实口碑主口径）；顶层 total/avg/histogram/low_star_* 与 sample 块均为抓取样本口径。样本受星级配额抓取放大低星，样本均分**不等同于** Amazon 页面全局评分，撰写报告/评分时综合分一律取 global，样本仅用于挖抱怨主题与真实原话。scope=all_variants 时样本覆盖文件内全部 ASIN（同系列不同款式/颜色）；关键词/主题均为数据驱动，可泛化任意品类。"
+}

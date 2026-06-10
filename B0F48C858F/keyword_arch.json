@@ -1,0 +1,237 @@
+{
+  "asin": "B0F48C858F",
+  "country": "US",
+  "returned": 100,
+  "top_kw_sv": 117793,
+  "top_keywords": [
+    {
+      "kw": "statik phone mount",
+      "kw_zh": "静态电话支架",
+      "nat_rank": 18,
+      "ad_rank": 12,
+      "search_vol": 7545,
+      "traffic_share_pct": 8.98,
+      "positions": [
+        "自然位",
+        "SP广告",
+        "推荐位"
+      ],
+      "markers": [
+        "主词",
+        "长尾词"
+      ]
+    },
+    {
+      "kw": "statik hypermount",
+      "kw_zh": "静态超挂载",
+      "nat_rank": 17,
+      "ad_rank": 3,
+      "search_vol": 3752,
+      "traffic_share_pct": 5.65,
+      "positions": [
+        "自然位",
+        "SP广告"
+      ],
+      "markers": [
+        "主词",
+        "精准词"
+      ]
+    },
+    {
+      "kw": "hypermount phone mount",
+      "kw_zh": "hypermount手机支架",
+      "nat_rank": 29,
+      "ad_rank": null,
+      "search_vol": 11707,
+      "traffic_share_pct": 3.34,
+      "positions": [
+        "自然位",
+        "SP广告",
+        "推荐位"
+      ],
+      "markers": [
+        "精准词"
+      ]
+    },
+    {
+      "kw": "vacuum magnetic phone holder",
+      "kw_zh": "真空磁性手机支架",
+      "nat_rank": 7,
+      "ad_rank": 6,
+      "search_vol": 2090,
+      "traffic_share_pct": 2.63,
+      "positions": [
+        "自然位",
+        "SP广告",
+        "推荐位"
+      ],
+      "markers": [
+        "长尾词"
+      ]
+    },
+    {
+      "kw": "hyper mount",
+      "kw_zh": "超级支架",
+      "nat_rank": 6,
+      "ad_rank": 2,
+      "search_vol": 2560,
+      "traffic_share_pct": 2.42,
+      "positions": [
+        "自然位",
+        "SP广告"
+      ],
+      "markers": [
+        "精准词"
+      ]
+    },
+    {
+      "kw": "hypermount vacuum mount",
+      "kw_zh": "超级安装真空安装",
+      "nat_rank": 11,
+      "ad_rank": 11,
+      "search_vol": 1323,
+      "traffic_share_pct": 2.02,
+      "positions": [
+        "自然位",
+        "SP广告",
+        "视频广告",
+        "推荐位"
+      ],
+      "markers": [
+        "长尾词"
+      ]
+    },
+    {
+      "kw": "ohsnap",
+      "kw_zh": "ohsnap",
+      "nat_rank": 31,
+      "ad_rank": null,
+      "search_vol": 8040,
+      "traffic_share_pct": 2.01,
+      "positions": [
+        "自然位",
+        "视频广告"
+      ],
+      "markers": [
+        "精准词"
+      ]
+    },
+    {
+      "kw": "hypermount",
+      "kw_zh": "hypermount",
+      "nat_rank": 11,
+      "ad_rank": null,
+      "search_vol": 2494,
+      "traffic_share_pct": 1.65,
+      "positions": [
+        "自然位"
+      ],
+      "markers": [
+        "精准词"
+      ]
+    },
+    {
+      "kw": "vacuum suction magnetic phone holder",
+      "kw_zh": "真空吸力磁性手机支架",
+      "nat_rank": 27,
+      "ad_rank": null,
+      "search_vol": 2454,
+      "traffic_share_pct": 1.42,
+      "positions": [
+        "自然位"
+      ],
+      "markers": [
+        "长尾词"
+      ]
+    },
+    {
+      "kw": "hyper mount vacuum phone mount",
+      "kw_zh": "超级安装真空手机支架",
+      "nat_rank": 21,
+      "ad_rank": null,
+      "search_vol": 2550,
+      "traffic_share_pct": 1.38,
+      "positions": [
+        "自然位",
+        "SP广告",
+        "推荐位"
+      ],
+      "markers": [
+        "长尾词"
+      ]
+    },
+    {
+      "kw": "airplane phone holder",
+      "kw_zh": "飞机手机支架",
+      "nat_rank": 30,
+      "ad_rank": null,
+      "search_vol": 5227,
+      "traffic_share_pct": 1.36,
+      "positions": [
+        "自然位"
+      ],
+      "markers": [
+        "长尾词"
+      ]
+    },
+    {
+      "kw": "iphone 13 pro max",
+      "kw_zh": "iphone 13 pro max",
+      "nat_rank": null,
+      "ad_rank": null,
+      "search_vol": 63987,
+      "traffic_share_pct": 1.25,
+      "positions": [
+        "视频广告"
+      ],
+      "markers": []
+    },
+    {
+      "kw": "iphone 12 pro max",
+      "kw_zh": "iphone 12 pro max",
+      "nat_rank": null,
+      "ad_rank": null,
+      "search_vol": 24373,
+      "traffic_share_pct": 1.16,
+      "positions": [
+        "视频广告"
+      ],
+      "markers": []
+    },
+    {
+      "kw": "accesorios para carro",
+      "kw_zh": "汽车配件",
+      "nat_rank": 106,
+      "ad_rank": null,
+      "search_vol": 13121,
+      "traffic_share_pct": 1.06,
+      "positions": [
+        "自然位"
+      ],
+      "markers": [
+        "精准词"
+      ]
+    },
+    {
+      "kw": "carmount",
+      "kw_zh": "车载支架",
+      "nat_rank": 37,
+      "ad_rank": null,
+      "search_vol": 4247,
+      "traffic_share_pct": 0.75,
+      "positions": [
+        "自然位",
+        "SP广告",
+        "推荐位"
+      ],
+      "markers": [
+        "精准词"
+      ]
+    }
+  ],
+  "organic_share": 0.6203,
+  "paid_share": 0.2808,
+  "total_kw": 1093,
+  "nf_count": 530,
+  "ad_count": 447.0
+}

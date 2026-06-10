@@ -1,0 +1,17 @@
+{
+  "pos": [
+    {"term": "吸力强 / 固定稳", "match": ["strong suction", "holds firm", "very sturdy", "stays put", "sticks well", "rock solid", "holds tight", "sturdy"]},
+    {"term": "磁吸强 / MagSafe", "match": ["strong magnet", "magsafe", "magnetic hold", "strong hold", "holds my phone", "powerful magnet"]},
+    {"term": "安装简便 / 易用", "match": ["easy to install", "easy to use", "easy install", "simple to use", "easy to adjust", "quick"]},
+    {"term": "角度可调 / 便携", "match": ["adjustable", "360", "rotate", "compact", "folds", "portable", "versatile"]},
+    {"term": "做工好 / 物有所值", "match": ["well made", "good quality", "worth it", "worth the money", "great value", "love it", "works great", "high quality"]}
+  ],
+  "neg": [
+    {"term": "吸不住 / 掉落", "match": ["wont stick", "doesnt stick", "fell off", "falls off", "came off", "not stick", "wont hold", "keeps falling"]},
+    {"term": "高温融化", "match": ["melt", "melted", "melting"]},
+    {"term": "磁力弱 / 滑落", "match": ["weak magnet", "not strong enough", "slides down", "slips", "droops", "sags", "falls while driving"]},
+    {"term": "松动 / 撑不住角度", "match": ["wont stay", "loose", "wobbly", "tilts down", "wont hold position", "keeps moving"]},
+    {"term": "易坏 / 断裂", "match": ["broke", "broken", "cracked", "fell apart", "stopped working", "flimsy", "cheaply made"]},
+    {"term": "退货 / 浪费钱", "match": ["return", "refund", "waste of money", "not worth", "dont waste", "money back", "disappointed"]}
+  ]
+}

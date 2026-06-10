@@ -1,0 +1,102 @@
+{
+  "success": true,
+  "source": {
+    "kind": "url",
+    "value": "https://www.amazon.com/dp/B0DSQ5DKFF",
+    "final_url": "https://www.amazon.com/dp/B0DSQ5DKFF"
+  },
+  "base_url": "https://www.amazon.com/dp/B0DSQ5DKFF",
+  "output_dir": ".",
+  "selectors_hit": {
+    "gallery": {
+      "colorImages.initial": 6,
+      "#landingImage": 0,
+      "#altImages li.image.item img": 0,
+      "#altImages img": 0,
+      "#altImages [data-old-hires]": 0,
+      "#altImages [data-a-dynamic-image]": 0
+    },
+    "aplus": {
+      "aplus_root": 1,
+      "aplus_module_top_level": 7,
+      "groups_built_from_modules": 6
+    }
+  },
+  "gallery": {
+    "url_count": 6,
+    "downloaded_count": 6,
+    "files": [
+      "gallery/01_9a86c33fab.jpg",
+      "gallery/02_41f8387546.jpg",
+      "gallery/03_c37bac7149.jpg",
+      "gallery/04_00f16b7fd8.jpg",
+      "gallery/05_6946a9ebe1.jpg",
+      "gallery/06_e5a8d9db45.jpg"
+    ],
+    "vertical_image": "gallery_vertical.png"
+  },
+  "aplus": {
+    "group_count": 6,
+    "groups": [
+      {
+        "index": 1,
+        "url_count": 1,
+        "downloaded_count": 1,
+        "files": [
+          "aplus/g01_01_ec9de1ac42.jpg"
+        ]
+      },
+      {
+        "index": 2,
+        "url_count": 1,
+        "downloaded_count": 1,
+        "files": [
+          "aplus/g02_01_ab5e2782f4.jpg"
+        ]
+      },
+      {
+        "index": 3,
+        "url_count": 1,
+        "downloaded_count": 1,
+        "files": [
+          "aplus/g03_01_e92b780d40.jpg"
+        ]
+      },
+      {
+        "index": 4,
+        "url_count": 1,
+        "downloaded_count": 1,
+        "files": [
+          "aplus/g04_01_1852cdf529.jpg"
+        ]
+      },
+      {
+        "index": 5,
+        "url_count": 4,
+        "downloaded_count": 4,
+        "files": [
+          "aplus/g05_01_208f91ef94.jpg",
+          "aplus/g05_02_9f0af7bfc3.jpg",
+          "aplus/g05_03_71665f0afb.jpg",
+          "aplus/g05_04_d0e4bbdf2f.jpg"
+        ]
+      },
+      {
+        "index": 6,
+        "url_count": 5,
+        "downloaded_count": 5,
+        "files": [
+          "aplus/g06_01_2a56b69221.jpg",
+          "aplus/g06_02_63ca66c4b9.jpg",
+          "aplus/g06_03_ece2086141.jpg",
+          "aplus/g06_04_5c0a2e42fe.jpg",
+          "aplus/g06_05_03f216446c.jpg"
+        ]
+      }
+    ],
+    "url_count": 13,
+    "downloaded_count": 13,
+    "vertical_image": "aplus_vertical.png"
+  },
+  "errors": []
+}

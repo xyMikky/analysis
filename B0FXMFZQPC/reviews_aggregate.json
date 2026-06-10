@@ -1,0 +1,581 @@
+{
+  "input": "E:\\智能体备份\\AI设计师助手（6.8）\\生成结果输出\\test\\B0FXMFZQPC_reviews_US.json",
+  "scope": "all_variants",
+  "distinct_asin_count": 1,
+  "distinct_asin": {
+    "UNKNOWN": 131
+  },
+  "raw_distinct_asin_count": 1,
+  "raw_distinct_asin": {
+    "UNKNOWN": 131
+  },
+  "global": {
+    "available": true,
+    "rating": 4.5,
+    "rating_count": 308,
+    "histogram": [
+      {
+        "star": 5,
+        "percent": 79.0
+      },
+      {
+        "star": 4,
+        "percent": 10.0
+      },
+      {
+        "star": 3,
+        "percent": 5.0
+      },
+      {
+        "star": 1,
+        "percent": 6.0
+      }
+    ],
+    "avg": 4.5,
+    "avg_from_histogram": 4.56,
+    "low_star_ratio_percent": 6.0,
+    "source": "amazon_page_global_ratings"
+  },
+  "sample": {
+    "scope": "all_variants",
+    "total": 131,
+    "avg": 4.32,
+    "low_star_ratio_percent": 14.5,
+    "caveat": "样本均分/低星比受抓取星级配额影响（每星级上限 100 条，常按正/负配额抓取），会系统性放大低星占比，可能显著低于全局综合评分，仅用于挖掘抱怨主题。"
+  },
+  "total": 131,
+  "avg": 4.32,
+  "star_counts": {
+    "5": 100,
+    "4": 8,
+    "3": 4,
+    "2": 3,
+    "1": 16
+  },
+  "histogram": [
+    {
+      "star": 5,
+      "percent": 76.3
+    },
+    {
+      "star": 4,
+      "percent": 6.1
+    },
+    {
+      "star": 3,
+      "percent": 3.1
+    },
+    {
+      "star": 2,
+      "percent": 2.3
+    },
+    {
+      "star": 1,
+      "percent": 12.2
+    }
+  ],
+  "low_star_count": 19,
+  "low_star_ratio_percent": 14.5,
+  "theme_summary": {},
+  "positive_keywords": [
+    {
+      "text": "great",
+      "count": 25
+    },
+    {
+      "text": "strong",
+      "count": 25
+    },
+    {
+      "text": "good",
+      "count": 20
+    },
+    {
+      "text": "mount",
+      "count": 20
+    },
+    {
+      "text": "works",
+      "count": 16
+    },
+    {
+      "text": "phone",
+      "count": 16
+    },
+    {
+      "text": "torras",
+      "count": 13
+    },
+    {
+      "text": "car mount",
+      "count": 13
+    },
+    {
+      "text": "excellent",
+      "count": 12
+    },
+    {
+      "text": "easy",
+      "count": 12
+    },
+    {
+      "text": "love",
+      "count": 12
+    },
+    {
+      "text": "magnet",
+      "count": 11
+    },
+    {
+      "text": "el",
+      "count": 11
+    },
+    {
+      "text": "holds",
+      "count": 10
+    },
+    {
+      "text": "case",
+      "count": 9
+    },
+    {
+      "text": "perfect",
+      "count": 9
+    },
+    {
+      "text": "super",
+      "count": 9
+    },
+    {
+      "text": "best",
+      "count": 9
+    },
+    {
+      "text": "magnetic",
+      "count": 8
+    },
+    {
+      "text": "de",
+      "count": 8
+    }
+  ],
+  "critical_keywords": [
+    {
+      "text": "mount",
+      "count": 9
+    },
+    {
+      "text": "suction",
+      "count": 7
+    },
+    {
+      "text": "magnet",
+      "count": 6
+    },
+    {
+      "text": "phone",
+      "count": 6
+    },
+    {
+      "text": "stick",
+      "count": 3
+    },
+    {
+      "text": "not stick",
+      "count": 3
+    },
+    {
+      "text": "sticky",
+      "count": 3
+    },
+    {
+      "text": "not hold",
+      "count": 3
+    },
+    {
+      "text": "car",
+      "count": 3
+    },
+    {
+      "text": "dashboard",
+      "count": 3
+    },
+    {
+      "text": "surfaces",
+      "count": 3
+    },
+    {
+      "text": "hours",
+      "count": 3
+    },
+    {
+      "text": "place",
+      "count": 3
+    },
+    {
+      "text": "glass",
+      "count": 3
+    },
+    {
+      "text": "driving",
+      "count": 3
+    },
+    {
+      "text": "first",
+      "count": 3
+    },
+    {
+      "text": "magnetic",
+      "count": 3
+    },
+    {
+      "text": "attached",
+      "count": 3
+    }
+  ],
+  "word_cloud": [
+    {
+      "text": "great",
+      "count": 25,
+      "sentiment": "pos",
+      "level": 3
+    },
+    {
+      "text": "strong",
+      "count": 25,
+      "sentiment": "pos",
+      "level": 3
+    },
+    {
+      "text": "good",
+      "count": 20,
+      "sentiment": "pos",
+      "level": 3
+    },
+    {
+      "text": "mount",
+      "count": 20,
+      "sentiment": "pos",
+      "level": 3
+    },
+    {
+      "text": "works",
+      "count": 16,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "phone",
+      "count": 16,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "torras",
+      "count": 13,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "car mount",
+      "count": 13,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "excellent",
+      "count": 12,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "easy",
+      "count": 12,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "love",
+      "count": 12,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "magnet",
+      "count": 11,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "el",
+      "count": 11,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "holds",
+      "count": 10,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "case",
+      "count": 9,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "perfect",
+      "count": 9,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "super",
+      "count": 9,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "best",
+      "count": 9,
+      "sentiment": "pos",
+      "level": 2
+    },
+    {
+      "text": "mount",
+      "count": 9,
+      "sentiment": "neg",
+      "level": 2
+    },
+    {
+      "text": "suction",
+      "count": 7,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "magnet",
+      "count": 6,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "phone",
+      "count": 6,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "stick",
+      "count": 3,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "not stick",
+      "count": 3,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "sticky",
+      "count": 3,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "not hold",
+      "count": 3,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "car",
+      "count": 3,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "dashboard",
+      "count": 3,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "surfaces",
+      "count": 3,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "hours",
+      "count": 3,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "place",
+      "count": 3,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "glass",
+      "count": 3,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "driving",
+      "count": 3,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "first",
+      "count": 3,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "magnetic",
+      "count": 3,
+      "sentiment": "neg",
+      "level": 1
+    },
+    {
+      "text": "attached",
+      "count": 3,
+      "sentiment": "neg",
+      "level": 1
+    }
+  ],
+  "variant_breakdown": [
+    {
+      "label": "UNKNOWN",
+      "count": 131,
+      "avg": 4.32,
+      "low_star_pct": 14.5
+    }
+  ],
+  "variation_breakdown": [
+    {
+      "label": "（未知）",
+      "count": 131,
+      "avg": 4.32,
+      "low_star_pct": 14.5
+    }
+  ],
+  "country_breakdown": [
+    {
+      "label": "us",
+      "count": 131,
+      "avg": 4.32,
+      "low_star_pct": 14.5
+    }
+  ],
+  "vp_breakdown": [
+    {
+      "label": "Verified Purchase",
+      "count": 122,
+      "avg": 4.36,
+      "low_star_pct": 13.1
+    },
+    {
+      "label": "非 VP",
+      "count": 9,
+      "avg": 3.78,
+      "low_star_pct": 33.3
+    }
+  ],
+  "trend": {
+    "window_days": 90,
+    "max_date": "2026-06-08",
+    "recent_label": "近 90 天",
+    "recent_count": 86,
+    "recent_avg": 4.24,
+    "recent_low_pct": 16.3,
+    "hist_label": "90 天前",
+    "hist_count": 45,
+    "hist_avg": 4.47,
+    "hist_low_pct": 11.1,
+    "delta_low_pct": 5.2,
+    "verdict": "近期低星比上升，质量/口碑有下滑信号"
+  },
+  "real_voice_candidates": [
+    {
+      "stars": 1,
+      "variation": "",
+      "asin": "UNKNOWN",
+      "text": "They dont work. They won't stick to anything.  I would like my money back."
+    },
+    {
+      "stars": 1,
+      "variation": "",
+      "asin": "UNKNOWN",
+      "text": "The suction and sticky does not hold on to surface of the car dashboard.  Wasted my money on this useless item"
+    },
+    {
+      "stars": 1,
+      "variation": "",
+      "asin": "UNKNOWN",
+      "text": "Adhesive issues"
+    },
+    {
+      "stars": 2,
+      "variation": "",
+      "asin": "UNKNOWN",
+      "text": "I really wanted to like this mount because the design looks great and the magnetic hold seems strong. Unfortunately, the suction system was a complete disappointment.I followed the instructions carefully, cleaned the mounting surfaces, and tried multiple locations in my car, including both the dashboard and windshield. Each time, the mount would initially stick and seem secure, but within a few ho"
+    },
+    {
+      "stars": 2,
+      "variation": "",
+      "asin": "UNKNOWN",
+      "text": "Always purchase Torras. First time buying a car mount. It simply won't stick to the surface of my dashboard. Suction is bad. I can tell the magnet is strong so I hope I just bought a dud."
+    },
+    {
+      "stars": 2,
+      "variation": "",
+      "asin": "UNKNOWN",
+      "text": "The overall build quality is not very impressive. The plastic feels lightweight and somewhat flimsy, and the adjustment joint feels stiff at first. After some use, the joint became loose and no longer holds the phone at a stable viewing angle. It doesn’t feel like a durable product that will last long-term."
+    },
+    {
+      "stars": 3,
+      "variation": "",
+      "asin": "UNKNOWN",
+      "text": "It's not like it was written there."
+    },
+    {
+      "stars": 3,
+      "variation": "",
+      "asin": "UNKNOWN",
+      "text": "I was excited about this product until I realized that it needs a flat smooth surface. The only place I could put it in my car would be on the windshield. I didn't like that. Otherwise, it's a great product."
+    },
+    {
+      "stars": 3,
+      "variation": "",
+      "asin": "UNKNOWN",
+      "text": "Not bad all things considered. The base has excellent stickiness and suction. I am disappointed that the phone mounting arm only has a narrow magnet around the outside edge. The rest of the surface is not magnetic. A waste of space IMO. There is plenty of room to make the magnet wider. It wasn't a bad price. Can't say I'd recommend this product since there are better magnet mounts on the market fo"
+    },
+    {
+      "stars": 5,
+      "variation": "",
+      "asin": "UNKNOWN",
+      "text": "excellent so far, very strong magnet holds position extremely well"
+    },
+    {
+      "stars": 5,
+      "variation": "",
+      "asin": "UNKNOWN",
+      "text": "Pleased"
+    },
+    {
+      "stars": 5,
+      "variation": "",
+      "asin": "UNKNOWN",
+      "text": "Very great suction!  It even held onto the side of my door right below the driver window which was very surprising.  Just be careful when pulling it off!  Since the suction is so strong, you have to hold down the surface it is on otherwise it can pull it off!"
+    }
+  ],
+  "note": "【双口径】global=全局综合评分（覆盖全部评论，产品真实口碑主口径）；顶层 total/avg/histogram/low_star_* 与 sample 块均为抓取样本口径。样本受星级配额抓取放大低星，样本均分**不等同于** Amazon 页面全局评分，撰写报告/评分时综合分一律取 global，样本仅用于挖抱怨主题与真实原话。scope=all_variants 时样本覆盖文件内全部 ASIN（同系列不同款式/颜色）；关键词/主题均为数据驱动，可泛化任意品类。"
+}

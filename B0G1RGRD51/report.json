@@ -1,0 +1,103 @@
+{
+  "success": true,
+  "source": {
+    "kind": "url",
+    "value": "https://www.amazon.com/dp/B0G1RGRD51",
+    "final_url": "https://www.amazon.com/dp/B0G1RGRD51"
+  },
+  "base_url": "https://www.amazon.com/dp/B0G1RGRD51",
+  "output_dir": ".",
+  "selectors_hit": {
+    "gallery": {
+      "colorImages.initial": 6,
+      "#landingImage": 0,
+      "#altImages li.image.item img": 0,
+      "#altImages img": 0,
+      "#altImages [data-old-hires]": 0,
+      "#altImages [data-a-dynamic-image]": 0
+    },
+    "aplus": {
+      "aplus_root": 1,
+      "aplus_module_top_level": 7,
+      "groups_built_from_modules": 7
+    }
+  },
+  "gallery": {
+    "url_count": 6,
+    "downloaded_count": 6,
+    "files": [
+      "gallery/01_9c8e26dbe9.jpg",
+      "gallery/02_650d1b254d.jpg",
+      "gallery/03_f29604e95f.jpg",
+      "gallery/04_6c38caa6fd.jpg",
+      "gallery/05_7095bab5b8.jpg",
+      "gallery/06_c30414f8d7.jpg"
+    ],
+    "vertical_image": "gallery_vertical.png"
+  },
+  "aplus": {
+    "group_count": 7,
+    "groups": [
+      {
+        "index": 1,
+        "url_count": 1,
+        "downloaded_count": 1,
+        "files": [
+          "aplus/g01_01_1acbd41f2a.jpg"
+        ]
+      },
+      {
+        "index": 2,
+        "url_count": 1,
+        "downloaded_count": 1,
+        "files": [
+          "aplus/g02_01_d30822fcb0.jpg"
+        ]
+      },
+      {
+        "index": 3,
+        "url_count": 1,
+        "downloaded_count": 1,
+        "files": [
+          "aplus/g03_01_0ac2825627.jpg"
+        ]
+      },
+      {
+        "index": 4,
+        "url_count": 1,
+        "downloaded_count": 1,
+        "files": [
+          "aplus/g04_01_50e0409c4b.jpg"
+        ]
+      },
+      {
+        "index": 5,
+        "url_count": 1,
+        "downloaded_count": 1,
+        "files": [
+          "aplus/g06_01_ea21481df3.jpg"
+        ]
+      },
+      {
+        "index": 6,
+        "url_count": 1,
+        "downloaded_count": 1,
+        "files": [
+          "aplus/g07_01_d47afc70f0.jpg"
+        ]
+      },
+      {
+        "index": 7,
+        "url_count": 1,
+        "downloaded_count": 0,
+        "files": []
+      }
+    ],
+    "url_count": 7,
+    "downloaded_count": 6,
+    "vertical_image": "aplus_vertical.png"
+  },
+  "errors": [
+    "download_failed: https://m.media-amazon.com/images/S/aplus-media-library-service-media/613a7883-7f14-463b-aff0-63a2200ad011.jpg | cannot identify image file 'E:\\\\智能体备份\\\\AI设计师助手（6.8）\\\\生成结果输出\\\\amazon图片提取\\\\_compare_20260610_2140\\\\B0G1RGRD51\\\\aplus\\\\g05_01_bdfb247175.jpg'"
+  ]
+}

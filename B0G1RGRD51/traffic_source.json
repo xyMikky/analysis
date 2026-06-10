@@ -1,0 +1,27 @@
+{
+  "asin": "B0G1RGRD51",
+  "composition": {
+    "nat": 0.9986,
+    "sp": 0.0013,
+    "sb": 0.0,
+    "sbv": 0.0,
+    "rec": 0.0002
+  },
+  "organic_share": 0.9986,
+  "paid_share": 0.0013,
+  "counts": {
+    "total_kw": 504,
+    "nf_count": 490,
+    "sp_count": 8,
+    "sb_count": null,
+    "sbv_count": 0,
+    "ac_count": 8
+  },
+  "period": {
+    "in": 104,
+    "out": 52,
+    "prev": 452
+  },
+  "exposure_score": 16218.448741275777,
+  "exposure_score_prev": 10893.41451627703
+}
